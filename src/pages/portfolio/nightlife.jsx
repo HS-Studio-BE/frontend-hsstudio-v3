@@ -29,6 +29,8 @@ function Nightlife() {
         ctaButton2Label={t('portfolio.work.nightTitle2')}
         ctaButton2Href="#work-night-two"
         badgeLabel={t('portfolio.nightlifeHero.badge')}
+        printNo={3}
+        mm={16}
         badgeRepeats={2}
       />
 

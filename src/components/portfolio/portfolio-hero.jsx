@@ -43,6 +43,11 @@ export default function PortfolioHero({
   // Descriptive page heading for search engines and screen readers, read
   // as part of the H1 but not shown - the visible slogan stays as designed.
   seoHeading,
+  // Optional print details: the hero photo is the enlarged version of a
+  // landing tile, so it carries that tile's "Nº" and focal length on a
+  // typed strip, inside a faint frame edge (see landing.jsx).
+  printNo,
+  mm,
 }) {
   return (
     <div
@@ -52,6 +57,25 @@ export default function PortfolioHero({
       style={{ backgroundImage: `url(${imageSrc})` }}
     >
       <div className="absolute inset-0 bg-linear-to-t from-black via-black/20 to-transparent" />
+
+      {printNo != null && (
+        <>
+          {/* Faint frame edge, just inside the viewport - the print's mount */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-2 z-10 rounded-[2px] border border-white/10 sm:inset-3" />
+
+          {/* Typed strip along the bottom, as on the landing tiles */}
+          <div
+            aria-hidden="true"
+            className="hero-reveal pointer-events-none absolute inset-x-0 bottom-6 z-10 sm:bottom-7"
+            style={{ animationDelay: '300ms' }}
+          >
+            <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 pl-4 pr-6 font-mono text-[10px] uppercase tracking-[0.2em] text-white/40 md:pl-6 md:pr-10">
+              <span>Nº 0{printNo} · {badgeLabel}</span>
+              {mm && <span>{mm}mm</span>}
+            </div>
+          </div>
+        </>
+      )}
 
       <ScrollBadge
         label={badgeLabel}

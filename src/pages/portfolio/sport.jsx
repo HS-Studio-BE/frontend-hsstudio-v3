@@ -47,6 +47,8 @@ function Sport() {
         ctaButton2Label={t('portfolio.sportHero.ctaButton2')}
         ctaButton2Href="#services"
         badgeLabel={t('portfolio.sportHero.badge')}
+        printNo={1}
+        mm={200}
         badgeRepeats={3}
       />
 

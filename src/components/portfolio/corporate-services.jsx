@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import ContactLink from '../general/contact-link.jsx';
+import WashiTape from '../general/washi-tape.jsx';
 import { useCascade, cascadeStyle } from '../../lib/use-cascade.js';
 import eventCoverage from '../../assets/prtf-event/services/event-coverage.jpg';
 import conference from '../../assets/prtf-event/services/conference.jpg';
@@ -115,30 +116,41 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
       s.title
     );
 
-  // Crossfading photo frame for the active service, shared by the stacked
-  // mobile layout and the sticky lg+ column.
-  const frameImages = (
-    <>
-      {services.map((s, i) => (
-        <img
-          key={s.title}
-          src={s.image}
-          alt={activeIndex === i ? s.title : ''}
-          aria-hidden={activeIndex !== i}
-          loading="lazy"
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ease-out
-            ${activeIndex === i ? 'opacity-100' : 'opacity-0'}`}
-        />
-      ))}
-      <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/70 to-transparent p-6 pt-20">
-        <p className="text-xs font-black uppercase tracking-[0.35em] text-white/70">
-          {String(activeIndex + 1).padStart(2, '0')} / {String(services.length).padStart(2, '0')}
-        </p>
-        <p className="mt-1 text-2xl font-black uppercase tracking-tight text-white">
+  // Crossfading photo for the active service, mounted as a print like the
+  // landing tiles and intro photos: dark film-mount frame, washi tape, a
+  // slight tilt that straightens on hover, and the title + "Nº" counter on
+  // the frame's bottom strip instead of over the photo. Shared by the
+  // stacked mobile layout and the sticky lg+ column (`aspect` differs).
+  const printFrame = (aspect, tilt) => (
+    <div
+      className={`relative rounded-[2px] border border-white/10 bg-[#141416] p-2.5 shadow-2xl shadow-black/50 transition-[rotate] duration-500 ease-out hover:rotate-0 ${tilt}`}
+    >
+      <WashiTape className="left-1/2 -translate-x-1/2 rotate-2" />
+
+      <div className={`relative overflow-hidden rounded-[1px] bg-neutral-950 ${aspect}`}>
+        {services.map((s, i) => (
+          <img
+            key={s.title}
+            src={s.image}
+            alt={activeIndex === i ? s.title : ''}
+            aria-hidden={activeIndex !== i}
+            loading="lazy"
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ease-out
+              ${activeIndex === i ? 'opacity-100' : 'opacity-0'}`}
+          />
+        ))}
+      </div>
+
+      <div className="flex items-baseline justify-between gap-4 px-1 pt-3 pb-0.5">
+        <p className="flex items-center gap-2.5 text-base font-extrabold uppercase leading-none tracking-tight text-white/90 lg:text-lg">
+          <span aria-hidden="true" className="block h-0.5 w-4 shrink-0 rounded-full gold-bg" />
           {displayTitle(services[activeIndex])}
         </p>
+        <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.2em] text-white/40">
+          Nº {String(activeIndex + 1).padStart(2, '0')} / {String(services.length).padStart(2, '0')}
+        </span>
       </div>
-    </>
+    </div>
   );
 
   // Time until the next service, restarted on every change; pauses with
@@ -182,8 +194,8 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
           {/* PREVIEW FRAME — below lg, stacked above the index; fades in
               like the lg+ frame does */}
           <div className="lg:hidden" data-aos="fade-up" data-aos-duration="600">
-            <div className="relative aspect-16/10 overflow-hidden rounded-sm shadow-md">{frameImages}</div>
-            {progressBar}
+            {printFrame('aspect-16/10', '-rotate-1')}
+            <div className="mt-2">{progressBar}</div>
           </div>
 
           {/* INDEX */}
@@ -238,8 +250,8 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
           {/* PREVIEW FRAME — lg+ only, sticky while the index scrolls past */}
           <div className="hidden lg:block lg:col-span-5">
             <div className="sticky top-28" data-aos="fade-left" data-aos-duration="800">
-              <div className="relative aspect-4/5 overflow-hidden rounded-sm shadow-2xl">{frameImages}</div>
-              {progressBar}
+              {printFrame('aspect-4/5', 'rotate-1')}
+              <div className="mt-2">{progressBar}</div>
             </div>
           </div>
         </div>

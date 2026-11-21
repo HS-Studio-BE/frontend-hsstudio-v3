@@ -28,6 +28,8 @@ function Event() {
         ctaButton2Label={t('portfolio.work.eventTitle2')}
         ctaButton2Href="#work-corporate"
         badgeLabel={t('portfolio.eventHero.badge')}
+        printNo={2}
+        mm={24}
       />
 
       {/* CREDENTIALS — stats and clients corporate buyers check first */}
