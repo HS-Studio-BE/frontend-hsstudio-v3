@@ -1,0 +1,592 @@
+{
+  "navbar": {
+    "home": "HOME",
+    "about": "OVER MIJ",
+    "photo": "FOTO",
+    "nightlife": "NIGHTLIFE",
+    "event": "EVENT & CORPORATE",
+    "sport": "SPORT",
+    "blog": "BLOG",
+    "contact": "CONTACT",
+    "homeLabel": "Home",
+    "toggleMenu": "Menu openen of sluiten"
+  },
+  "aboutPage": {
+    "valuesEyebrow": "Waarom HS Studio",
+    "valuesTitle": "Zo ga ik te werk",
+    "value1Title": "Echte momenten",
+    "value1Body": "Ik laat mensen niet poseren en vraag niet om in de camera te kijken. Ik fotografeer wat er echt gebeurt, vanuit het moment zelf.",
+    "value2Title": "Snel geleverd",
+    "value2Body": "Je krijgt een selectie van bewerkte foto's in hoge resolutie, meestal binnen 3 tot 5 werkdagen. Wil je sneller iets hebben, dan kan je eerst een voorselectie vragen.",
+    "value3Title": "Eén aanspreekpunt",
+    "value3Body": "Van de offerte tot de levering heb je contact met mij, de fotograaf die ook op je event staat. Er zit dus niemand tussen.",
+    "btsEyebrow": "Achter de schermen",
+    "btsBody": "Ik doe zowel de fotografie als het design en de development. Je werkt dus met één persoon, van de shoot tot de beelden online staan.",
+    "btsTitle": "In actie",
+    "faqEyebrow": "Vragen",
+    "testimonialsTitle": "Wat klanten zeggen",
+    "cta": {
+      "intro": "Neem contact op",
+      "values": "Plan je shoot",
+      "testimonials": "Jouw verhaal als volgende?",
+      "faq": "Stel je vraag"
+    }
+  },
+  "home": {
+    "about": {
+      "title": "HENDRIK SENECHAL",
+      "subtitle": "Fotograaf, designer, developer",
+      "descriptionParagraph1": "Ik ben Hendrik, 24, fotograaf uit Gent, en al meer dan zes jaar bezig met fotografie, design en development. Van jongs af aan was ik met beeld bezig en dat groeide uiteindelijk uit tot professioneel werk als huisfotograaf en -designer bij Hermes Gent vzw.",
+      "descriptionParagraph2": "Daarnaast studeer ik Toegepaste Informatica. Ik maak dus niet alleen de beelden, maar bouw ook de digitale oplossingen waarin ze terechtkomen. Of het nu gaat om grafisch design, eventfotografie of development, ik werk nauwkeurig en let op de details. Heb je een project in gedachten? Neem gerust contact op."
+    }
+  },
+  "testimonials": {
+    "t1Quote": "Dé fotograaf die je wil voor jouw feestjes!",
+    "t1Name": "Luc Dupree",
+    "t1Detail": "Professor aan UGent",
+    "t2Quote": "Goede samenwerking gehad met deze fotograaf. Zeker een aanrader!",
+    "t2Name": "Simon Deketelaere",
+    "t2Detail": "Manager Place2Party",
+    "t3Quote": "Toffe kerels om mee samen te werken! Echte aanrader!",
+    "t3Name": "Eric Verbeiren",
+    "t3Detail": "Lector & keynote speaker",
+    "t4Quote": "Professioneel, snel en uitstekende kwaliteit.",
+    "t4Name": "Tuur Waerlop",
+    "t4Detail": "Oud-voorzitter Hermes Gent"
+  },
+  "portfolio": {
+    "eventDescription": "Bedrijfsevenementen, conferenties, privéfeesten en nog veel meer.",
+    "nightlifeDescription": "Clubnachten, fuiven en festivals, gefotografeerd vanuit het publiek.",
+    "sportDescription": "Wedstrijden, toernooien en sportdagen.",
+    "nightlifeHero": {
+      "eyebrowPrefix": "HS Studio is een",
+      "eyebrowAccent": "nightlife-fotostudio",
+      "headline1": "De nacht,",
+      "headline2": "in beeld gebracht.",
+      "badge": "Nightlife"
+    },
+    "eventHero": {
+      "eyebrowPrefix": "HS Studio is een",
+      "eyebrowAccent": "event- & bedrijfsfotostudio",
+      "headline1": "Elk event,",
+      "headline2Accent": "professioneel",
+      "headline2": "in beeld.",
+      "badge": "Event & Corporate"
+    },
+    "sportHero": {
+      "eyebrowPrefix": "HS Studio is een",
+      "eyebrowAccent": "sportfotostudio",
+      "headline1": "Elke match,",
+      "headline2": "frame per frame.",
+      "ctaButton1": "Bekijk het werk",
+      "ctaButton2": "Diensten",
+      "badge": "Sport"
+    },
+    "introStats": {
+      "photos": "Foto's",
+      "events": "Events",
+      "years": "Jaren ervaring",
+      "clients": "Tevreden klanten"
+    },
+    "nightlifeIntro": {
+      "eyebrow": "Voor clubs, fuiven & festivals",
+      "eyebrowShort": "Clubs, fuiven & festivals",
+      "title": "Foto's van je nacht",
+      "lead2": "In mijn unieke stijl.",
+      "copy": "Clubnachten, fuiven en festivals — gefotografeerd tussen het publiek. Beelden voor je socials, aftermovies en promotie. Ik werkte al met onder andere Place2Party, TagMag, Overpoort en Kokorico.",
+      "photoAlt": "Feestgangers met een CO2-kanon op een nightlife-event",
+      "photo2Alt": "Neonverlichting op een nightlife-event",
+      "clientsTitle": "Merken en locaties waarmee ik al samenwerkte"
+    },
+    "corporateIntro": {
+      "eyebrow": "Voor bedrijven & evenementen",
+      "title": "Foto's voor je event",
+      "lead2": "Met oog voor detail.",
+      "copy": "Bedrijfsevents, galabals, congressen en privéfeesten: elk belangrijk moment vastgelegd, met een authentiek verhaal. Ik werkte al met onder andere ING, Oracle, Cronos Groep en UGent.",
+      "photoAlt": "Gasten op een bedrijfsevenement",
+      "photo2Alt": "Sfeerbeeld van een evenement",
+      "clientsTitle": "Merken en locaties waarmee ik al samenwerkte"
+    },
+    "corporateServices": {
+      "eyebrow": "Diensten",
+      "title": "Wat bied ik aan?",
+      "s1Title": "Eventfotografie",
+      "s1Copy": "Foto's van je congres, gala of bedrijfsevent, van begin tot eind.",
+      "s2Title": "Congressen & keynotes",
+      "s2Copy": "Foto's van sprekers, panels en het publiek.",
+      "s3Title": "Portretten",
+      "s3Copy": "Portretten op locatie voor je website, LinkedIn of perskit.",
+      "s4Title": "Team- & groepsfoto's",
+      "s4Copy": "Foto's van teams, afdelingen of het hele bedrijf.",
+      "s5Title": "Promotiecontent",
+      "s5Copy": "Beelden voor social media, snel geleverd.",
+      "s6Title": "Photobooth",
+      "s6Copy": "Een photobooth waar gasten echt voor aanschuiven, met de foto's als blijvende herinnering."
+    },
+    "sportIntro": {
+      "eyebrow": "Voor clubs, teams & toernooien",
+      "title": "Foto's van je match,",
+      "lead2": "elke beslissende seconde.",
+      "copy": "Ik fotografeer wedstrijden, toernooien en sportdagen, van voetbal en wielrennen tot zelfs karting. Daarbij let ik zowel op de actie als op wat er naast het veld gebeurt. Je krijgt dus beelden die je kan gebruiken voor je website, je sponsors en je sociale media.",
+      "cta": "Plan je matchdag",
+      "photoAlt": "Sporter in actie tijdens een wedstrijd",
+      "photo2Alt": "Duel tijdens een straatvoetbaltoernooi"
+    },
+    "philosophy": {
+      "eyebrow": "Op social media",
+      "quote": "Gepost door de grootste namen",
+      "likes": "likes",
+      "footnote": "Deze posts bevatten foto's die ik in onderaanneming voor Mirco Photo maakte.",
+      "p1Copy": "Setting the tone for the new uni year in Gent & Leuven 🥵📚🕺💕",
+      "p2Copy": "Het weer kon de pret op @tdbtomorrow niet bederven! 😛🔥",
+      "p3Copy": "Oktober 2026!🤪"
+    },
+    "services": {
+      "eyebrow": "Diensten",
+      "night": {
+        "title": "Wat bied ik aan?",
+        "cta": "Vraag een offerte",
+        "s1Title": "Eventfotografie",
+        "s1Copy": "Foto's van je event, clubavond of festival, van het publiek tot de artiesten.",
+        "s2Title": "Artiestenportretten",
+        "s2Copy": "Portretten van artiesten en DJ's op locatie, voor Instagram en bookingpagina's.",
+        "s3Title": "Promotiecontent",
+        "s3Copy": "Foto's en korte video's voor sociale media en marketing.",
+        "s4Title": "Photobooth",
+        "s4Copy": "Een photobooth op je event activeert gasten om samen het ijs te breken, plezier te maken en hun foto's te delen."
+      },
+      "sport": {
+        "title": "Wat bied ik aan?",
+        "cta": "Neem contact op",
+        "s1Title": "Wedstrijden & toernooien",
+        "s1TitleShort": "Wedstrijden",
+        "s1Copy": "Ik volg de volledige wedstrijd, van de opwarming tot het eindsignaal.",
+        "s2Title": "Actieportretten",
+        "s2Copy": "Portretten van spelers tijdens het spel, bruikbaar voor teampagina's en sponsordossiers.",
+        "s3Title": "Sfeer & beleving",
+        "s3Copy": "Alles rond de wedstrijd: supporters, mascottes, de opwarming en wat er naast het veld gebeurt.",
+        "s4Title": "Highlights & social content",
+        "s4TitleShort": "Social content",
+        "s4Copy": "Een selectie van de beste beelden, klaar voor de sociale media van je club en het wedstrijdverslag."
+      }
+    },
+    "process": {
+      "eyebrow": "Werkwijze",
+      "night": {
+        "title": "Zo verloopt een nacht",
+        "cta": "Plan je nacht",
+        "s1Title": "Aankomst",
+        "s1Copy": "Ik kom aan voor de deuren opengaan en verken eerst de zaal.",
+        "s2Title": "Deuren open",
+        "s2Copy": "De eerste gasten komen binnen. Ik fotografeer dan zo onopvallend mogelijk.",
+        "s3Title": "Piekmoment",
+        "s3Copy": "De dansvloer staat vol. Ik loop rond en fotografeer de sfeer vanuit verschillende hoeken.",
+        "s4Title": "Afterglow",
+        "s4Copy": "Het laatste uur is rustiger. Dat levert vaak de mooiste beelden op.",
+        "s5Title": "Levering",
+        "s5Copy": "Binnen 3 tot 5 werkdagen ontvang je de bewerkte foto's. Een voorselectie kan ook sneller."
+      },
+      "sport": {
+        "title": "De match, op de klok",
+        "cta": "Plan je matchdag",
+        "s1Title": "Opwarming & verkenning",
+        "s1Copy": "Het licht en de zijlijn lezen voor er één speler opwarmt.",
+        "s2Title": "Aftrap",
+        "s2Copy": "Autofocus-tracking aan, sluitertijd al op bevriezen.",
+        "s3Title": "Rust",
+        "s3Copy": "Een kaart wisselen, een lens wisselen, een snelle blik op de beelden tot nu toe.",
+        "s4Title": "Eindsignaal",
+        "s4Copy": "Het fluitsignaal en de tien onbewaakte seconden die erop volgen.",
+        "s5Title": "Levering",
+        "s5Copy": "Een geselecteerde, kleurgecorrigeerde galerij, binnen 3 tot 5 werkdagen geleverd. Een voorselectie kan ook sneller."
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Ervaringen"
+    },
+    "work": {
+      "eyebrow": "Portfolio",
+      "eventTitle1": "Corporate fotografie",
+      "eventTitle2": "Eventfotografie",
+      "nightTitle1": "Nacht één",
+      "nightTitle2": "Nacht twee",
+      "sportTitle": "Recent sportwerk"
+    },
+    "nightlifeCta": {
+      "intro": "Plan je nacht",
+      "socials": "Boost je socials"
+    },
+    "corporateCta": {
+      "intro": "Plan je shoot",
+      "services": "Vraag een offerte"
+    }
+  },
+  "contact": {
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "booking": {
+        "question": "Hoe lang op voorhand boek ik best een fotograaf?",
+        "answer": "Voor evenementen en huwelijken raad ik aan om 4 tot 8 weken op voorhand te boeken. Voor kleinere opdrachten zoals portretten of bedrijfsfotografie is 1 tot 2 weken meestal voldoende. Last-minute boekingen zijn mogelijk afhankelijk van de beschikbaarheid."
+      },
+      "packages": {
+        "question": "Wat is inbegrepen in jullie fotografiepakketten?",
+        "answer": "Alle pakketten omvatten professionele nabewerking, foto's in hoge resolutie en levering via een privé online galerij. De duur van de reportage, het aantal foto's en eventuele extra's hangen af van het gekozen pakket."
+      },
+      "delivery": {
+        "question": "Wanneer ontvangen we de foto's?",
+        "answer": "De foto's worden meestal binnen 3 tot 5 werkdagen na de fotoshoot geleverd. Heb je ze sneller nodig, dan kan je eerst een voorselectie krijgen."
+      },
+      "travel": {
+        "question": "Reizen jullie voor opdrachten?",
+        "answer": "Ja. Ik ben gevestigd in Gent en werk doorheen Oost-Vlaanderen en België. Opdrachten buiten deze regio zijn mogelijk op aanvraag."
+      }
+    }
+  },
+  "contactform": {
+    "title": "Contactformulier",
+    "subtitle": "Heb je een vraag?",
+    "firstName": "Voornaam",
+    "surname": "Achternaam",
+    "email": "E-mail adres",
+    "location": "Locatie",
+    "dayStart": "Startdatum en -tijd",
+    "dayEnd": "Einddatum en -tijd",
+    "submitTime": "Klaar",
+    "submit": "Verstuur bericht",
+    "submitting": "Bezig met versturen...",
+    "success": "Bedankt! Je bericht is verstuurd. Je krijgt een bevestiging in je mailbox.",
+    "submitError": "Er ging iets mis bij het versturen van je bericht. Probeer het opnieuw.",
+    "addDay": "Nog een datum toevoegen",
+    "errors": {
+      "firstNameRequired": "Vul je voornaam in.",
+      "surnameRequired": "Vul je achternaam in.",
+      "emailInvalid": "Vul een geldig e-mailadres in.",
+      "phoneRequired": "Vul je telefoonnummer in.",
+      "phoneInvalid": "Vul een geldig telefoonnummer in.",
+      "locationRequired": "Vul een locatie in voor je evenement",
+      "atLeastOneDayRequired": "Voeg minstens één datum toe.",
+      "startRequired": "Selecteer een startdatum en -tijd.",
+      "endRequired": "Selecteer een einddatum en -tijd.",
+      "endAfterStart": "Einde moet na de start liggen.",
+      "messageTooShort": "Vertel me iets meer (minstens 10 tekens).",
+      "companyNameRequired": "Vul je bedrijfsnaam in.",
+      "vatInvalid": "Vul een geldig btw-nummer in, bv. BE0123.456.789."
+    },
+    "removeDay": "Datum verwijderen",
+    "phone": "Telefoonnummer",
+    "message": "Je bericht: waarmee kan ik je helpen?",
+    "company": {
+      "toggle": "Bedrijfsgegevens toevoegen",
+      "toggleHint": "Voor de facturatie: bedrijfsnaam, btw-nummer en adres",
+      "name": "Bedrijfsnaam",
+      "vat": "Btw-nummer",
+      "address": "Facturatieadres (optioneel)"
+    },
+    "dates": {
+      "toggle": "Datum & locatie toevoegen",
+      "toggleHint": "Shoot boeken? Laat me weten wanneer en waar."
+    }
+  },
+  "footer": {
+    "contact": "Contact",
+    "mail": "Mail",
+    "phone": "Tel",
+    "region": "Regio",
+    "regionValue": "Gent & Oost-Vlaanderen",
+    "vat": "BTW",
+    "ctaTitle": "Klaar om je shoot te boeken?",
+    "ctaSubtitle": "Neem gerust contact op, ik antwoord zo snel als mogelijk",
+    "referencesTitle": "Merken en locaties waarmee ik al samenwerkte",
+    "newsletterTitle": "Blijf op de hoogte",
+    "newsletterPlaceholder": "Jouw e-mailadres",
+    "newsletterButton": "Inschrijven",
+    "newsletterSuccess": "Bedankt! Je bent ingeschreven.",
+    "newsletterError": "Inschrijven mislukt. Probeer het later opnieuw.",
+    "sitemap": "Sitemap",
+    "legal": "Juridisch",
+    "privacyPolicy": "Privacybeleid",
+    "terms": "Algemene voorwaarden",
+    "cookiePolicy": "Cookiebeleid",
+    "credit": "Hendrik Senechal · Fotograaf in Gent"
+  },
+  "landing": {
+    "cta": "Bekijk portfolio",
+    "blogCta": "Lees de blog",
+    "blogDescription": "Verslagen van evenementen, locaties en artiesten.",
+    "contactDescription": "Heb je een project in gedachten? Neem gerust contact op.",
+    "contactCta": "Neem contact op",
+    "footerLabel": "Footer",
+    "swipeDown": "Swipe naar beneden"
+  },
+  "comingSoon": {
+    "title": "Binnenkort beschikbaar",
+    "description": "De blog wordt momenteel gebouwd. Kom snel nog eens terug.",
+    "cta": "Terug naar home",
+    "pageTitle": "Blog | HS Studio"
+  },
+  "legal": {
+    "eyebrow": "Juridisch",
+    "privacyPolicy": {
+      "title": "Privacybeleid",
+      "version": "Versie 1.0",
+      "lastUpdated": "Laatst bijgewerkt op 31 augustus 2026.",
+      "intro": "HS Studio hecht veel belang aan de bescherming van je persoonsgegevens. In dit privacybeleid leg ik uit welke gegevens ik verzamel wanneer je mijn website gebruikt of een aanvraag indient, waarom ik dat doe en welke rechten je hebt.",
+      "contact": {
+        "heading": "Contactgegevens",
+        "lines": [
+          "Hendrik Senechal",
+          "Gent, België",
+          "info@hsstudio.be",
+          "+32 478 68 30 11",
+          "BTW BE1023.786.005"
+        ]
+      },
+      "sections": [
+        {
+          "heading": "1. Wie is de verwerkingsverantwoordelijke?",
+          "body": "HS Studio (Hendrik Senechal), met ondernemingsnummer/BTW BE1023.786.005 en actief in Gent & Oost-Vlaanderen, is verantwoordelijk voor de verwerking van je persoonsgegevens zoals beschreven in dit beleid.\n\nVoor vragen over dit beleid of je gegevens kan je terecht op info@hsstudio.be of +32 478 68 30 11."
+        },
+        {
+          "heading": "2. Welke gegevens verzamel ik?",
+          "body": "Afhankelijk van hoe je met mij in contact komt, verwerk ik volgende gegevens:",
+          "list": [
+            "Identificatie- en contactgegevens: voornaam, achternaam, e-mailadres en telefoonnummer die je invult via het contactformulier",
+            "Aanvraaggegevens: het type aanvraag, locatie, datum en uur van je evenement, en de omschrijving of extra vragen die je meegeeft",
+            "Nieuwsbriefgegevens: het e-mailadres waarmee je je inschrijft op mijn nieuwsbrief",
+            "Beeldmateriaal: foto's en video's die tijdens een opdracht worden gemaakt, wanneer je klant bent",
+            "Technische gegevens: zoals je voorkeurstaal, verzameld tijdens je bezoek aan de website"
+          ]
+        },
+        {
+          "heading": "3. Waarom verwerk ik deze gegevens?",
+          "body": "Ik gebruik je gegevens uitsluitend voor volgende doeleinden:",
+          "list": [
+            "Om te antwoorden op je aanvraag en een offerte of voorstel op te maken",
+            "Om een overeenkomst met jou als klant voor te bereiden en uit te voeren",
+            "Om je de nieuwsbrief te versturen, indien je je hiervoor hebt ingeschreven",
+            "Om te voldoen aan mijn wettelijke en boekhoudkundige verplichtingen"
+          ]
+        },
+        {
+          "heading": "4. Rechtsgrond van de verwerking",
+          "body": "Ik verwerk je gegevens op basis van je toestemming (bv. bij inschrijving op de nieuwsbrief), de uitvoering van een overeenkomst of precontractuele stappen (bv. bij een offerteaanvraag), mijn gerechtvaardigd belang om je aanvraag te beantwoorden, of een wettelijke verplichting (bv. boekhouding)."
+        },
+        {
+          "heading": "5. Hoe lang bewaar ik je gegevens?",
+          "body": "Ik bewaar je gegevens niet langer dan nodig is voor de doeleinden waarvoor ze werden verzameld. Aanvraag- en contactgegevens bewaar ik maximaal 2 jaar na het laatste contact, tenzij een langere bewaartermijn wettelijk verplicht is (bv. boekhoudkundige stukken). Je kan je op elk moment uitschrijven uit de nieuwsbrief."
+        },
+        {
+          "heading": "6. Deel ik je gegevens met derden?",
+          "body": "Ik verkoop je gegevens nooit aan derden. Ik kan wel beroep doen op betrouwbare dienstverleners (zoals mijn hostingprovider of software voor e-mailverkeer) die in mijn opdracht en volgens mijn instructies gegevens verwerken. Gegevens worden enkel gedeeld met derden wanneer dit wettelijk verplicht is."
+        },
+        {
+          "heading": "7. Beveiliging",
+          "body": "Ik neem passende technische en organisatorische maatregelen om je gegevens te beschermen tegen verlies, misbruik of ongeoorloofde toegang."
+        },
+        {
+          "heading": "8. Beeldmateriaal en portretrecht",
+          "body": "Beelden die tijdens een opdracht voor een klant worden gemaakt, worden enkel gebruikt in mijn portfolio, op mijn website of sociale media wanneer daarvoor uitdrukkelijk toestemming is gegeven of dit contractueel is overeengekomen. Wens je dat beeldmateriaal waarop jij herkenbaar bent niet langer wordt gebruikt, neem dan contact met mij op."
+        },
+        {
+          "heading": "9. Cookies",
+          "body": "Voor meer informatie over het gebruik van cookies op mijn website verwijs ik naar mijn cookiebeleid."
+        },
+        {
+          "heading": "10. Jouw rechten",
+          "body": "Je hebt steeds het recht om:",
+          "list": [
+            "Inzage te vragen in de gegevens die ik van jou verwerk",
+            "Onjuiste of onvolledige gegevens te laten verbeteren",
+            "Te vragen om je gegevens te laten verwijderen",
+            "Je toestemming op elk moment in te trekken of je te verzetten tegen de verwerking",
+            "Een klacht in te dienen bij de Gegevensbeschermingsautoriteit (www.gegevensbeschermingsautoriteit.be)"
+          ]
+        },
+        {
+          "heading": "11. Wijzigingen aan dit beleid",
+          "body": "Ik kan dit privacybeleid van tijd tot tijd aanpassen. De meest recente versie is steeds beschikbaar op mijn website, met vermelding van de datum van laatste wijziging bovenaan deze pagina."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Algemene voorwaarden",
+      "version": "Versie 1.0",
+      "lastUpdated": "Laatst bijgewerkt op 31 augustus 2026.",
+      "intro": "Deze algemene voorwaarden zijn van toepassing op alle offertes, overeenkomsten en diensten van HS Studio (Hendrik Senechal), BTW BE1023.786.005. Door een opdracht te bevestigen, ga je akkoord met deze voorwaarden.",
+      "contact": {
+        "heading": "Contactgegevens",
+        "lines": [
+          "Hendrik Senechal",
+          "Gent, België",
+          "info@hsstudio.be",
+          "+32 478 68 30 11",
+          "BTW BE1023.786.005"
+        ]
+      },
+      "sections": [
+        {
+          "heading": "1. Toepasselijkheid",
+          "body": "Deze voorwaarden zijn van toepassing op elke offerte en overeenkomst tussen HS Studio en de klant, tenzij uitdrukkelijk en schriftelijk anders is overeengekomen."
+        },
+        {
+          "heading": "2. Offertes en totstandkoming van de overeenkomst",
+          "body": "Offertes van HS Studio zijn vrijblijvend en blijven 30 dagen geldig, tenzij anders vermeld. De overeenkomst komt pas tot stand na schriftelijke bevestiging (waaronder per e-mail) door beide partijen."
+        },
+        {
+          "heading": "3. Prijzen en betaling",
+          "body": "Alle prijzen zijn, tenzij anders vermeld, exclusief btw. Voor opdrachten kan een voorschot worden gevraagd bij bevestiging. Facturen zijn betaalbaar binnen 14 dagen na factuurdatum. Bij laattijdige betaling is van rechtswege en zonder ingebrekestelling verwijlrente verschuldigd, evenals een forfaitaire schadevergoeding van 10% van het factuurbedrag met een minimum van 50 euro."
+        },
+        {
+          "heading": "4. Annulering en verplaatsing",
+          "body": "Annuleert de klant een bevestigde opdracht, dan is een vergoeding verschuldigd afhankelijk van het tijdstip van annulering: kosteloos tot 14 dagen voor de opdracht, 50% van de overeengekomen prijs bij annulering tussen 14 en 7 dagen voordien, en 100% bij annulering minder dan 7 dagen voordien of bij no-show. Een opdracht verplaatsen kan mits tijdige communicatie en in onderling overleg, afhankelijk van beschikbaarheid."
+        },
+        {
+          "heading": "5. Uitvoering van de opdracht",
+          "body": "HS Studio voert elke opdracht naar best vermogen uit. Bij opdrachten in openlucht kunnen weersomstandigheden het verloop beïnvloeden; in dat geval wordt in overleg met de klant naar een oplossing gezocht. De klant zorgt voor tijdige en correcte informatie (locatie, tijdstip, contactpersoon) en voor toegang tot de locatie."
+        },
+        {
+          "heading": "6. Levering van het beeldmateriaal",
+          "body": "Na de opdracht selecteert en bewerkt HS Studio het beeldmateriaal volgens haar eigen stijl. De levertermijn wordt bij bevestiging van de opdracht meegedeeld en bedraagt doorgaans enkele weken. Ruwe, onbewerkte bestanden worden niet geleverd, tenzij dit uitdrukkelijk werd overeengekomen."
+        },
+        {
+          "heading": "7. Auteursrecht en gebruiksrecht",
+          "body": "HS Studio behoudt het auteursrecht op alle door haar gemaakte beelden. De klant ontvangt een gebruiksrecht voor het overeengekomen, persoonlijke of commerciële gebruik. Zonder uitdrukkelijke toestemming mag beeldmateriaal niet bewerkt, doorverkocht of aan derden in licentie gegeven worden.\n\nHS Studio mag het beeldmateriaal, tenzij anders overeengekomen, gebruiken voor haar eigen portfolio, website en sociale media ter promotie van haar diensten."
+        },
+        {
+          "heading": "8. Aansprakelijkheid",
+          "body": "HS Studio is enkel aansprakelijk voor schade die het rechtstreekse gevolg is van een bewezen fout, en dit beperkt tot het bedrag van de overeengekomen opdracht. HS Studio is niet aansprakelijk voor overmacht, technische defecten aan apparatuur, of verlies van beeldmateriaal door omstandigheden buiten haar controle. Er wordt steeds gestreefd naar back-up van het materiaal, zonder dat dit een resultaatsverbintenis inhoudt."
+        },
+        {
+          "heading": "9. Klachten",
+          "body": "Klachten over de uitvoering van de opdracht of het geleverde beeldmateriaal dienen binnen de 8 dagen na levering schriftelijk gemeld te worden via info@hsstudio.be."
+        },
+        {
+          "heading": "10. Toepasselijk recht en geschillen",
+          "body": "Op alle overeenkomsten met HS Studio is het Belgisch recht van toepassing. Bij een geschil zijn enkel de rechtbanken van het gerechtelijk arrondissement Oost-Vlaanderen bevoegd."
+        }
+      ]
+    },
+    "cookiePolicy": {
+      "title": "Cookiebeleid",
+      "version": "Versie 1.0",
+      "lastUpdated": "Laatst bijgewerkt op 31 augustus 2026.",
+      "intro": "Dit cookiebeleid legt uit wat cookies zijn en hoe HS Studio hiermee omgaat op www.hsstudio.be.",
+      "contact": {
+        "heading": "Contactgegevens",
+        "lines": [
+          "Hendrik Senechal",
+          "Gent, België",
+          "info@hsstudio.be",
+          "+32 478 68 30 11",
+          "BTW BE1023.786.005"
+        ]
+      },
+      "sections": [
+        {
+          "heading": "1. Wat zijn cookies?",
+          "body": "Cookies zijn kleine tekstbestanden die door een website op je toestel worden geplaatst om informatie te onthouden, bijvoorbeeld over je voorkeuren of je bezoek."
+        },
+        {
+          "heading": "2. Welke cookies gebruik ik?",
+          "body": "Mijn website maakt momenteel geen gebruik van tracking- of marketingcookies. Ik plaats enkel technisch noodzakelijke functionaliteit die vereist is voor het correct laten werken van de website. Er worden geen gegevens verzameld voor advertentiedoeleinden."
+        },
+        {
+          "heading": "3. Cookies van derden",
+          "body": "Mijn website bevat links naar externe platformen zoals Instagram, Facebook, LinkedIn en WhatsApp. Wanneer je op deze links klikt, verlaat je mijn website en kunnen deze platformen hun eigen cookies plaatsen. Ik heb geen controle over deze cookies; raadpleeg het cookiebeleid van het betreffende platform voor meer informatie."
+        },
+        {
+          "heading": "4. Toekomstig gebruik",
+          "body": "Indien ik in de toekomst analytische of marketingcookies zou toevoegen, zal ik hiervoor eerst je uitdrukkelijke toestemming vragen via een cookiebanner en dit beleid actualiseren."
+        },
+        {
+          "heading": "5. Cookies beheren",
+          "body": "Je kan cookies steeds beheren, blokkeren of verwijderen via de instellingen van je browser. Hou er rekening mee dat het uitschakelen van bepaalde cookies de werking van sommige websites kan beïnvloeden."
+        },
+        {
+          "heading": "6. Wijzigingen aan dit beleid",
+          "body": "Ik kan dit cookiebeleid aanpassen wanneer nodig. De meest recente versie is steeds beschikbaar op mijn website."
+        },
+        {
+          "heading": "7. Contact",
+          "body": "Heb je vragen over dit cookiebeleid? Neem contact op via info@hsstudio.be of +32 478 68 30 11."
+        }
+      ]
+    }
+  },
+  "timepicker": {
+    "hour": "Uur",
+    "minute": "Minuut",
+    "period": "AM/PM"
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "copy": "De pagina die je zoekt bestaat niet of is verplaatst.",
+    "backHome": "Terug naar home",
+    "cta": "Boek een shoot"
+  },
+  "common": {
+    "fiveStars": "5 op 5 sterren",
+    "close": "Sluiten",
+    "previous": "Vorige",
+    "next": "Volgende"
+  },
+  "seo": {
+    "home": {
+      "title": "HS Studio – Hendrik Senechal | Fotograaf in Gent & Oost-Vlaanderen",
+      "description": "HS Studio is de fotostudio van Hendrik Senechal, fotograaf uit Gent. Eventfotografie, nightlife-, corporate en sportfotografie in Gent, Oost-Vlaanderen en heel Vlaanderen.",
+      "name": "Home",
+      "h1": "HS Studio – Hendrik Senechal, fotograaf in Gent en Oost-Vlaanderen voor events, nightlife, bedrijven en sport"
+    },
+    "contact": {
+      "title": "Contact – fotograaf boeken in Gent | HS Studio",
+      "description": "Boek fotograaf Hendrik Senechal (HS Studio) voor je event, clubavond, bedrijfsevent of wedstrijd. Vraag een offerte aan. Gevestigd in Gent, actief in heel Vlaanderen.",
+      "name": "Contact"
+    },
+    "galleryAlt": "{{title}} – foto {{n}} door Hendrik Senechal, HS Studio",
+    "event": {
+      "title": "Eventfotograaf & corporate fotograaf in Gent | HS Studio",
+      "description": "Eventfotograaf en corporate fotograaf Hendrik Senechal (HS Studio) fotografeert bedrijfsevents, congressen, galabals en privéfeesten in Gent, Oost-Vlaanderen en Vlaanderen.",
+      "name": "Event- & corporate fotografie",
+      "h1": "Eventfotograaf en corporate fotograaf in Gent – HS Studio"
+    },
+    "nightlife": {
+      "title": "Nightlife fotograaf in Gent & Vlaanderen | HS Studio",
+      "description": "Nightlife fotograaf Hendrik Senechal (HS Studio) fotografeert clubnachten, fuiven en festivals in Gent, Oost-Vlaanderen en heel Vlaanderen. Ook artiestenportretten en photobooth.",
+      "name": "Nightlifefotografie",
+      "h1": "Nightlife fotograaf in Gent en Vlaanderen – HS Studio"
+    },
+    "sport": {
+      "title": "Sportfotograaf in Gent & Oost-Vlaanderen | HS Studio",
+      "description": "Sportfotograaf Hendrik Senechal (HS Studio) fotografeert wedstrijden, toernooien en sportevents in Gent en Oost-Vlaanderen, voor je website, sponsors en sociale media.",
+      "name": "Sportfotografie",
+      "h1": "Sportfotograaf in Gent en Oost-Vlaanderen – HS Studio"
+    },
+    "about": {
+      "title": "Hendrik Senechal – fotograaf in Gent | HS Studio",
+      "description": "Hendrik Senechal is fotograaf, designer en developer uit Gent en de persoon achter HS Studio. Event-, nightlife- en corporate fotografie in Oost-Vlaanderen en Vlaanderen.",
+      "name": "Over mij"
+    },
+    "privacyPolicy": {
+      "title": "Privacybeleid | HS Studio",
+      "description": "Hoe HS Studio je persoonsgegevens verzamelt, gebruikt en beschermt.",
+      "name": "Privacybeleid"
+    },
+    "terms": {
+      "title": "Algemene voorwaarden | HS Studio",
+      "description": "De algemene voorwaarden voor offertes, opdrachten en beeldmateriaal van HS Studio.",
+      "name": "Algemene voorwaarden"
+    },
+    "cookiePolicy": {
+      "title": "Cookiebeleid | HS Studio",
+      "description": "Welke cookies de website van HS Studio gebruikt en waarom.",
+      "name": "Cookiebeleid"
+    },
+    "notFound": {
+      "title": "Pagina niet gevonden | HS Studio"
+    },
+    "person": {
+      "jobTitle": "Fotograaf",
+      "description": "Fotograaf uit Gent, gespecialiseerd in eventfotografie, nightlifefotografie, corporate fotografie en sportfotografie."
+    }
+  }
+}

@@ -1,0 +1,391 @@
+@import 'tailwindcss';
+
+/* Load-in reveal for above-the-fold content (e.g. full-screen heroes) that's
+ * visible the instant the page mounts, so it can't rely on the scroll-driven
+ * [data-aos] IntersectionObserver in main.jsx — that observer shrinks its
+ * root by 120px from the bottom, so content anchored near the bottom of a
+ * h-screen section (like a hero's CTA row) can sit outside it on first
+ * paint and only animate once you scroll. This runs unconditionally on
+ * mount instead. Stagger siblings with an inline `animationDelay`.
+ */
+/* "Tap me" nudge for the arrow on the mobile landing slides: Tailwind's
+   animate-bounce (25% of the icon's size, every second, no pause), turned
+   sideways. */
+@keyframes nudge-x {
+  0%, 100% {
+    transform: translateX(-25%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+.animate-nudge-x {
+  animation: nudge-x 1s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-nudge-x { animation: none; }
+}
+
+/* Progress bar for an auto-advancing list (corporate services, mobile):
+   duration is set inline to match the cycle. */
+@keyframes cycle-progress {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+.animate-cycle-progress {
+  animation: cycle-progress linear forwards;
+}
+
+/* Service-card plus hint (nightlife): each card's plus gets one slow
+   pulse (~1.6s) per cycle; the cycle (cards x 1.5s + 3s rest) and a
+   per-card delay, both set inline, make them take turns. Percentages are
+   tuned for the 4-card / 9s cycle. */
+@keyframes plus-turn {
+  0%, 18%, 100% {
+    transform: scale(1);
+    border-color: rgb(255 255 255 / 0.3);
+    color: rgb(255 255 255 / 0.7);
+  }
+  9% {
+    transform: scale(1.25);
+    border-color: #fbb81f;
+    color: #ffd140;
+  }
+}
+
+.animate-plus-turn {
+  animation-name: plus-turn;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-plus-turn { animation: none; }
+}
+
+@keyframes hero-reveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-reveal {
+  animation: hero-reveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Swiper: continuous linear autoplay + bar-style pagination (team section) */
+.swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+
+.swiper-pagination {
+  bottom: 0 !important;
+  padding-bottom: 20px;
+}
+
+.swiper-pagination-bullet {
+  width: 40px;
+  height: 6px;
+  margin: 0 6px;
+  border-radius: 1px;
+  background: #00000033;
+  opacity: 1;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.swiper-pagination-bullet-active {
+  background: #fbb81f;
+  transform: scale(1.1);
+}
+
+@media (max-width: 1279px) {
+  .justify-center-last {
+    text-align: justify;
+    text-align-last: center;
+  }
+}
+
+.simplebar-scrollbar:before {
+  background-image: var(--background-image-gold-gradient-mid);
+  opacity: 0.85;
+}
+.simplebar-track {
+  right: 2px;
+}
+
+/* Brand-colored native scrollbars (Firefox) */
+:root {
+  scrollbar-width: thin;
+  scrollbar-color: #fbb81f rgba(0, 0, 0, 0.08);
+}
+
+/* Brand-colored native scrollbars (Chromium/WebKit) */
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background-image: var(--background-image-gold-gradient-mid);
+  border-radius: 9999px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  opacity: 0.85;
+}
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* HS Studio gold (logo colour #FFC110) */
+  --color-gold-100: #ffd140;
+  --color-gold-200: #fcc431;
+  --color-gold-300: #fbb81f;
+  --color-gold-400: #f7ad0e;
+  --color-gold-500: #ffd46e;
+
+  --background-image-gold-gradient:
+    linear-gradient(
+      to right,
+      #ffd140 0%,
+      #fcc431 35%,
+      #fbb81f 70%,
+      #f7ad0e 100%
+    );
+
+  /* A shade deeper than the fill gradient so gold text stays legible on
+     the white pages too. */
+  --background-image-gold-gradient-text:
+    linear-gradient(
+      to right,
+      #fbb81f 0%,
+      #f7ad0e 50%,
+      #e69500 100%
+    );
+
+  /* Just the middle two stops of the main gradient (gold-200 → gold-300) */
+  --background-image-gold-gradient-mid:
+    linear-gradient(
+      to bottom,
+      #fcc431 0%,
+      #fbb81f 100%
+    );
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+@layer utilities {
+  .gold-bg {
+    background-image: var(--background-image-gold-gradient);
+  }
+
+  .gold-text {
+    background-image: var(--background-image-gold-gradient-text);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  .nav-link {
+    position: relative;
+    padding-bottom: 4px;
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0;
+    background-image: var(--background-image-gold-gradient-text);
+    transition: width 0.3s ease;
+  }
+
+  .nav-link:hover::after,
+  .group:hover .nav-link::after {
+    width: 100%;
+  }
+
+  /* Same hover underline, but on an inline span so it sits under the last
+     line only, as wide as that line - .nav-link spans the whole box, which
+     runs past the words once a label wraps onto two lines. An absolute
+     child of a wrapped inline is placed against the box running from the
+     first line's start to the last line's end (and that last line's
+     bottom), so with left-aligned text 100% is exactly the last line. */
+  .link-underline {
+    position: relative;
+    padding-bottom: 4px;
+  }
+
+  .link-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0;
+    background-image: var(--background-image-gold-gradient-text);
+    transition: width 0.3s ease;
+  }
+
+  a:hover > .link-underline::after {
+    width: 100%;
+  }
+
+  /* Hides a native scrollbar on an element that still scrolls (e.g. a
+     nested snap-scroll reel) without touching the app-wide SimpleBar
+     scrollbar used everywhere else (see main.jsx). */
+  .scrollbar-hidden {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* The reel-style mobile landing (see landing.jsx) wants zero visible
+     scroll UI, reels/shorts-style — including the app-wide SimpleBar
+     scrollbar (see main.jsx), which SimpleBar renders as a separate
+     .simplebar-track element outside the page's own component tree, so it
+     can't be reached with a class scoped to that page's own markup. Home
+     toggles this class on <body> instead while mounted. SimpleBar's own
+     CSS already hides the *native* scrollbar underneath (scrollbar-width:
+     none on .simplebar-content-wrapper), so hiding just its custom track
+     leaves nothing else to suppress. */
+  body.hide-page-scrollbar .simplebar-track {
+    display: none;
+  }
+
+  /* Mobile: no scrollbar at all while the navbar menu is open - neither the
+     page's SimpleBar track nor the menu panel's own (it still scrolls). */
+  @media (max-width: 639px) {
+    body.menu-open .simplebar-track {
+      display: none;
+    }
+
+    body.menu-open .menu-panel {
+      scrollbar-width: none;
+    }
+
+    body.menu-open .menu-panel::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+
+/* Phone input — matches the fieldClass token used across the form */
+.PhoneInput {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  border-radius: 0.75rem; /* rounded-xl */
+  border: 1px solid rgba(255, 255, 255, 0.1); /* border-white/10 */
+  background-color: #232323; /* opaque bg-white/5 over neutral-900, so no grid shows through */
+  padding: 0.75rem 1rem; /* px-4 py-3 */
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.PhoneInput:focus-within {
+  border-color: rgba(251, 184, 31, 0.6); /* gold-300/60 */
+  box-shadow: 0 0 0 1px rgba(251, 184, 31, 0.6);
+}
+
+/* Light variant — used on the white/pastel ContactForm cards. Declared
+   before the error rules below so an errored phone field always stays red
+   regardless of variant (same specificity, so source order decides). */
+.phone-input-light.PhoneInput {
+  border-color: #d4d4d4; /* border-neutral-300 */
+  background-color: #f5f5f5; /* bg-neutral-100 */
+}
+
+.phone-input-light .PhoneInputInput {
+  color: rgb(23, 23, 23); /* text-neutral-900 */
+}
+
+.phone-input-light .PhoneInputInput::placeholder {
+  color: rgba(23, 23, 23, 0.4); /* placeholder-neutral-900/40 */
+}
+
+.phone-input-light .PhoneInputCountrySelect {
+  color: rgb(23, 23, 23);
+}
+
+.phone-input-light .PhoneInputCountrySelect option {
+  background-color: white;
+  color: rgb(23, 23, 23);
+}
+
+/* Strong variant — the pastel ContactForm card (mid-tone, not near-black),
+   needs a more opaque overlay than the plain dark variant to stay legible.
+   Text itself is already white via the base .PhoneInputInput rule below. */
+.phone-input-strong.PhoneInput {
+  border-color: rgba(255, 255, 255, 0.25); /* border-white/25 */
+  background-color: rgba(255, 255, 255, 0.15); /* bg-white/15 */
+}
+
+.phone-input-strong .PhoneInputInput::placeholder {
+  color: white;
+}
+
+.phone-input-error.PhoneInput {
+  border-color: rgb(239, 68, 68); /* red-500 */
+  background-color: rgba(239, 68, 68, 0.05); /* red-500/5 */
+}
+
+.phone-input-error.PhoneInput:focus-within {
+  border-color: rgb(239, 68, 68);
+  box-shadow: 0 0 0 1px rgb(239, 68, 68);
+}
+
+.PhoneInputInput {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+}
+
+.PhoneInputInput::placeholder {
+  color: rgba(255, 255, 255, 0.4); /* placeholder-white/40 */
+}
+
+.PhoneInputCountry {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.PhoneInputCountrySelect {
+  background: transparent;
+  color: white;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.PhoneInputCountrySelect option {
+  background-color: rgb(23, 23, 23); /* neutral-900, for the dropdown list */
+  color: white;
+}
+
+.PhoneInputCountryIcon {
+  border-radius: 2px;
+  box-shadow: none;
+}
