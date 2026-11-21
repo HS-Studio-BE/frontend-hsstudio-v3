@@ -19,14 +19,18 @@ const STATS = [
  * part in the intro's cascade: pass `revealed` and the step of the first
  * stat (`cascadeFrom`); each following stat is one step later.
  */
-export default function IntroStats({ dark = false, compact = false, className = 'mt-26', revealed, cascadeFrom }) {
+// `wide` (compact only, used on the about page): from lg the row aligns
+// left and adds the fourth stat back, since the copy column has room.
+export default function IntroStats({ dark = false, compact = false, wide = false, className = 'mt-26', revealed, cascadeFrom }) {
   const { t } = useTranslation();
-  const stats = compact ? STATS.filter((s) => s.key !== 'clients') : STATS;
+  const stats = compact && !wide ? STATS.filter((s) => s.key !== 'clients') : STATS;
 
   return (
     <dl
       className={`${className} grid ${
-        compact ? 'grid-cols-3 gap-x-6' : 'grid-cols-2 gap-x-8 gap-y-8 lg:flex lg:justify-between'
+        compact
+          ? `grid-cols-3 gap-x-6 ${wide ? 'lg:grid-cols-4' : ''}`
+          : 'grid-cols-2 gap-x-8 gap-y-8 lg:flex lg:justify-between'
       }`}
       {...(compact ? {} : { 'data-aos': 'fade-up' })}
     >
@@ -36,7 +40,11 @@ export default function IntroStats({ dark = false, compact = false, className = 
         return (
           <div
             key={s.key}
-            className={compact ? 'text-center' : 'py-4 text-center lg:text-left'}
+            className={
+              compact
+                ? `text-center ${wide ? 'lg:text-left' : ''} ${wide && s.key === 'clients' ? 'hidden lg:block' : ''}`
+                : 'py-4 text-center lg:text-left'
+            }
             style={cascadeFrom === undefined ? undefined : cascadeStyle(revealed, cascadeFrom + i)}
           >
             <dt className="sr-only">{label}</dt>

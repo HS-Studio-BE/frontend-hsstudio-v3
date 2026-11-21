@@ -212,7 +212,7 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
                     onMouseEnter={() => setActiveIndex(i)}
                     onFocus={() => setActiveIndex(i)}
                     onClick={() => setActiveIndex(i)}
-                    className={`cursor-pointer rounded-sm px-4 py-2.5 outline-none transition-colors duration-300 lg:cursor-default lg:px-6 lg:py-5
+                    className={`cursor-pointer rounded-sm px-4 py-2 outline-none transition-colors duration-300 lg:cursor-default lg:px-6 lg:py-4
                       ${isActive ? (dark ? 'bg-white/5' : 'bg-neutral-100') : ''}`}
                   >
 
@@ -234,7 +234,7 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
                           ${isActive ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}
                         >
                           <p className="overflow-hidden">
-                            <span className={`block pt-3 max-w-lg leading-relaxed lg:translate-x-2 ${dark ? 'text-white/60' : 'text-neutral-600'} lg:pr-2`}>
+                            <span className={`block pt-1.5 max-w-lg leading-relaxed lg:translate-x-2 ${dark ? 'text-white/60' : 'text-neutral-600'} lg:pr-2`}>
                               {s.copy}
                             </span>
                           </p>

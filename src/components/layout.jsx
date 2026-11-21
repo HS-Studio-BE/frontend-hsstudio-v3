@@ -62,7 +62,9 @@ export default function Layout() {
       <Suspense fallback={<div className="min-h-screen" />}>
         <Outlet />
       </Suspense>
-      <div className={isHomeRoute ? 'hidden md:block' : ''}>
+      {/* On the home route the footer is the desktop landing's second snap
+          point (see landing.jsx); on mobile the feed renders its own. */}
+      <div className={isHomeRoute ? 'hidden md:block md:snap-end' : ''}>
         <Footer />
       </div>
     </>

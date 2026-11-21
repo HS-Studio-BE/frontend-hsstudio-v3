@@ -1,7 +1,7 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, ChevronDown } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 import Footer from '../footer.jsx';
 import WashiTape from '../general/washi-tape.jsx';
@@ -11,6 +11,7 @@ import eventImg from '../../assets/landing/event.jpg';
 import nightlifeImg from '../../assets/landing/nightlife.jpg';
 import blogImg from '../../assets/landing/blog.jpg';
 import contactImg from '../../assets/landing/contact.jpg';
+import avatarImg from '../../assets/about/presspic-camera.jpg';
 
 /**
  * Landing
@@ -27,8 +28,8 @@ import contactImg from '../../assets/landing/contact.jpg';
  * and are each a doorway (sport/event/nightlife → portfolio, blog → the
  * blog, contact → contact form). Hovering a tile grows its row/column
  * tracks (shrinking the others), lifts it, dims its neighbours, and reveals
- * a short description + CTA. Below md it becomes a reels-style vertical
- * swipe, with the footer folded in as the last slide.
+ * a short description + CTA. Below md it becomes an Instagram-style feed,
+ * with the footer at the end.
  *
  * Every tile (and every mobile slide) is mounted like the about portrait:
  * a dark film-mount frame, with the text written on its bottom strip
@@ -45,7 +46,7 @@ const SLOTS = {
 // The three wide tiles have room for the link beside the description.
 const WIDE_SLOTS = ['top', 'center', 'bottom'];
 
-// Mobile only: slides alternate their tilt and tape, like prints in a stack.
+// Mobile only: feed posts alternate their tilt and tape, like prints in a stack.
 const MOBILE_FRAMES = [
   { tilt: '-rotate-2', tape: 'left-8 -rotate-6' },
   { tilt: 'rotate-2', tape: 'right-8 rotate-3' },
@@ -146,158 +147,195 @@ export default function Landing() {
   );
 }
 
+// How far (in wheel pixels, ~6 notches of a mouse wheel) you have to keep
+// scrolling down from the top of the desktop landing before it moves on to
+// the footer.
+const PULL_THRESHOLD = 600;
+
 function DesktopLanding() {
   const [hovered, setHovered] = useState(null);
   const { lang } = useParams();
   const { t } = useTranslation();
+
+  const pullRef = useRef(null);
+
+  // Desktop: the page snaps between the bento and the footer (the footer's
+  // wrapper in layout.jsx is the second snap point). Browsers snap in the
+  // scroll's direction, so on its own any nudge would jump to the footer;
+  // instead, scrolling down from the top builds up a "pull" - the bento
+  // gives a little and springs back - and only a scroll past
+  // PULL_THRESHOLD carries on to the footer. The page scrolls inside
+  // SimpleBar's wrapper, not the document, so this all goes on that.
+  useEffect(() => {
+    const scroller = document.querySelector('.simplebar-content-wrapper') ?? document.documentElement;
+    const desktop = window.matchMedia('(min-width: 48rem)');
+    let pull = 0;
+    let idle;
+
+    const setPull = (px, settle) => {
+      const el = pullRef.current;
+      if (!el) return;
+      el.style.transition = settle ? 'translate 600ms cubic-bezier(0.22,1,0.36,1)' : 'translate 90ms linear';
+      el.style.translate = px ? `0 ${-px}px` : '';
+    };
+    const release = () => {
+      pull = 0;
+      setPull(0, true);
+    };
+
+    const onWheel = (e) => {
+      if (!desktop.matches || scroller.scrollTop > 2 || e.deltaY <= 0) return;
+      e.preventDefault();
+      pull += e.deltaMode === 1 ? e.deltaY * 40 : e.deltaY;
+      clearTimeout(idle);
+      if (pull >= PULL_THRESHOLD) {
+        release();
+        scroller.scrollTo({ top: scroller.scrollHeight, behavior: 'smooth' });
+        return;
+      }
+      setPull(Math.min(pull * 0.1, 56), false);
+      idle = setTimeout(release, 260);
+    };
+
+    const applySnap = () => {
+      scroller.style.scrollSnapType = desktop.matches ? 'y mandatory' : '';
+    };
+    applySnap();
+    desktop.addEventListener('change', applySnap);
+    scroller.addEventListener('wheel', onWheel, { passive: false });
+
+    return () => {
+      clearTimeout(idle);
+      desktop.removeEventListener('change', applySnap);
+      scroller.removeEventListener('wheel', onWheel);
+      scroller.style.scrollSnapType = '';
+    };
+  }, []);
 
   const isDimmed = (slot) => hovered !== null && hovered !== slot;
   const cols = COLS[hovered ?? 'default'];
   const rows = ROWS[hovered ?? 'default'];
 
   return (
-    <div
-      className="hidden w-full gap-4 overflow-hidden bg-black p-3 pt-4 md:grid md:h-screen md:grid-cols-(--cols) md:grid-rows-(--rows) md:transition-[grid-template-columns,grid-template-rows] md:duration-1400 md:ease-[cubic-bezier(0.22,1,0.36,1)]"
-      style={{ '--cols': cols, '--rows': rows }}
-      onMouseLeave={() => setHovered(null)}
-    >
-      {Object.entries(LAYOUT).map(([slot, contentKey]) => (
-        <Tile
-          key={slot}
-          slot={slot}
-          area={SLOTS[slot].area}
-          tape={SLOTS[slot].tape}
-          tile={CONTENT[contentKey]}
-          active={hovered === slot}
-          dimmed={isDimmed(slot)}
-          lang={lang}
-          t={t}
-          onEnter={() => setHovered(slot)}
-        />
-      ))}
+    // Outer: the snap point, standing still, its black showing through the
+    // gap the pull opens at the bottom. Inner: the element the pull moves
+    // (the grid's own transition is busy with the hover-grow).
+    <div className="hidden bg-black md:block md:snap-start">
+      <div ref={pullRef}>
+        <div
+          className="hidden w-full gap-4 overflow-hidden bg-black p-3 pt-4 md:grid md:h-screen md:grid-cols-(--cols) md:grid-rows-(--rows) md:transition-[grid-template-columns,grid-template-rows] md:duration-1400 md:ease-[cubic-bezier(0.22,1,0.36,1)]"
+          style={{ '--cols': cols, '--rows': rows }}
+          onMouseLeave={() => setHovered(null)}
+        >
+          {Object.entries(LAYOUT).map(([slot, contentKey]) => (
+            <Tile
+              key={slot}
+              slot={slot}
+              area={SLOTS[slot].area}
+              tape={SLOTS[slot].tape}
+              tile={CONTENT[contentKey]}
+              active={hovered === slot}
+              dimmed={isDimmed(slot)}
+              lang={lang}
+              t={t}
+              onEnter={() => setHovered(slot)}
+            />
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
 
-// One more "slide" beyond the tiles, for the footer folded into the end of
-// the reel - only a shared index for the dot rail and scroll math.
-const FOOTER_INDEX = MOBILE_ORDER.length;
-
 /**
  * MobileLanding
- * Full-screen, one-section-per-viewport version for small screens: swipe
- * (or scroll) vertically through the same tiles reels/shorts-style, with
- * scroll-snap doing the paging. A bouncing chevron hints that the page is
- * scrollable until the visitor moves past the first section, and a dot
- * rail on the right edge tracks + lets you jump to the current section
- * (or the footer, folded in as one final, taller slide).
+ * Small screens get an Instagram-style feed in the site's print style: the
+ * same five tiles as posts that snap into place one by one, each a dark
+ * film-mount print with tape and a slight tilt, a post header (avatar,
+ * handle, typed "Nº · mm") and a caption. Each post is a
+ * doorway to its page. The footer closes the feed.
  */
 function MobileLanding() {
-  const [activeIndex, setActiveIndex] = useState(0);
-  const containerRef = useRef(null);
   const { lang } = useParams();
   const { t } = useTranslation();
 
-  const handleScroll = () => {
-    const el = containerRef.current;
-    if (!el) return;
-    // Tiles are exactly one viewport tall; the footer slide is taller, so
-    // clamp to its own dot once scrolled into it.
-    const index = Math.min(Math.round(el.scrollTop / el.clientHeight), FOOTER_INDEX);
-    setActiveIndex((prev) => (prev === index ? prev : index));
-  };
-
-  const scrollToIndex = (index) => {
-    const el = containerRef.current;
-    if (!el) return;
-    el.scrollTo({ top: index * el.clientHeight, behavior: 'smooth' });
-  };
-
   return (
-    <div className="relative md:hidden">
+    <div className="md:hidden">
       {/* Layout hides its own <Footer/> on mobile for the home route, since
-          it's rendered here as the reel's last slide. */}
-      <div
-        ref={containerRef}
-        onScroll={handleScroll}
-        className="scrollbar-hidden h-dvh w-full snap-y snap-mandatory overflow-y-auto overflow-x-hidden bg-black"
-      >
-        {MOBILE_ORDER.map((contentKey, index) => (
-          <MobileSlide
-            key={contentKey}
-            tile={CONTENT[contentKey]}
-            frame={MOBILE_FRAMES[index % MOBILE_FRAMES.length]}
-            lang={lang}
-            t={t}
-          />
-        ))}
+          it's rendered here at the end of the feed. */}
+      <div className="scrollbar-hidden h-dvh w-full snap-y snap-mandatory overflow-y-auto overflow-x-hidden bg-black">
+        <div className="px-5 pt-24 pb-20">
+
+          <div className="space-y-14">
+            {MOBILE_ORDER.map((contentKey, index) => (
+              <MobilePost
+                key={contentKey}
+                tile={CONTENT[contentKey]}
+                frame={MOBILE_FRAMES[index % MOBILE_FRAMES.length]}
+                no={index + 1}
+                lang={lang}
+                t={t}
+              />
+            ))}
+          </div>
+        </div>
 
         <div className="snap-start">
           <Footer />
         </div>
       </div>
-
-      {/* Side page indicator */}
-      <div className="pointer-events-none absolute right-3 top-1/2 z-30 flex -translate-y-1/2 flex-col items-center gap-2.5">
-        {MOBILE_ORDER.map((contentKey, index) => (
-          <button
-            key={contentKey}
-            type="button"
-            aria-label={t(CONTENT[contentKey].titleKey)}
-            aria-current={index === activeIndex}
-            onClick={() => scrollToIndex(index)}
-            className={`pointer-events-auto rounded-full transition-all duration-300 ${
-              index === activeIndex ? 'h-5 w-1.5 gold-bg' : 'h-1.5 w-1.5 bg-white/40'
-            }`}
-          />
-        ))}
-        <button
-          type="button"
-          aria-label={t('landing.footerLabel', 'Footer')}
-          aria-current={activeIndex === FOOTER_INDEX}
-          onClick={() => scrollToIndex(FOOTER_INDEX)}
-          className={`pointer-events-auto rounded-full transition-all duration-300 ${
-            activeIndex === FOOTER_INDEX ? 'h-5 w-1.5 gold-bg' : 'h-1.5 w-1.5 bg-white/40'
-          }`}
-        />
-      </div>
-
-      {/* Swipe-down hint */}
-      <div
-        className={`pointer-events-none absolute inset-x-0 bottom-6 z-30 flex flex-col items-center gap-1 text-white transition-opacity duration-500 ${
-          activeIndex === 0 ? 'opacity-100' : 'opacity-0'
-        }`}
-      >
-        <span className="text-[10px] font-black uppercase tracking-widest text-white/80">
-          {t('landing.swipeDown')}
-        </span>
-        <ChevronDown className="h-5 w-5" aria-hidden="true" />
-      </div>
     </div>
   );
 }
 
-function MobileSlide({ tile, frame, lang, t }) {
+const FEED_HANDLE = 'hendriksenechal';
+
+function MobilePost({ tile, frame, no, lang, t }) {
   return (
-    // A print centred on the screen, ~70% of its height: room around it for
-    // the navbar, swipe hint, tape and tilt.
-    <Link
-      to={`/${lang}${tile.to}`}
-      className="relative flex h-dvh w-full snap-start snap-always items-center justify-center px-5 pt-6"
-    >
-      <div className={`relative flex h-[70dvh] w-full flex-col rounded-[2px] border border-white/10 bg-[#141416] p-2.5 shadow-xl shadow-black/50 ${frame.tilt}`}>
+    <Link to={`/${lang}${tile.to}`} className="group block snap-center snap-always">
+      <article
+        className={`relative rounded-[2px] border border-white/10 bg-[#141416] shadow-xl shadow-black/50 transition-[rotate] duration-500 ease-out active:rotate-0 ${frame.tilt}`}
+      >
         <WashiTape className={frame.tape} />
-        <div className="relative min-h-0 flex-1 overflow-hidden rounded-[1px] bg-neutral-950">
+
+        {/* Post header */}
+        <div className="flex items-center gap-2.5 px-3 pt-3 pb-2.5">
           <img
-            src={tile.image}
-            alt={t(tile.titleKey)}
-            loading="lazy"
-            className="absolute inset-0 h-full w-full object-cover"
+            src={avatarImg}
+            alt=""
+            className="h-7 w-7 rounded-full border border-gold-300/50 object-cover object-top"
           />
+          <span className="text-xs font-semibold text-white/90">{FEED_HANDLE}</span>
+          <span aria-hidden="true" className="ml-auto font-mono text-[10px] uppercase tracking-[0.2em] text-white/40">
+            Nº 0{no} · {tile.mm}mm
+          </span>
         </div>
 
-        <Caption tile={tile} t={t} revealed large nudge />
-      </div>
+        {/* The print itself, inset in the mount */}
+        <div className="px-2.5">
+          <div className="relative aspect-4/5 overflow-hidden rounded-[1px] bg-neutral-950">
+            <img
+              src={tile.image}
+              alt={t(tile.titleKey)}
+              loading="lazy"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+          </div>
+        </div>
+
+        {/* Caption: the title as the "username" line, then the description */}
+        <div className="px-3 pt-3.5 pb-4">
+          <h2 className="flex items-center gap-2.5 text-base font-extrabold uppercase leading-none tracking-tight text-white/90">
+            <span aria-hidden="true" className="block h-0.5 w-4 shrink-0 rounded-full gold-bg" />
+            {t(tile.titleKey)}
+          </h2>
+          <p className="mt-2 text-sm leading-relaxed text-white/55">{t(tile.descKey)}</p>
+          <span className="mt-3 inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest">
+            <span className="gold-text">{t(tile.ctaKey)}</span>
+            <ArrowRight className="h-3.5 w-3.5 animate-nudge-x text-gold-300" strokeWidth={2.5} aria-hidden="true" />
+          </span>
+        </div>
+      </article>
     </Link>
   );
 }
@@ -338,7 +376,7 @@ function Tile({ slot, area, tape, tile, active, dimmed, lang, t, onEnter }) {
  * description and CTA - which on desktop only open up on hover (`revealed`),
  * and on the mobile reel are always shown.
  */
-function Caption({ tile, t, revealed, large = false, nudge = false, wide = false }) {
+function Caption({ tile, t, no = tile.no, revealed, large = false, nudge = false, wide = false }) {
   return (
     <div className={large ? 'px-1 pt-3.5 pb-1' : 'px-1 pt-2.5 pb-0.5 lg:pt-3'}>
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
@@ -357,7 +395,7 @@ function Caption({ tile, t, revealed, large = false, nudge = false, wide = false
           {t(tile.titleKey)}
         </h2>
         <span aria-hidden="true" className="shrink-0 font-mono text-[10px] uppercase tracking-[0.2em] text-white/40">
-          Nº 0{tile.no} · {tile.mm}mm
+          Nº 0{no} · {tile.mm}mm
         </span>
       </div>
 

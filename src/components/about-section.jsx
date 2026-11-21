@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import pressPic from '../assets/about/presspic-camera.jpg';
+import pressPic2 from '../assets/about/presspic-camera-2.jpg';
 import SocialLinks from './general/social-links.jsx';
 import ContactLink from './general/contact-link.jsx';
 import IntroStats from './portfolio/intro-stats.jsx';
@@ -35,38 +36,41 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-10 items-center">
           {/* Copy */}
           <div className="lg:col-span-7 text-center lg:text-left" data-aos="fade-up">
-            <div className="mb-6 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-              <span className="h-px w-10 gold-bg" />
-              <p ref={eyebrowRef} className="gold-text text-center lg:text-left">{t('home.about.subtitle')}</p>
-              {/* Mobile: matching line on the right for the centered label */}
-              <span className="h-px w-10 gold-bg lg:hidden" />
-            </div>
-            <Title className="text-4xl md:text-5xl lg:text-6xl font-black uppercase leading-[1.05] tracking-tight">
+            {/* Type blends the first version (name first, the role as a
+                gold line under it, bright body copy) with v3 (gold rules,
+                wide tracking, softer grey). */}
+            <Title className="text-4xl md:text-5xl font-black uppercase leading-none tracking-tight">
               {t('home.about.title')}
             </Title>
+            <div className="mt-4 inline-flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] md:text-base">
+              <span className="h-px w-8 gold-bg" />
+              <p ref={eyebrowRef} className="gold-text text-center lg:text-left">{t('home.about.subtitle')}</p>
+              {/* Mobile: matching line on the right for the centered label */}
+              <span className="h-px w-8 gold-bg lg:hidden" />
+            </div>
 
-            <div className="mx-auto mt-6 max-w-xl space-y-4 text-justify text-lg leading-relaxed text-white/60 hyphens-auto lg:mx-0 lg:pe-6 lg:text-left lg:hyphens-none">
+            <div className="mx-auto mt-7 max-w-xl space-y-4 text-justify text-[15px] leading-relaxed text-white/75 hyphens-auto md:text-base lg:mx-0 lg:pe-6 lg:text-left lg:hyphens-none">
               <p>{t('home.about.descriptionParagraph1')}</p>
               <p>{t('home.about.descriptionParagraph2')}</p>
             </div>
 
-            {/* Mobile: compact stats (three) under the description, with their
-                own fade-in */}
-            <div className="lg:hidden" data-aos="fade-up">
-              <IntroStats dark compact className="mx-auto mt-8 max-w-md" />
+            {/* Stats under the description, in the copy column next to the
+                portrait: three on mobile, all four from lg */}
+            <div data-aos="fade-up">
+              <IntroStats dark compact wide className="mx-auto mt-8 max-w-md lg:mx-0 lg:max-w-xl lg:pe-6" />
             </div>
 
             {/* Contact + socials (and the mobile CTA) fade in on their own */}
             <div data-aos="fade-up">
-              <div className="mt-8 flex flex-col items-center gap-y-4 border-t border-white/10 pt-6 text-sm text-white/60 lg:flex-row lg:flex-wrap lg:justify-start lg:gap-x-10">
+              <div className="mt-8 flex flex-col items-center gap-y-4 border-t border-white/10 pt-6 text-sm text-white/75 lg:flex-row lg:flex-wrap lg:justify-start lg:gap-x-10">
                 <p>
-                  <span className="font-black uppercase tracking-[0.2em] text-xs text-white">{t('footer.mail')}</span>{' '}
+                  <span className="font-bold uppercase tracking-[0.15em] text-xs text-white">{t('footer.mail')}</span>{' '}
                   <a href={`mailto:${contact.email}`} className="ml-2 transition-colors hover:text-gold-200">
                     {contact.email}
                   </a>
                 </p>
                 <p>
-                  <span className="font-black uppercase tracking-[0.2em] text-xs text-white">{t('footer.region')}</span>
+                  <span className="font-bold uppercase tracking-[0.15em] text-xs text-white">{t('footer.region')}</span>
                   <span className="ml-2">{t('footer.regionValue')}</span>
                 </p>
                 <SocialLinks className="gap-5" linkClassName="text-white/50 hover:text-gold-200" iconClassName="h-4.5 w-4.5" />
@@ -96,11 +100,19 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
                 <span aria-hidden="true" className="pointer-events-none absolute top-3.5 left-3.5 w-3 h-3 border-t border-l border-gold-300/70 transition-all duration-500 ease-out group-hover:w-4 group-hover:h-4 group-hover:border-gold-300" />
                 <span aria-hidden="true" className="pointer-events-none absolute bottom-12.5 right-3.5 w-3 h-3 border-b border-r border-gold-300/70 transition-all duration-500 ease-out group-hover:w-4 group-hover:h-4 group-hover:border-gold-300" />
 
-                <div className="overflow-hidden rounded-xs aspect-6/7 lg:aspect-3/4">
+                <div className="relative overflow-hidden rounded-xs aspect-6/7 lg:aspect-3/4">
                   <img
                     src={pressPic}
                     alt="Hendrik Senechal"
                     className="h-full w-full object-cover object-top grayscale-8 contrast-[1.03] transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                  />
+                  {/* Second shot, crossfading in on hover with the same zoom */}
+                  <img
+                    src={pressPic2}
+                    alt=""
+                    aria-hidden="true"
+                    loading="lazy"
+                    className="absolute inset-0 h-full w-full object-cover object-top grayscale-8 contrast-[1.03] opacity-0 transition-[opacity,scale] duration-700 ease-out group-hover:opacity-100 group-hover:scale-[1.04]"
                   />
                 </div>
 
@@ -114,13 +126,8 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
           </div>
         </div>
 
-        {/* STATS — same row as the corporate and nightlife intros */}
-        <div className="hidden lg:block">
-          <IntroStats dark className="mt-12" />
-        </div>
-
-        {/* Desktop: CTA under the stats row */}
-        <div className="mt-10 hidden justify-center lg:flex" data-aos="fade-up">
+        {/* Desktop: CTA centred under the copy and the portrait */}
+        <div className="mt-14 hidden justify-center lg:flex" data-aos="fade-up">
           <ContactLink>{t('aboutPage.cta.intro', 'Get in touch')}</ContactLink>
         </div>
       </div>
