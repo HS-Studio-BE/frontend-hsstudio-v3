@@ -5,11 +5,14 @@
     "photo": "PHOTO",
     "nightlife": "NIGHTLIFE",
     "event": "EVENT & CORPORATE",
-    "sport": "SPORT",
     "blog": "BLOG",
     "contact": "CONTACT",
     "homeLabel": "Home",
-    "toggleMenu": "Toggle menu"
+    "toggleMenu": "Toggle menu",
+    "video": "VIDEO",
+    "design": "DESIGN & WEB",
+    "login": "Log in",
+    "skipToContent": "Skip to content"
   },
   "aboutPage": {
     "valuesEyebrow": "Why HS Studio",
@@ -24,13 +27,42 @@
     "btsBody": "Photography, design and development under one roof: from the shoot to the images going live.",
     "btsTitle": "In action",
     "faqEyebrow": "Questions",
-    "testimonialsTitle": "What clients say",
     "cta": {
       "intro": "Get in touch",
       "values": "Plan your shoot",
-      "testimonials": "Your story next?",
       "faq": "Ask your question"
-    }
+    },
+    "gear": {
+      "eyebrow": "The kit",
+      "title": "What’s actually in the bag",
+      "copy": "No gimmicks: just glass that’s fast enough for a dark room, and a flash that keeps up with it.",
+      "body": {
+        "eyebrow": "The body",
+        "copy": "Full-frame, fast enough to trust in a dark room."
+      },
+      "flash": {
+        "eyebrow": "The light",
+        "copy": "Round-head TTL fill: light that doesn’t look like flash."
+      },
+      "wide": {
+        "eyebrow": "Wide",
+        "copy": "The room, the crowd, the whole night in one frame."
+      },
+      "zoom": {
+        "eyebrow": "Everyday",
+        "copy": "One lens for the stage, the booth and everything between."
+      },
+      "portrait": {
+        "eyebrow": "Portrait",
+        "copy": "Wide open, for the faces that make the night."
+      }
+    },
+    "btsCaption1": "Photobooth",
+    "btsCaption2": "Night at 't Kofschip",
+    "btsCaption3": "Student Street Soccer",
+    "btsCaption4": "Stadsschouwburg Gent",
+    "btsCaption5": "Selfie time",
+    "btsCaption6": "Stadsschouwburg Gent"
   },
   "home": {
     "about": {
@@ -40,47 +72,27 @@
       "descriptionParagraph2": "As an Applied Computer Science student, I develop not only visual work but also the digital solutions behind it. From graphic design and event photography to thoughtful development, always with an eye for detail. Let’s create something special together!"
     }
   },
-  "testimonials": {
-    "t1Quote": "The photographer you want for your parties!",
-    "t1Name": "Luc Dupree",
-    "t1Detail": "Professor at UGent",
-    "t2Quote": "Had a great collaboration with this photographer. Definitely recommended!",
-    "t2Name": "Simon Deketelaere",
-    "t2Detail": "Manager at Place2Party",
-    "t3Quote": "Great guys to work with! Highly recommended!",
-    "t3Name": "Eric Verbeiren",
-    "t3Detail": "Lecturer & keynote speaker",
-    "t4Quote": "Professional, fast, and excellent quality.",
-    "t4Name": "Tuur Waerlop",
-    "t4Detail": "Former chairman of Hermes Gent"
-  },
   "portfolio": {
     "eventDescription": "Corporate events, conferences, private parties and much more.",
     "nightlifeDescription": "The energy, atmosphere and unforgettable moments of clubs, festivals and parties.",
-    "sportDescription": "Matches, tournaments and sports days.",
     "nightlifeHero": {
-      "eyebrowPrefix": "HS Studio is a",
-      "eyebrowAccent": "nightlife photography studio",
+      "eyebrowPrefix": "The",
+      "eyebrowAccent": "nightlife photo portfolio",
+      "eyebrowSuffix": "of",
       "headline1": "The night,",
       "headline2": "captured.",
       "badge": "Nightlife"
     },
     "eventHero": {
-      "eyebrowPrefix": "HS Studio is an",
-      "eyebrowAccent": "event & corporate photography studio",
+      "eyebrowPrefix": "The",
+      "eyebrowAccent": "event & corporate photo portfolio",
+      "eyebrowSuffix": "of",
       "headline1": "Every event,",
       "headline2Accent": "professionally",
       "headline2": "captured.",
-      "badge": "Event & Corporate"
-    },
-    "sportHero": {
-      "eyebrowPrefix": "HS Studio is a",
-      "eyebrowAccent": "sports photography studio",
-      "headline1": "Every match,",
-      "headline2": "frame by frame.",
-      "ctaButton1": "See the work",
-      "ctaButton2": "Services",
-      "badge": "Sport"
+      "badge": "Event & Corporate",
+      "cta1": "Corporate",
+      "cta2": "Event"
     },
     "introStats": {
       "photos": "Photos",
@@ -96,7 +108,7 @@
       "copy": "Club nights, parties and festivals — shot from inside the crowd. Images for your socials, aftermovies and promotion. I have worked with IKON Antwerp, Paradise City, The Day Before Tomorrow, Charlatan and Kokorico, among others.",
       "photoAlt": "Crowd at a nightlife event",
       "photo2Alt": "Artist on stage at a nightlife event",
-      "clientsTitle": "Brands and venues I have worked with"
+      "clientsTitle": "Worked for & at"
     },
     "corporateIntro": {
       "eyebrow": "For companies & events",
@@ -105,7 +117,7 @@
       "copy": "Corporate events, galas, conferences and private parties: every important moment captured, told authentically. I have worked with ING, Oracle, Cronos Groep and Ghent University, among others.",
       "photoAlt": "Guests at a corporate event",
       "photo2Alt": "Atmosphere at an event",
-      "clientsTitle": "Brands and venues I have worked with"
+      "clientsTitle": "Worked for & at"
     },
     "corporateServices": {
       "eyebrow": "Services",
@@ -122,15 +134,6 @@
       "s5Copy": "Images for social media, delivered fast.",
       "s6Title": "Photobooth",
       "s6Copy": "A photobooth guests actually queue for, with the photos as a lasting memory."
-    },
-    "sportIntro": {
-      "eyebrow": "For clubs, teams & tournaments",
-      "title": "Photos of your match",
-      "lead2": "Every decisive second.",
-      "copy": "Fast-paced action, decisive moments and genuine emotion. From warm-up to final whistle I shoot matches, tournaments and club days, with images for your website, sponsors and socials.",
-      "cta": "Plan your match day",
-      "photoAlt": "Athlete in action during a match",
-      "photo2Alt": "Detail during a sports match"
     },
     "philosophy": {
       "eyebrow": "On social media",
@@ -154,20 +157,6 @@
         "s3Copy": "Photos and short videos for social media and marketing.",
         "s4Title": "Photobooth",
         "s4Copy": "A photobooth at your event gets guests to break the ice, have fun together and share their photos."
-      },
-      "sport": {
-        "title": "What do I offer?",
-        "cta": "Check availability",
-        "s1Title": "Matches & tournaments",
-        "s1TitleShort": "Matches",
-        "s1Copy": "Full-game coverage, from warm-up to final whistle.",
-        "s2Title": "Action portraits",
-        "s2Copy": "On-field portraits for team pages and sponsor decks.",
-        "s3Title": "Team & club days",
-        "s3Copy": "Squad photos for the club and the season kickoff.",
-        "s4Title": "Highlights & social content",
-        "s4TitleShort": "Social content",
-        "s4Copy": "Match-day images for your club’s socials and match reports."
       }
     },
     "process": {
@@ -185,32 +174,14 @@
         "s4Copy": "The quiet last hour often gives the best shots.",
         "s5Title": "Delivery",
         "s5Copy": "You get the edited photos within two days."
-      },
-      "sport": {
-        "title": "The match, on the clock",
-        "cta": "Plan your match day",
-        "s1Title": "Warm-up & recon",
-        "s1Copy": "Reading the light and the sideline before a single player warms up.",
-        "s2Title": "Kickoff",
-        "s2Copy": "Autofocus tracking locked, shutter already at freeze speed.",
-        "s3Title": "Halftime",
-        "s3Copy": "A card swap, a lens change, a quick pass through the take so far.",
-        "s4Title": "Full-time",
-        "s4Copy": "The whistle and the ten unguarded seconds that follow it.",
-        "s5Title": "Delivery",
-        "s5Copy": "A curated, colour-graded gallery, delivered within two days."
       }
-    },
-    "testimonials": {
-      "eyebrow": "Reviews"
     },
     "work": {
       "eyebrow": "Portfolio",
       "eventTitle1": "Corporate photography",
       "eventTitle2": "Event photography",
       "nightTitle1": "Night one",
-      "nightTitle2": "Night two",
-      "sportTitle": "Game day, frame by frame"
+      "nightTitle2": "Night two"
     },
     "nightlifeCta": {
       "intro": "Plan your night",
@@ -219,6 +190,152 @@
     "corporateCta": {
       "intro": "Plan your shoot",
       "services": "Get a quote"
+    },
+    "photoSwitcher": {
+      "label": "Photo",
+      "aria": "Choose a photo portfolio",
+      "toNight": "Switch to nightlife",
+      "toDay": "Switch to event & corporate"
+    },
+    "videoPage": {
+      "hero": {
+        "eyebrowPrefix": "HS Studio also makes",
+        "eyebrowAccent": "video",
+        "headline1": "Not just seen,",
+        "headline2": "but felt.",
+        "cta1": "What I make",
+        "cta2": "Get in touch",
+        "mute": "Sound on",
+        "unmute": "Sound off"
+      },
+      "intro": {
+        "eyebrow": "Video",
+        "title": "Motion tells what a photo can’t.",
+        "body": "Besides photography I also make video: from aftermovies that build hype for your next edition to short clips for stories and reels. I film, edit and deliver in the formats you actually use."
+      },
+      "services": {
+        "eyebrow": "What I make",
+        "title": "One shoot, every format",
+        "hint": "Pick a clip on the timeline",
+        "s1Title": "Aftermovie",
+        "s1Copy": "A short edit of your event that holds on to the atmosphere and builds hype for the next edition.",
+        "s2Title": "Social clips",
+        "s2Copy": "Vertical clips from the same shoot, ready for stories and reels.",
+        "s3Title": "Artist & DJ promo",
+        "s3Copy": "A performance edit for your booking page or press kit.",
+        "s4Title": "Recap & testimonial",
+        "s4Copy": "Guest reactions and quotes, edited into proof for your next partner."
+      },
+      "process": {
+        "eyebrow": "How I work",
+        "title": "From shoot day to export",
+        "s1Title": "Briefing",
+        "s1Copy": "Together we decide on the story, the formats and the deadline.",
+        "s2Title": "Filming",
+        "s2Copy": "I film in the crowd, without getting in the way of the moment.",
+        "s3Title": "Editing",
+        "s3Copy": "Rhythm, colour and sound: the edit is where it becomes a video.",
+        "s4Title": "Export",
+        "s4Copy": "You get every format, ready to post."
+      },
+      "players": {
+        "reels": {
+          "eyebrow": "Reels & stories",
+          "title": "Made for your feed",
+          "body": "Vertical clips from the same shoot, edited for stories and reels. Turn the sound on, or watch them fullscreen."
+        },
+        "work": {
+          "eyebrow": "Recent work",
+          "title": "A few recent cuts"
+        },
+        "monitor": {
+          "eyebrow": "Widescreen",
+          "title": "On the big screen",
+          "soonLabel": "Widescreen",
+          "soon": "Coming soon"
+        },
+        "nowPlaying": "Now playing",
+        "soundOn": "Turn sound on",
+        "soundOff": "Mute sound",
+        "volume": "Volume",
+        "fullscreen": "Watch fullscreen",
+        "close": "Close"
+      },
+      "cta": "Plan your video"
+    },
+    "designPage": {
+      "hero": {
+        "eyebrow": "Design & web",
+        "headline1": "Designed",
+        "headline2": "and built.",
+        "body": "As an Applied Computer Science student I don’t just design, I build too. Websites, brand identities and content: from first sketch to live.",
+        "cta1": "What I build",
+        "cta2": "Get in touch"
+      },
+      "services": {
+        "eyebrow": "Services",
+        "title": "What I build",
+        "s1Title": "Website design",
+        "s1Copy": "From wireframe to a fast, responsive site that works on every screen.",
+        "s2Title": "Branding",
+        "s2Copy": "A logo, colours, type and the rules to use them, so your brand stays recognisable everywhere.",
+        "s3Title": "Social content",
+        "s3Copy": "Templates and content for posts, stories, reels and shorts, so everything you share looks designed.",
+        "s4Title": "Print design",
+        "s4Copy": "Business cards, flyers, posters and brochures, delivered print-ready with bleed and crop marks."
+      },
+      "projects": {
+        "eyebrow": "Projects",
+        "title": "Recent work",
+        "p1Title": "HS Studio",
+        "p1Tags": "Website · Brand identity · Photography",
+        "p1Copy": "This site: design, photography and code in one. Built with React and Tailwind CSS.",
+        "live": "Live",
+        "p2Title": "Snap",
+        "p2Client": "for Mirco Photo",
+        "p2Tags": "Web app · PWA · Design & code",
+        "p2Copy": "The web app Mirco Photo's team uses to run jobs, clients, costs and scheduling. Installable on a phone, with push notifications and a request form clients receive as a link.",
+        "p2ShotLogin": "Log in",
+        "inUse": "In use",
+        "p2ShotDashboard": "Dashboard",
+        "p2ShotCalendar": "Calendar",
+        "p2ShotCommissions": "Commissions",
+        "p2ShotRequests": "Requests",
+        "p2Screens": "Screens of Snap",
+        "p3Eyebrow": "Current work",
+        "p3Status": "In progress",
+        "p3Title": "AI photo selection",
+        "p3Client": "for Mirco Photo",
+        "p3Tags": "AI · Data · Research",
+        "p3Copy": "After every event, Mirco Photo delivers around 250 photos. I'm researching how a model can pick and order the best ten for an Instagram carousel on its own: by photo type, with a quality score and in line with the company's house style. That selection then drives an automatic content calendar: a carousel per album, monthly and yearly highlights with the strongest shots, and short reels built straight from it.",
+        "p3From": "Photos per event",
+        "p3To": "In the carousel",
+        "p4Title": "Mirco Photo",
+        "p4Client": "for Mirco Photo",
+        "p4Tags": "Website · Design & code",
+        "p4Copy": "The portfolio site of Mirco Photo: nightlife, events & corporate and weddings, in Dutch and English. With a request form that lands straight in Snap."
+      },
+      "upcoming": {
+        "eyebrow": "Coming up",
+        "title": "In the works"
+      },
+      "stack": "Built with",
+      "cta": "Start your project"
+    },
+    "eventSections": {
+      "why": {
+        "eyebrow": "Why HS Studio",
+        "title": "Why book me?",
+        "cta": "Get in touch",
+        "s1Title": "Unobtrusive",
+        "s1Copy": "I move discreetly among your guests, so they soon forget the camera. As a result nobody poses.",
+        "s2Title": "Real moments",
+        "s2Copy": "No stiff group shots, but the laugh, the toast and the hug the moment they happen.",
+        "s3Title": "Direct contact",
+        "s3Copy": "From quote to delivery you deal directly with me or my colleague, with nobody in between.",
+        "s4Title": "Day and night",
+        "s4Copy": "A reception in daylight, a dark hall or a stage full of lights: I'm prepared for each."
+      }
     }
   },
   "contact": {
@@ -285,7 +402,9 @@
     "dates": {
       "toggle": "Add date & location",
       "toggleHint": "Booking a shoot? Tell me when and where."
-    }
+    },
+    "consent": "I only use your details to answer your request. More about that in the",
+    "consentLink": "privacy policy"
   },
   "footer": {
     "contact": "Contact",
@@ -296,12 +415,14 @@
     "vat": "VAT",
     "ctaTitle": "Ready to book your shoot?",
     "ctaSubtitle": "Feel free to get in touch, I will reply as soon as possible.",
-    "referencesTitle": "Brands and venues I have worked with",
     "newsletterTitle": "Stay in the loop",
     "newsletterPlaceholder": "Your email address",
     "newsletterButton": "Subscribe",
     "newsletterSuccess": "Thanks! You are subscribed.",
     "newsletterError": "Subscribing failed. Please try again later.",
+    "newsletterLabel": "Your email address for the newsletter",
+    "newsletterConsent": "Now and then news about new work and blog posts. You can unsubscribe at any time.",
+    "newsletterPrivacy": "Privacy policy",
     "sitemap": "Sitemap",
     "legal": "Legal",
     "privacyPolicy": "Privacy Policy",
@@ -311,40 +432,85 @@
   },
   "landing": {
     "cta": "View portfolio",
-    "blogCta": "Read the blog",
+    "blogCta": "Read the stories",
     "blogDescription": "Event reports, nightlife stories, artists in the spotlight and venue features.",
     "contactDescription": "Have a project in mind? Get in touch and let's talk about it.",
     "contactCta": "Get in touch",
+    "contactNote": "Say hello",
     "footerLabel": "Footer",
-    "swipeDown": "Swipe down"
+    "swipeDown": "Swipe down",
+    "photoDescription": "Events & corporate and nightlife: one portfolio, day and night.",
+    "videoDescription": "Aftermovies, recaps and short clips for your socials.",
+    "designDescription": "Websites and brands that stand out.",
+    "aboutDescription": "Who's behind the camera and the code.",
+    "aboutCta": "Get to know me",
+    "introLabel": "Personal portfolio",
+    "photoTitle": "Photo portfolio",
+    "videoTitle": "Video productions",
+    "videoCta": "Watch the videos",
+    "designCta": "See the projects"
   },
-  "comingSoon": {
-    "title": "Coming soon",
-    "description": "The blog is currently being built. Check back soon.",
-    "cta": "Back to home",
-    "pageTitle": "Blog | HS Studio"
+  "blog": {
+    "pageTitle": "Blog | HS Studio",
+    "photoBy": "Photo: {{name}}, {{studio}}",
+    "eyebrow": "Journal, stories & albums",
+    "title": "Blog",
+    "intro": "What happens behind the lens: stories from the nights and events I shoot, albums, and now and then a journal entry on how I work.",
+    "filterLabel": "Kind of post",
+    "types": {
+      "all": "All",
+      "journal": "Journal",
+      "story": "Stories",
+      "photo": "Albums"
+    },
+    "cta": {
+      "journal": "Read the journal",
+      "story": "Read the story",
+      "photo": "View the album"
+    },
+    "readMin_one": "{{count}} min read",
+    "readMin_other": "{{count}} min read",
+    "photoCount_one": "{{count}} photo",
+    "photoCount_other": "{{count}} photos",
+    "empty": "Nothing here yet.",
+    "post": {
+      "back": "All posts",
+      "all": "All posts",
+      "newer": "Newer",
+      "older": "Older",
+      "more": "More posts",
+      "place": "The venue",
+      "artist": "The artist",
+      "placeLink": "More about the venue",
+      "enlarge": "Enlarge photo {{n}}",
+      "close": "Close",
+      "prev": "Previous photo",
+      "next": "Next photo",
+      "missingTitle": "Post not found",
+      "missingText": "This post does not exist (anymore). You might find it among the others."
+    }
   },
   "legal": {
     "eyebrow": "Legal",
     "privacyPolicy": {
       "title": "Privacy Policy",
       "version": "Version 1.0",
-      "lastUpdated": "Last updated on August 31, 2026.",
+      "lastUpdated": "Last updated on November 26, 2026.",
       "intro": "HS Studio values the protection of your personal data. This privacy policy explains what data I collect when you use my website or submit an inquiry, why I do so, and what rights you have.",
       "contact": {
         "heading": "Contact details",
         "lines": [
-          "Hendrik Senechal",
-          "Gent, Belgium",
+          "HS Studio – Hendrik Senechal",
+          "Georges Pannemaekerstraat 3, 8700 Tielt, Belgium",
           "info@hsstudio.be",
           "+32 478 68 30 11",
-          "VAT BE1023.786.005"
+          "Company number/VAT BE1023.786.005"
         ]
       },
       "sections": [
         {
           "heading": "1. Who is the data controller?",
-          "body": "HS Studio (Hendrik Senechal), VAT number BE1023.786.005, active in Ghent & East Flanders, is responsible for processing your personal data as described in this policy.\n\nFor any questions about this policy or your data, you can reach me at info@hsstudio.be or +32 478 68 30 11."
+          "body": "HS Studio (Hendrik Senechal), VAT number BE1023.786.005, billing address Georges Pannemaekerstraat 3, 8700 Tielt, active in Ghent & East Flanders, is responsible for processing your personal data as described in this policy.\n\nFor any questions about this policy or your data, you can reach me at info@hsstudio.be or +32 478 68 30 11."
         },
         {
           "heading": "2. What data do I collect?",
@@ -377,7 +543,12 @@
         },
         {
           "heading": "6. Do I share your data with third parties?",
-          "body": "I never sell your data to third parties. I may rely on trusted service providers (such as my hosting provider or email software) who process data on my behalf and according to my instructions. Data is only shared with third parties when legally required."
+          "body": "I never sell your data to third parties. I do rely on a small number of service providers who process data on my behalf and according to my instructions:",
+          "list": [
+            "My hosting provider, for the website, the contact form, newsletter sign-ups and email",
+            "Google, for the address suggestions in the location field of the contact form (only when you use that field)"
+          ],
+          "after": "I keep your data within the European Economic Area as much as possible. When a service provider such as Google processes data outside the EEA, this happens with appropriate safeguards, such as the EU-US Data Privacy Framework or the European Commission's standard contractual clauses. Data is only shared with other third parties when required by law."
         },
         {
           "heading": "7. Security",
@@ -385,7 +556,7 @@
         },
         {
           "heading": "8. Visual material and image rights",
-          "body": "Images taken during a client assignment are only used in my portfolio, on my website or on social media when explicit consent has been given or this has been contractually agreed. If you wish for material in which you are recognizable to no longer be used, please contact me."
+          "body": "Images taken during a client assignment are only used in my portfolio, on my website or on social media when explicit consent has been given or this has been contractually agreed.\n\nAt events and in nightlife I also photograph guests and visitors. Are you recognizable in a photo on my website or social media and would you rather it was no longer used? Then you can always ask for it to be removed, even if you are not a client. Send an email to info@hsstudio.be with a link to or a screenshot of the photo. I will remove it from my website and social media within 5 working days and let you know once it has been done. You do not need to give a reason."
         },
         {
           "heading": "9. Cookies",
@@ -410,75 +581,83 @@
     },
     "terms": {
       "title": "Terms & Conditions",
-      "version": "Version 1.0",
-      "lastUpdated": "Last updated on August 31, 2026.",
-      "intro": "These terms and conditions apply to all quotes, agreements and services provided by HS Studio (Hendrik Senechal), VAT BE1023.786.005. By confirming an assignment, you agree to these terms.",
+      "version": "Version 2.0",
+      "lastUpdated": "Last updated on November 26, 2026.",
+      "intro": "These terms and conditions apply to all quotes, agreements and services of HS Studio (Hendrik Senechal), VAT BE1023.786.005. By confirming an assignment, you agree to these terms. Where the rules differ for private and business clients, this is stated each time.",
       "contact": {
         "heading": "Contact details",
         "lines": [
-          "Hendrik Senechal",
-          "Gent, Belgium",
+          "HS Studio – Hendrik Senechal",
+          "Georges Pannemaekerstraat 3, 8700 Tielt, Belgium",
           "info@hsstudio.be",
           "+32 478 68 30 11",
-          "VAT BE1023.786.005"
+          "Company number/VAT BE1023.786.005"
         ]
       },
       "sections": [
         {
-          "heading": "1. Applicability",
-          "body": "These terms apply to every quote and agreement between HS Studio and the client, unless explicitly agreed otherwise in writing."
+          "heading": "1. Scope",
+          "body": "These terms apply to every quote and agreement between HS Studio and the client, unless expressly agreed otherwise in writing. In these terms:",
+          "list": [
+            "Private client: a natural person who books an assignment for private purposes, for example a party or a wedding (a consumer).",
+            "Business client: a company, organisation, association or self-employed person who books an assignment as part of their professional or business activity."
+          ]
         },
         {
-          "heading": "2. Quotes and formation of the agreement",
-          "body": "Quotes from HS Studio are non-binding and remain valid for 30 days, unless stated otherwise. The agreement is only formed after written confirmation (including by email) from both parties."
+          "heading": "2. Quotes and conclusion of the agreement",
+          "body": "Quotes from HS Studio are without obligation and remain valid for 30 days, unless stated otherwise. The agreement is only concluded after written confirmation (including by email) by both parties."
         },
         {
           "heading": "3. Prices and payment",
-          "body": "Unless stated otherwise, all prices are exclusive of VAT. A deposit may be requested for assignments upon confirmation. Invoices are payable within 14 days of the invoice date. In case of late payment, statutory interest and a fixed compensation of 10% of the invoice amount (with a minimum of 50 euros) are due automatically, without prior notice of default."
+          "body": "Prices for private clients include VAT. Prices for business clients exclude VAT, unless stated otherwise. A deposit may be requested on confirmation. Invoices are payable within 14 days of the invoice date.\n\nIn case of late payment by a business client, late-payment interest under the Belgian Act of 2 August 2002 is due automatically and without notice of default, together with a fixed compensation of 10% of the invoice amount, with a minimum of 50 euros.\n\nIn case of late payment by a private client, I first send a free reminder with a period of at least 14 days. Only after that can statutory interest and compensation be charged, within the limits of Book XIX of the Belgian Code of Economic Law."
         },
         {
-          "heading": "4. Cancellation and rescheduling",
-          "body": "If the client cancels a confirmed assignment, a fee is due depending on the timing of the cancellation: free of charge up to 14 days before the assignment, 50% of the agreed price for cancellations between 14 and 7 days before, and 100% for cancellations less than 7 days before or in case of a no-show. Rescheduling an assignment is possible with timely communication and mutual agreement, subject to availability."
+          "heading": "4. Right of withdrawal (private clients)",
+          "body": "If the agreement is made at a distance, for example by email, by phone or through the contact form, you as a private client have the right to withdraw from it within 14 days of concluding it, without giving a reason and at no cost. Let me know clearly via info@hsstudio.be.\n\nIf you expressly ask for the assignment to be carried out within those 14 days and then withdraw, you only pay an amount in proportion to what has already been done. If the assignment was fully carried out within those 14 days at your express request, the right of withdrawal lapses.\n\nAny payments you already made are refunded within 14 days of your withdrawal, by the same means you used to pay."
         },
         {
-          "heading": "5. Performance of the assignment",
-          "body": "HS Studio carries out every assignment to the best of its ability. For outdoor assignments, weather conditions may affect proceedings; in that case, a solution will be sought in consultation with the client. The client is responsible for providing timely and accurate information (location, time, contact person) and for access to the venue."
+          "heading": "5. Cancellation and rescheduling",
+          "body": "If a private client cancels a confirmed assignment after the 14-day withdrawal period has ended, or does not show up, a fee of 50% of the agreed price is due.\n\nIf a business client cancels a confirmed assignment, a fee is due depending on when it is cancelled: free of charge up to 14 days before the assignment, 50% of the agreed price when cancelled between 14 and 7 days before, and 100% when cancelled less than 7 days before or in case of a no-show.\n\nAn assignment can be rescheduled with timely notice and by mutual agreement, depending on availability."
         },
         {
-          "heading": "6. Delivery of the visual material",
-          "body": "After the assignment, HS Studio selects and edits the material according to its own style. The delivery time is communicated upon confirmation of the assignment and generally amounts to a few weeks. Raw, unedited files are not delivered unless explicitly agreed."
+          "heading": "6. Carrying out the assignment",
+          "body": "HS Studio carries out every assignment to the best of its ability. For outdoor assignments, weather conditions may affect how things go; in that case a solution is sought together with the client. The client provides timely and correct information (location, time, contact person) and access to the location."
         },
         {
-          "heading": "7. Copyright and usage rights",
-          "body": "HS Studio retains the copyright to all images it produces. The client receives a usage right for the agreed personal or commercial use. Without explicit permission, the material may not be edited, resold or licensed to third parties.\n\nUnless agreed otherwise, HS Studio may use the material for its own portfolio, website and social media to promote its services."
+          "heading": "7. Delivery of the images",
+          "body": "After the assignment, HS Studio selects and edits the images in its own style. The delivery time is communicated when the assignment is confirmed. Raw, unedited files are not delivered unless expressly agreed."
         },
         {
-          "heading": "8. Liability",
-          "body": "HS Studio is only liable for damage that is the direct result of a proven fault, limited to the amount of the agreed assignment. HS Studio is not liable for force majeure, technical equipment failure, or loss of material due to circumstances beyond its control. Backups of the material are always aimed for, without this constituting an obligation of result."
+          "heading": "8. Copyright and right of use",
+          "body": "HS Studio retains the copyright on all images it creates. The client receives a right of use for the agreed personal or commercial use. Without express permission, images may not be edited, resold or licensed to third parties.\n\nUnless agreed otherwise, HS Studio may use the images in its own portfolio, website and social media to promote its services."
         },
         {
-          "heading": "9. Complaints",
-          "body": "Complaints about the execution of the assignment or the delivered material must be reported in writing within 8 days of delivery via info@hsstudio.be."
+          "heading": "9. Liability",
+          "body": "HS Studio is only liable for damage that is the direct result of a proven fault, limited to the amount of the agreed assignment. HS Studio is not liable for force majeure, technical failure of equipment, or loss of images due to circumstances beyond its control. Backups are always aimed for, without this being an obligation of result.\n\nThese limitations do not apply in case of intent or gross negligence by HS Studio, and do not affect the rights private clients have under the law."
         },
         {
-          "heading": "10. Applicable law and disputes",
-          "body": "All agreements with HS Studio are governed by Belgian law. In the event of a dispute, only the courts of the judicial district of East Flanders have jurisdiction."
+          "heading": "10. Complaints",
+          "body": "Please report complaints about the assignment or the delivered images in writing within 8 days of delivery via info@hsstudio.be, so a solution can be found quickly. For business clients this is a strict deadline. For private clients, this period does not affect their statutory rights."
+        },
+        {
+          "heading": "11. Applicable law and disputes",
+          "body": "All agreements with HS Studio are governed by Belgian law. In a dispute with a business client, only the courts of the judicial district of East Flanders have jurisdiction. A private client can also take a dispute to the court that has jurisdiction under the law, or to the Belgian Consumer Mediation Service (www.consumentenombudsdienst.be)."
         }
       ]
     },
     "cookiePolicy": {
       "title": "Cookie Policy",
       "version": "Version 1.0",
-      "lastUpdated": "Last updated on August 31, 2026.",
+      "lastUpdated": "Last updated on November 26, 2026.",
       "intro": "This cookie policy explains what cookies are and how HS Studio uses them on www.hsstudio.be.",
       "contact": {
         "heading": "Contact details",
         "lines": [
-          "Hendrik Senechal",
-          "Gent, Belgium",
+          "HS Studio – Hendrik Senechal",
+          "Georges Pannemaekerstraat 3, 8700 Tielt, Belgium",
           "info@hsstudio.be",
           "+32 478 68 30 11",
-          "VAT BE1023.786.005"
+          "Company number/VAT BE1023.786.005"
         ]
       },
       "sections": [
@@ -488,11 +667,11 @@
         },
         {
           "heading": "2. Which cookies do I use?",
-          "body": "My website currently does not use any tracking or marketing cookies. I only use technically necessary functionality required for the website to work correctly. No data is collected for advertising purposes."
+          "body": "My website does not use tracking, analytics or marketing cookies, and no data is collected for advertising. That is why I don't ask for consent through a cookie banner.\n\nYour browser does keep one small item in its local storage: that you have already seen the short intro animation, so it doesn't play again on every visit. It says nothing about who you are and is not sent anywhere. You can clear it in your browser settings.\n\nThe website's typeface is loaded from this website itself, not from an external service."
         },
         {
           "heading": "3. Third-party cookies",
-          "body": "My website contains links to external platforms such as Instagram, Facebook, LinkedIn and WhatsApp. When you click these links, you leave my website and these platforms may place their own cookies. I have no control over these cookies; please refer to the relevant platform's cookie policy for more information."
+          "body": "My website contains links to external platforms such as Instagram, Facebook, LinkedIn and WhatsApp. When you click these links, you leave my website and these platforms may set their own cookies.\n\nIn the contact form you can fill in a location. As soon as you click into that field, Google Maps is loaded to suggest addresses. Google then receives, among other things, your IP address and what you type in that field, and may set its own cookies, under Google's privacy policy. If you don't use that field, Google Maps is not loaded.\n\nOn the Design & Web page I show live previews of websites I made and manage myself (mircophoto.com and snap.mircophoto.com).\n\nI have no control over cookies from external platforms; please see the cookie policy of the platform concerned."
         },
         {
           "heading": "4. Future use",
@@ -525,45 +704,43 @@
     "cta": "Book a shoot"
   },
   "common": {
-    "fiveStars": "5 out of 5 stars",
     "close": "Close",
     "previous": "Previous",
     "next": "Next"
   },
   "seo": {
     "home": {
-      "title": "HS Studio – Hendrik Senechal | Photographer in Ghent, Belgium",
-      "description": "HS Studio is the photography studio of Hendrik Senechal, photographer from Ghent. Event, nightlife, corporate and sports photography in Ghent, East Flanders and across Flanders.",
+      "title": "Photographer Ghent & East Flanders | Hendrik Senechal – HS Studio",
+      "description": "Photographer & videographer Hendrik Senechal (HS Studio) from Ghent: corporate, event, nightlife and festival photography in Ghent and East Flanders. Also design and web.",
       "name": "Home",
-      "h1": "HS Studio – Hendrik Senechal, photographer in Ghent and East Flanders for events, nightlife, companies and sport"
+      "h1": "HS Studio – Hendrik Senechal, photographer and videographer in Ghent and East Flanders for corporate, events, nightlife and festivals"
     },
     "contact": {
-      "title": "Contact – book a photographer in Ghent | HS Studio",
-      "description": "Book photographer Hendrik Senechal (HS Studio) for your event, club night, corporate event or match. Request a quote. Based in Ghent, working across Flanders.",
+      "title": "Contact – book a photographer & videographer in Ghent | HS Studio",
+      "description": "Book photographer and videographer Hendrik Senechal (HS Studio) for your corporate event, club night or festival. Request a quote. From Ghent, working across Flanders.",
       "name": "Contact"
     },
-    "galleryAlt": "{{title}} – photo {{n}} by Hendrik Senechal, HS Studio",
+    "galleryAlt": "{{title}} – photo {{n}} by photographer Hendrik Senechal, HS Studio Ghent",
     "event": {
       "title": "Event & corporate photographer in Ghent | HS Studio",
-      "description": "Event and corporate photographer Hendrik Senechal (HS Studio) photographs corporate events, conferences, galas and private parties in Ghent, East Flanders and Flanders.",
+      "description": "Corporate and event photographer Hendrik Senechal (HS Studio): business photography, corporate events, conferences, galas and parties in Ghent and East Flanders.",
       "name": "Event & corporate photography",
-      "h1": "Event and corporate photographer in Ghent – HS Studio"
+      "h1": "Event and corporate photographer in Ghent and East Flanders – HS Studio"
     },
     "nightlife": {
-      "title": "Nightlife photographer in Ghent & Flanders | HS Studio",
-      "description": "Nightlife photographer Hendrik Senechal (HS Studio) photographs club nights, parties and festivals in Ghent, East Flanders and across Flanders. Also artist portraits and photobooth.",
+      "title": "Nightlife & festival photographer in Ghent & Flanders | HS Studio",
+      "description": "Nightlife and festival photographer Hendrik Senechal (HS Studio) photographs club nights, parties, festivals and artists in Ghent, East Flanders and across Flanders.",
       "name": "Nightlife photography",
-      "h1": "Nightlife photographer in Ghent and Flanders – HS Studio"
+      "h1": "Nightlife and festival photographer in Ghent and Flanders – HS Studio"
     },
-    "sport": {
-      "title": "Sports photographer in Ghent & East Flanders | HS Studio",
-      "description": "Sports photographer Hendrik Senechal (HS Studio) photographs matches, tournaments and sports events in Ghent and East Flanders, for your website, sponsors and social media.",
-      "name": "Sports photography",
-      "h1": "Sports photographer in Ghent and East Flanders – HS Studio"
+    "blog": {
+      "title": "Blog – stories and albums from events and nightlife | HS Studio",
+      "description": "Stories, albums and journals by photographer Hendrik Senechal (HS Studio): the nights, events, festivals and artists I photograph in Ghent and East Flanders.",
+      "name": "Blog"
     },
     "about": {
-      "title": "Hendrik Senechal – photographer in Ghent | HS Studio",
-      "description": "Hendrik Senechal is a photographer, designer and developer from Ghent and the person behind HS Studio. Event, nightlife and corporate photography in East Flanders and Flanders.",
+      "title": "Hendrik Senechal – photographer & videographer in Ghent | HS Studio",
+      "description": "Hendrik Senechal is a photographer, videographer, designer and developer from Ghent and the person behind HS Studio. Corporate, event, nightlife and festival photography.",
       "name": "About"
     },
     "privacyPolicy": {
@@ -585,8 +762,59 @@
       "title": "Page not found | HS Studio"
     },
     "person": {
-      "jobTitle": "Photographer",
-      "description": "Photographer from Ghent, specialised in event, nightlife, corporate and sports photography."
+      "jobTitle": "Photographer and videographer",
+      "description": "Photographer and videographer from Ghent, specialised in corporate, event, nightlife and festival photography. Also a designer and developer."
+    },
+    "video": {
+      "title": "Videographer Ghent & East Flanders: aftermovies & clips | HS Studio",
+      "description": "Videographer Hendrik Senechal (HS Studio) makes aftermovies, social clips, recaps and artist promos for events, clubs and festivals in Ghent and East Flanders.",
+      "name": "Videography",
+      "h1": "Videographer in Ghent and East Flanders – HS Studio"
+    },
+    "designWeb": {
+      "title": "Web design, design & software development in Ghent | HS Studio",
+      "description": "HS Studio designs and builds websites, web apps, brand identities and social content in Ghent: design and software development, from first sketch to live.",
+      "name": "Web design & software development",
+      "h1": "Web design, graphic design and software development in Ghent – HS Studio"
+    },
+    "alt": {
+      "portrait": "Hendrik Senechal, photographer and videographer from Ghent",
+      "photoTile": "Event and nightlife photography in Ghent by photographer Hendrik Senechal",
+      "blogTile": "Blog by photographer Hendrik Senechal: albums of events and nightlife in Ghent",
+      "aboutTile": "Photographer Hendrik Senechal from Ghent with his camera"
     }
+  },
+  "booking": {
+    "eyebrow": "Booking",
+    "shoot": {
+      "kicker": "Photo & video",
+      "title": "Book a shoot",
+      "text": "Photography or video for your event, company or night out. Request it through Mircophoto’s form.",
+      "cta": "To Mircophoto"
+    },
+    "web": {
+      "kicker": "Web & design",
+      "title": "Start a project",
+      "text": "A website, brand identity or other design work? Tell me what you need through my own form.",
+      "cta": "To the form"
+    }
+  },
+  "login": {
+    "eyebrow": "Login",
+    "title": "Welcome back",
+    "email": "Email",
+    "emailPlaceholder": "you@email.com",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email address",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "passwordRequired": "Password is required",
+    "submit": "Log in",
+    "submitting": "Logging in...",
+    "remember": "Stay signed in on this device",
+    "unavailable": "Logging in isn't available yet.",
+    "wrong": "The email and password don't match.",
+    "unreachable": "The server can't be reached. Try again in a moment.",
+    "failed": "Signing in didn't work. Try again."
   }
 }

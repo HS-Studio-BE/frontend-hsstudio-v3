@@ -8,7 +8,7 @@ import conference from '../../assets/prtf-event/services/conference.jpg';
 import headshot from '../../assets/prtf-event/services/headshot.jpg';
 import teamPhoto from '../../assets/prtf-event/services/team.jpg';
 import promo from '../../assets/prtf-event/services/promo.jpg';
-import photobooth from '../../assets/prtf-night/services/photobooth.jpg';
+import photobooth from '../../assets/prtf-event/services/photobooth.jpg';
 
 /**
  * CorporateServices
@@ -22,7 +22,7 @@ import photobooth from '../../assets/prtf-night/services/photobooth.jpg';
  * so the frame is never empty. Below lg the same thing runs stacked: a
  * crossfading frame (with a progress bar for the cycle) above the index,
  * and a tap selects an item instead of a hover.
- * The sport page reuses it: pass `items` ({ title, copy, image }) plus
+ * Reusable for another page: pass `items` ({ title, copy, image }) plus
  * `eyebrow`, `title` and `cta` to replace the corporate content, and
  * `dark` for the dark page background. An item may carry a `shortTitle`,
  * shown instead of its title below lg.
@@ -119,11 +119,17 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
   // Crossfading photo for the active service, mounted as a print like the
   // landing tiles and intro photos: dark film-mount frame, washi tape, a
   // slight tilt that straightens on hover, and the title + "Nº" counter on
-  // the frame's bottom strip instead of over the photo. Shared by the
-  // stacked mobile layout and the sticky lg+ column (`aspect` differs).
+  // the frame's bottom strip instead of over the photo. On a light page
+  // it's a print on warm photo paper (like the why-me prints) instead of
+  // the dark mount. Shared by the stacked mobile layout and the sticky lg+
+  // column (`aspect` differs).
   const printFrame = (aspect, tilt) => (
     <div
-      className={`relative rounded-[2px] border border-white/10 bg-[#141416] p-2.5 shadow-2xl shadow-black/50 transition-[rotate] duration-500 ease-out hover:rotate-0 ${tilt}`}
+      className={`relative rounded-[2px] p-2.5 transition-[rotate] duration-500 ease-out hover:rotate-0 ${tilt} ${
+        dark
+          ? 'border border-white/10 bg-[#141416] shadow-2xl shadow-black/50'
+          : 'paper shadow-[0_6px_14px_-8px_rgba(0,0,0,0.2)] ring-1 ring-black/5'
+      }`}
     >
       <WashiTape className="left-1/2 -translate-x-1/2 rotate-2" />
 
@@ -142,11 +148,11 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
       </div>
 
       <div className="flex items-baseline justify-between gap-4 px-1 pt-3 pb-0.5">
-        <p className="flex items-center gap-2.5 text-base font-extrabold uppercase leading-none tracking-tight text-white/90 lg:text-lg">
+        <p className={`flex items-center gap-2.5 text-base font-extrabold uppercase leading-none tracking-tight lg:text-lg ${dark ? 'text-white/90' : 'text-neutral-900'}`}>
           <span aria-hidden="true" className="block h-0.5 w-4 shrink-0 rounded-full gold-bg" />
           {displayTitle(services[activeIndex])}
         </p>
-        <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.2em] text-white/40">
+        <span className={`shrink-0 font-mono text-[10px] uppercase tracking-[0.2em] ${dark ? 'text-white/55' : 'text-black/60'}`}>
           Nº {String(activeIndex + 1).padStart(2, '0')} / {String(services.length).padStart(2, '0')}
         </span>
       </div>
@@ -154,9 +160,10 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
   );
 
   // Time until the next service, restarted on every change; pauses with
-  // the cycle. Shown under the frame on both layouts.
+  // the cycle. Shown under the frame on both layouts, above the frame's
+  // drop shadow (which would otherwise cover it).
   const progressBar = (
-    <div className={`mt-2 h-0.5 overflow-hidden rounded-full ${dark ? 'bg-white/10' : 'bg-neutral-200'}`}>
+    <div className={`relative z-10 mt-2 h-0.5 overflow-hidden rounded-full ${dark ? 'bg-white/10' : 'bg-neutral-200'}`}>
       <div
         key={activeIndex}
         className="h-full gold-bg animate-cycle-progress"
@@ -166,24 +173,10 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
   );
 
   return (
-    <section className={`py-20 md:py-28 ${dark ? 'text-white' : 'bg-white text-neutral-900'}`}>
+    <section className={`py-20 md:py-28 ${dark ? 'text-white' : 'text-neutral-900'}`}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        {/* Left-aligned header, matching CorporateIntro */}
-        <div className="mb-8 lg:mb-14" data-aos="fade-up">
-          <p className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em] text-neutral-500">
-            <span className="h-px w-10 gold-bg" />
-            <p className="gold-text">
-              {eyebrow ?? t('portfolio.corporateServices.eyebrow', 'Services')}
-            </p>
-
-          </p>
-          <h2 className="text-4xl md:text-5xl font-black uppercase leading-tight tracking-tight">
-            {title ?? t('portfolio.corporateServices.title', 'What do we offer?')}
-          </h2>
-        </div>
-
         <div
-          className="grid gap-6 lg:grid-cols-12 lg:gap-14"
+          className="grid gap-6 lg:grid-cols-12 lg:gap-x-14 lg:gap-y-0"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
           // Keyboard focus pauses; a tap also focuses an item, but on touch
@@ -191,15 +184,30 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
           onFocus={(e) => e.target.matches(':focus-visible') && setPaused(true)}
           onBlur={() => setPaused(false)}
         >
+        {/* Left-aligned header, matching CorporateIntro */}
+        <div className="mb-2 lg:col-span-7 lg:mb-14" data-aos="fade-up">
+          <p className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em] text-neutral-500">
+            <span className="h-px w-10 gold-bg" />
+            <span className="gold-text">
+              {eyebrow ?? t('portfolio.corporateServices.eyebrow', 'Services')}
+            </span>
+
+          </p>
+          <h2 className="text-4xl md:text-5xl font-black uppercase leading-tight tracking-tight">
+            {title ?? t('portfolio.corporateServices.title', 'What do we offer?')}
+          </h2>
+        </div>
+
           {/* PREVIEW FRAME — below lg, stacked above the index; fades in
               like the lg+ frame does */}
           <div className="lg:hidden" data-aos="fade-up" data-aos-duration="600">
             {printFrame('aspect-16/10', '-rotate-1')}
-            <div className="mt-2">{progressBar}</div>
+            <div className="mt-4">{progressBar}</div>
           </div>
 
           {/* INDEX */}
-          <ol className="lg:col-span-7 space-y-1">
+          <div className="lg:col-span-7 lg:col-start-1 lg:row-start-2">
+          <ol className="space-y-1">
             {services.map((s, i) => {
               const isActive = activeIndex === i;
 
@@ -213,7 +221,7 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
                     onFocus={() => setActiveIndex(i)}
                     onClick={() => setActiveIndex(i)}
                     className={`cursor-pointer rounded-sm px-4 py-2 outline-none transition-colors duration-300 lg:cursor-default lg:px-6 lg:py-4
-                      ${isActive ? (dark ? 'bg-white/5' : 'bg-neutral-100') : ''}`}
+                      ${isActive ? (dark ? 'bg-white/5' : 'bg-black/5') : ''}`}
                   >
 
                     <div className="flex items-baseline gap-5">
@@ -223,7 +231,7 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
                       <div className="min-w-0">
                         <h3
                           className={`text-2xl md:text-3xl lg:text-4xl font-black uppercase tracking-tight transition-transform duration-500
-                          ${isActive ? 'lg:translate-x-2' : dark ? 'text-white/30' : 'text-neutral-400'}`}
+                          ${isActive ? 'lg:translate-x-2' : dark ? 'text-white/55' : 'text-neutral-500'}`}
                         >
                           <span className={isActive ? 'gold-text' : ''}>{displayTitle(s)}</span>
                         </h3>
@@ -247,23 +255,25 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
             })}
           </ol>
 
-          {/* PREVIEW FRAME — lg+ only, sticky while the index scrolls past */}
-          <div className="hidden lg:block lg:col-span-5">
-            <div className="sticky top-28" data-aos="fade-left" data-aos-duration="800">
+          {/* CTA right under the six items, joining their cascade */}
+          <div
+            className="mt-12 flex justify-center lg:block lg:px-6"
+            style={cascadeStyle(revealed, services.length)}
+          >
+            <ContactLink light={!dark}>
+              {cta ?? t('portfolio.corporateCta.services', 'Get a quote')}
+            </ContactLink>
+          </div>
+          </div>
+
+          {/* PREVIEW FRAME — lg+ only, centred beside the whole column of
+              title, index and button */}
+          <div className="hidden lg:col-span-5 lg:col-start-8 lg:row-span-2 lg:row-start-1 lg:block lg:self-center">
+            <div data-aos="fade-left" data-aos-duration="800">
               {printFrame('aspect-4/5', 'rotate-1')}
-              <div className="mt-2">{progressBar}</div>
+              <div className="mt-4">{progressBar}</div>
             </div>
           </div>
-        </div>
-
-        {/* CTA joins the index cascade, right after the last item */}
-        <div
-          className="mt-12 flex justify-center lg:block"
-          style={cascadeStyle(revealed, services.length)}
-        >
-          <ContactLink light={!dark}>
-            {cta ?? t('portfolio.corporateCta.services', 'Get a quote')}
-          </ContactLink>
         </div>
       </div>
     </section>

@@ -1,9 +1,12 @@
-import { Suspense, useEffect } from 'react';
+import { Suspense, useEffect, useRef } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
+import usePageFade from '../lib/use-page-fade.js';
 import Navbar from './navbar.jsx';
 import Footer from './footer.jsx';
 import ScrollToTop from './scroll-to-top.jsx';
+import Intro from './intro.jsx';
 
 // Only AOS's CSS is used (the [data-aos]/.aos-animate transition rules).
 // AOS's own JS engine tracks reveal state via window.scrollY, which never
@@ -55,13 +58,34 @@ export default function Layout() {
   const { pathname } = useLocation();
   const isHomeRoute = /^\/[a-zA-Z]{2}\/?$/.test(pathname);
 
+  // Between pages with different backgrounds, the new one fades in out of
+  // the old one's colour.
+  const outlet = useRef(null);
+  const { t } = useTranslation();
+  usePageFade(outlet, pathname);
+
   return (
     <>
+      {/* First thing a keyboard reaches: straight past the menu to the page */}
+      <a
+        href="#content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-gold-300 focus:px-5 focus:py-2.5 focus:text-sm focus:font-bold focus:text-black"
+      >
+        {t('navbar.skipToContent')}
+      </a>
+      <Intro />
       <Navbar />
       <ScrollToTop />
-      <Suspense fallback={<div className="min-h-screen" />}>
-        <Outlet />
-      </Suspense>
+      {/* Clips sideways: whatever is still waiting to slide in from the side
+          (data-aos="fade-left" and the like) sits past the screen's edge
+          until it's scrolled to, which would otherwise make the page
+          scroll sideways on a phone. `clip`, not `hidden`, so it doesn't
+          become a scroll container (sticky columns keep working). */}
+      <div ref={outlet} id="content" tabIndex={-1} className="overflow-x-clip outline-none">
+        <Suspense fallback={<div className="min-h-screen" />}>
+          <Outlet />
+        </Suspense>
+      </div>
       {/* On the home route the footer is the desktop landing's second snap
           point (see landing.jsx); on mobile the feed renders its own. */}
       <div className={isHomeRoute ? 'hidden md:block md:snap-end' : ''}>

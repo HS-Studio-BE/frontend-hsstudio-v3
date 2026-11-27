@@ -2,6 +2,8 @@ const bgClasses = {
   white: 'bg-white',
   grey: 'bg-neutral-100',
   black: 'bg-neutral-900 text-white',
+  // No background of its own: the page's shows through.
+  none: '',
 };
 
 const cx = (...c) => c.filter(Boolean).join(' ');

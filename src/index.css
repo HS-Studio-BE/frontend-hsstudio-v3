@@ -83,30 +83,132 @@
   animation: hero-reveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-/* Swiper: continuous linear autoplay + bar-style pagination (team section) */
+/* Held at the start (hidden) while something else loads in first, e.g. the
+   portfolio hero's text until its print pile is down. */
+/* The portfolio hero's polaroid fading in as the page loads. */
+@keyframes polaroid-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.polaroid-in {
+  animation: polaroid-in 0.7s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .polaroid-in { animation: none; }
+}
+
+/* The about page's gear drawings on hover (see about-gear.jsx). The flash
+   unit firing: a quick bright burst from its bulb that swells and fades. */
+@keyframes flash-fire {
+  0% { opacity: 0; scale: 0.3; }
+  12% { opacity: 1; scale: 1; }
+  100% { opacity: 0; scale: 1.8; }
+}
+
+/* The camera's shutter, a six-blade iris: each blade slides in from the
+   rim to the centre, holds, and slides back; the iris twists as it does. */
+/* An aperture blade (a wedge whose tip is a corner of the opening): from
+   just past the rim, in to the centre (shut), and back out. */
+@keyframes iris-blade {
+  0%, 100% { translate: 0 -15%; }
+  40%, 60% { translate: 0 0; }
+}
+
+@keyframes iris-twist {
+  0%, 100% { rotate: 0deg; }
+  40%, 60% { rotate: 20deg; }
+}
+
+/* Photo paper: a warm off-white with a faint grain (fractal noise), for
+   the white polaroids. .paper-light is an almost white sheet of the same
+   paper, for the text sections between the photos on a page that's all
+   paper (the event page); .grain is the grain alone, to lay over another
+   colour (the gold booking band). */
+.paper,
+.paper-light,
+.grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.3 0 0 0 0 0.22 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.paper {
+  background-color: #eeeae1;
+}
+
+.paper-light {
+  background-color: #faf8f4;
+}
+
+/* Gold text on the light paper (the event page): the text gradient
+   without its darkest tint (#e69500), which turns brownish there. Not in
+   the hero, whose text sits on the dark photos. */
+.gold-on-paper > :not([data-nav-hero]) {
+  --background-image-gold-gradient-text: linear-gradient(to right, #fbb81f 0%, #f7ad0e 100%);
+}
+
+/* The event page's paper coming up out of black when you arrive from
+   another (dark) page, under the hero's polaroid fading in. */
+@keyframes paper-from-black {
+  from { background-color: #000; }
+}
+
+.paper-from-black {
+  animation: paper-from-black 0.7s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paper-from-black { animation: none; }
+}
+
+/* Text typed in a character at a time (see Typed in portfolio-hero.jsx):
+   each character --step later than the one before, after --start. */
+@keyframes hero-char {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 0.25em, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-char {
+  animation: hero-char 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--start, 0ms) + var(--i, 0) * var(--step, 30ms));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-char { animation: none; }
+}
+
+/* A gold rule drawing in from the left. */
+@keyframes hero-rule {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.hero-rule {
+  transform-origin: left;
+  animation: hero-rule 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-rule { animation: none; }
+}
+
+[data-hold-reveal] .hero-reveal,
+[data-hold-reveal] .hero-rule,
+[data-hold-reveal] .hero-char {
+  animation-play-state: paused;
+}
+
+/* Swiper: continuous linear autoplay (logo strip) */
 .swiper-wrapper {
   transition-timing-function: linear !important;
 }
 
-.swiper-pagination {
-  bottom: 0 !important;
-  padding-bottom: 20px;
-}
-
-.swiper-pagination-bullet {
-  width: 40px;
-  height: 6px;
-  margin: 0 6px;
-  border-radius: 1px;
-  background: #00000033;
-  opacity: 1;
-  transition: background 0.3s, transform 0.3s;
-}
-
-.swiper-pagination-bullet-active {
-  background: #fbb81f;
-  transform: scale(1.1);
-}
 
 @media (max-width: 1279px) {
   .justify-center-last {
@@ -146,7 +248,7 @@
 }
 
 @theme {
-  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
 
   /* HS Studio gold (logo colour #FFC110) */
   --color-gold-100: #ffd140;
@@ -388,4 +490,20 @@ body {
 .PhoneInputCountryIcon {
   border-radius: 2px;
   box-shadow: none;
+}
+
+/* Design & Web: progress of the current screen in the Snap viewer */
+@keyframes snap-progress {
+  from { width: 0; }
+  to { width: 100%; }
+}
+.snap-progress {
+  animation: snap-progress linear forwards;
+}
+
+/* Keyboard focus: a gold ring on anything reached with Tab that has no
+   focus style of its own (fields set their own ring and win over this). */
+:focus-visible {
+  outline: 2px solid var(--color-gold-300);
+  outline-offset: 3px;
 }

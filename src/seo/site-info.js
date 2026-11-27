@@ -13,6 +13,8 @@ export const business = {
   email: 'info@hsstudio.be',
   phone: '+32 478 68 30 11',
   vat: 'BE1023.786.005',
+  // The company's registered (billing) address; the work itself is done from Gent
+  billingAddress: 'Georges Pannemaekerstraat 3, 8700 Tielt',
   whatsapp: 'https://wa.me/32478683011',
   locality: 'Gent',
   region: 'Oost-Vlaanderen',

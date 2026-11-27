@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
-import { useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ChevronDown } from 'lucide-react';
 
 import LanguageSwitcher from './general/language-switcher.jsx';
 import SocialLinks from './general/social-links.jsx';
@@ -9,7 +9,6 @@ import { contact } from '../api/site.js';
 import logo from '../assets/logo.png';
 import nightlifeImg from '../assets/landing/nightlife.jpg';
 import eventImg from '../assets/landing/event.jpg';
-import sportImg from '../assets/landing/sport.jpg';
 
 const cx = (...c) => c.filter(Boolean).join(' ');
 
@@ -42,6 +41,12 @@ const XSolid = ({ className }) => (
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  // The photo portfolios fold out under "Foto"; folded again on every new
+  // opening of the menu.
+  const [fotoOpen, setFotoOpen] = useState(false);
+  useEffect(() => {
+    if (!menuOpen) setFotoOpen(false);
+  }, [menuOpen]);
   const [email, setEmail] = useState('');
   const { lang } = useParams();
   const { t } = useTranslation();
@@ -63,12 +68,18 @@ export default function Navbar() {
     { href: `/${lang}/about`, label: t('navbar.about') },
     { href: `/${lang}/blog`, label: t('navbar.blog') },
     { href: `/${lang}/contact`, label: t('navbar.contact') },
+    // In capitals, set apart from the pages above it.
+    { href: `/${lang}/login`, label: t('navbar.login'), caps: true },
   ];
 
   const fotoLinks = [
-    { href: `/${lang}/foto/nightlife`, label: t('navbar.nightlife'), img: nightlifeImg },
     { href: `/${lang}/foto/event`, label: t('navbar.event'), img: eventImg },
-    { href: `/${lang}/foto/sport`, label: t('navbar.sport'), img: sportImg },
+    { href: `/${lang}/foto/nightlife`, label: t('navbar.nightlife'), img: nightlifeImg },
+  ];
+
+  const mediaLinks = [
+    { href: `/${lang}/video`, label: t('navbar.video') },
+    { href: `/${lang}/design-web`, label: t('navbar.design') },
   ];
 
   const legalLinks = [
@@ -85,9 +96,12 @@ export default function Navbar() {
   return (
     <nav className="pointer-events-none fixed inset-x-0 top-0 z-50">
       <div className="relative z-50 flex h-16 items-center justify-between pt-4 px-2 md:px-9">
-        {/* Logo — gold on black, readable on both light and dark pages */}
-        <a
-          href={`/${lang}/`}
+        {/* Logo — gold on black, readable on both light and dark pages.
+            An in-app link: a plain <a> reloaded the whole site, flashing
+            the browser's blank white page on the way back to the landing. */}
+        <Link
+          to={`/${lang}`}
+          onClick={() => setMenuOpen(false)}
           className="group pointer-events-auto relative inline-block h-13 w-13 md:h-15 md:w-15"
         >
           <img
@@ -95,7 +109,7 @@ export default function Navbar() {
             alt="HS Studio"
             className="block h-full w-full drop-shadow-lg drop-shadow-black/30 transition duration-300 group-hover:scale-105"
           />
-        </a>
+        </Link>
 
         {/* RIGHT */}
         <div className="pointer-events-auto flex items-center gap-3">
@@ -129,7 +143,8 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* MOBILE MENU PANEL */}
+      {/* MOBILE MENU PANEL - its page links are in-app links too (no reload, no
+          white flash between pages) */}
       <div
         className={cx(
           'menu-panel fixed inset-x-0 top-0 bottom-0 z-40 flex flex-col overflow-y-auto overscroll-contain bg-neutral-950/90 backdrop-blur-xl text-white',
@@ -139,23 +154,41 @@ export default function Navbar() {
       >
         <div className="flex w-full flex-1 flex-col justify-between">
           <div className="mx-auto flex w-full max-w-2xl flex-col gap-1 px-6 pt-24 text-2xl font-bold text-white">
-            <a className="nav-link w-fit py-3" href={navLinks[0].href} onClick={() => setMenuOpen(false)}>
+            <Link className="nav-link w-fit py-3" to={navLinks[0].href} onClick={() => setMenuOpen(false)}>
               {navLinks[0].label}
-            </a>
+            </Link>
 
             <hr className="border-t border-white/10" />
 
-            {/* FOTO label (static, not a link/toggle) */}
-            <span className="w-fit select-none py-3 text-white">
+            {/* FOTO - folds its portfolios out underneath */}
+            <button
+              type="button"
+              onClick={() => setFotoOpen((v) => !v)}
+              aria-expanded={fotoOpen}
+              aria-controls="nav-foto"
+              className="nav-link flex w-fit cursor-pointer items-center gap-2 py-3 text-left font-bold text-white"
+            >
               {t('navbar.photo')}
-            </span>
+              <ChevronDown
+                aria-hidden="true"
+                className={cx('h-5 w-5 text-white/50 transition-transform duration-300 ease-out', fotoOpen && 'rotate-180')}
+              />
+            </button>
 
-            <div className="ml-2">
+            <div
+              id="nav-foto"
+              inert={!fotoOpen}
+              className={cx(
+                'ml-2 grid transition-[grid-template-rows,opacity] duration-400 ease-out',
+                fotoOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0',
+              )}
+            >
+              <div className="min-h-0 overflow-hidden">
               <div className="flex flex-col gap-4 pb-3 pt-1 text-base font-bold">
                 {fotoLinks.map((f) => (
-                  <a
+                  <Link
                     key={f.href}
-                    href={f.href}
+                    to={f.href}
                     onClick={() => setMenuOpen(false)}
                     className="group flex items-center gap-3"
                   >
@@ -163,17 +196,25 @@ export default function Navbar() {
                     <span className="nav-link w-fit">
                       {f.label}
                     </span>
-                  </a>
+                  </Link>
                 ))}
               </div>
+              </div>
             </div>
+
+            {/* Video and Design & Web: their own pages, next to the photo portfolio */}
+            {mediaLinks.map((l) => (
+              <Link key={l.href} className="nav-link w-fit py-3" to={l.href} onClick={() => setMenuOpen(false)}>
+                {l.label}
+              </Link>
+            ))}
 
             <hr className="border-t border-white/10" />
 
             {navLinks.slice(1).map((l) => (
-              <a key={l.href} className="nav-link w-fit py-3" href={l.href} onClick={() => setMenuOpen(false)}>
+              <Link key={l.href} className={cx('nav-link w-fit py-3', l.caps && 'uppercase')} to={l.href} onClick={() => setMenuOpen(false)}>
                 {l.label}
-              </a>
+              </Link>
             ))}
 
             {/* Mobile: language right under the Contact link (sm+ has it in the footer) */}
@@ -240,9 +281,9 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             {legalLinks.map((l, i) => (
               <span key={l.href} className="flex items-center gap-3">
-                <a href={l.href} onClick={() => setMenuOpen(false)} className="hover:underline">
+                <Link to={l.href} onClick={() => setMenuOpen(false)} className="hover:underline">
                   {l.label}
-                </a>
+                </Link>
                 {i < legalLinks.length - 1 && <span className="opacity-50">•</span>}
               </span>
             ))}

@@ -4,11 +4,6 @@ import doors from '../../assets/prtf-night/process/doors.jpg';
 import peak from '../../assets/prtf-night/process/peak.jpg';
 import afterglow from '../../assets/prtf-night/process/afterglow.jpg';
 import delivery from '../../assets/prtf-night/process/delivery.jpg';
-import sportRecon from '../../assets/prtf-sport/sized/prtf-sport-7.jpg';
-import sportKickoff from '../../assets/prtf-sport/sized/prtf-sport-6.jpg';
-import sportHalftime from '../../assets/prtf-sport/sized/prtf-sport-10.jpg';
-import sportFulltime from '../../assets/prtf-sport/sized/prtf-sport-14.jpg';
-import sportDelivery from '../../assets/prtf-sport/sized/prtf-sport-18.jpg';
 import SectionHeader from '../general/section-header.jsx';
 import ContactLink from '../general/contact-link.jsx';
 
@@ -21,13 +16,6 @@ const TIMELINES = {
     { time: '01:00', image: peak },
     { time: '03:00', image: afterglow },
     { time: '48H', image: delivery },
-  ],
-  sport: [
-    { time: '-01:00', image: sportRecon },
-    { time: '00:00', image: sportKickoff },
-    { time: '45:00', image: sportHalftime },
-    { time: '90:00', image: sportFulltime },
-    { time: '48H', image: sportDelivery },
   ],
 };
 

@@ -76,7 +76,7 @@ export default function Philosophy() {
           href={INSTAGRAM_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="font-mono text-[11px] uppercase tracking-[0.3em] text-white/40 hover:text-white/70 transition-colors"
+          className="font-mono text-[11px] uppercase tracking-[0.3em] text-white/55 hover:text-white/70 transition-colors"
         >
           @{INSTAGRAM_HANDLE}
         </a>
@@ -187,7 +187,7 @@ export default function Philosophy() {
           {/* Footnote + (mobile) handle and CTA fade in together */}
           <div data-aos="fade-up" data-aos-duration="500">
             {/* Fine print for the asterisk on the title */}
-            <p className="mt-10 text-center text-xs text-white/40 lg:text-left">
+            <p className="mt-10 text-center text-xs text-white/55 lg:text-left">
               * {t('portfolio.philosophy.footnote', 'Photos taken as a subcontractor for Mirco Photo.')}
             </p>
 

@@ -59,7 +59,7 @@ export const nightlifeLogos = withLogo([
 const interleave = (...lists) =>
   Array.from({ length: Math.max(...lists.map((l) => l.length)) }, (_, i) => lists.map((l) => l[i])).flat().filter(Boolean);
 
-/** Every client, categories mixed: footer strip, sport page. */
+/** Every client, categories mixed: for the footer strip. */
 export const allClients = interleave(corporateLogos, nightlifeLogos);
 
 /** Logo wall on the event page. */

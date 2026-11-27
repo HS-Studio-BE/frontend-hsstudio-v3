@@ -13,7 +13,7 @@ export default function FAQAccordion() {
   };
 
   return (
-    <Section bg="black" py="py-20 md:py-28" containerClassName="max-w-4xl">
+    <Section bg="none" className="text-white" py="py-20 md:py-28" containerClassName="max-w-4xl!">
       {/* Section header — gold-rule eyebrow + uppercase title, like the
           other section headers on the page, in white */}
       <div className="mb-12">

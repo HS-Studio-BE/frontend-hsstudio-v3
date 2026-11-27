@@ -9,13 +9,14 @@ const photoUrl = (prtfTitle, n) => assetUrl(`prtf-${prtfTitle}/prtf-${prtfTitle}
 // scripts/resize-photos.mjs (`pnpm photos`).
 const tileUrl = (prtfTitle, n) => assetUrl(`prtf-${prtfTitle}/sized/prtf-${prtfTitle}-${n}.jpg`);
 
-// One thumbnail. Defined at module level (not inside Gallery) so React
-// doesn't remount every image - and replay its fade-in - each time the
+// One thumbnail, there from the start (no load-in: in a dense mosaic the
+// tiles popping in one by one was too busy). Defined at module level (not
+// inside Gallery) so React doesn't remount every image each time the
 // lightbox opens or closes. loading="lazy" also stops the two layouts that
 // are hidden at the current breakpoint from downloading their images.
 function Pic({ src, alt, onOpen, w = '100%', h, p = 'p-1' }) {
   return (
-    <div data-aos="fade-up" data-aos-duration="400" style={{ width: w, height: h }}>
+    <div style={{ width: w, height: h }}>
       <div className={p}>
         <button type="button" className="group relative block w-full overflow-hidden cursor-pointer" onClick={onOpen}>
           <img

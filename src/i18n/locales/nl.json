@@ -5,11 +5,14 @@
     "photo": "FOTO",
     "nightlife": "NIGHTLIFE",
     "event": "EVENT & CORPORATE",
-    "sport": "SPORT",
     "blog": "BLOG",
     "contact": "CONTACT",
     "homeLabel": "Home",
-    "toggleMenu": "Menu openen of sluiten"
+    "toggleMenu": "Menu openen of sluiten",
+    "video": "VIDEO",
+    "design": "DESIGN & WEB",
+    "login": "Inloggen",
+    "skipToContent": "Naar de inhoud"
   },
   "aboutPage": {
     "valuesEyebrow": "Waarom HS Studio",
@@ -24,13 +27,42 @@
     "btsBody": "Ik doe zowel de fotografie als het design en de development. Je werkt dus met één persoon, van de shoot tot de beelden online staan.",
     "btsTitle": "In actie",
     "faqEyebrow": "Vragen",
-    "testimonialsTitle": "Wat klanten zeggen",
     "cta": {
       "intro": "Neem contact op",
       "values": "Plan je shoot",
-      "testimonials": "Jouw verhaal als volgende?",
       "faq": "Stel je vraag"
-    }
+    },
+    "gear": {
+      "eyebrow": "De uitrusting",
+      "title": "Wat er echt in de tas zit",
+      "copy": "Geen gimmicks: lenzen die snel genoeg zijn voor een donkere zaal, en een flits die bijhoudt.",
+      "body": {
+        "eyebrow": "De body",
+        "copy": "Full-frame, en snel genoeg om op te vertrouwen in een donkere zaal."
+      },
+      "flash": {
+        "eyebrow": "Het licht",
+        "copy": "Een ronde TTL-flits als invullicht: licht dat niet als flits oogt."
+      },
+      "wide": {
+        "eyebrow": "Groothoek",
+        "copy": "De zaal, het publiek, de hele avond in één beeld."
+      },
+      "zoom": {
+        "eyebrow": "Voor alles",
+        "copy": "Eén lens voor het podium, de booth en alles daartussen."
+      },
+      "portrait": {
+        "eyebrow": "Portret",
+        "copy": "Volledig open, voor de gezichten die de avond maken."
+      }
+    },
+    "btsCaption1": "Photobooth",
+    "btsCaption2": "Avond in 't Kofschip",
+    "btsCaption3": "Student Street Soccer",
+    "btsCaption4": "Stadsschouwburg Gent",
+    "btsCaption5": "Selfie time",
+    "btsCaption6": "Stadsschouwburg Gent"
   },
   "home": {
     "about": {
@@ -40,47 +72,27 @@
       "descriptionParagraph2": "Daarnaast studeer ik Toegepaste Informatica en bouw ik dus ook de digitale oplossingen waarin ze terechtkomen. Of het nu gaat om grafisch design, eventfotografie of development, ik werk nauwkeurig en let op de details. Heb je een project in gedachten? Neem gerust contact op."
     }
   },
-  "testimonials": {
-    "t1Quote": "Dé fotograaf die je wil voor jouw feestjes!",
-    "t1Name": "Luc Dupree",
-    "t1Detail": "Professor aan UGent",
-    "t2Quote": "Goede samenwerking gehad met deze fotograaf. Zeker een aanrader!",
-    "t2Name": "Simon Deketelaere",
-    "t2Detail": "Manager Place2Party",
-    "t3Quote": "Toffe kerels om mee samen te werken! Echte aanrader!",
-    "t3Name": "Eric Verbeiren",
-    "t3Detail": "Lector & keynote speaker",
-    "t4Quote": "Professioneel, snel en uitstekende kwaliteit.",
-    "t4Name": "Tuur Waerlop",
-    "t4Detail": "Oud-voorzitter Hermes Gent"
-  },
   "portfolio": {
     "eventDescription": "Bedrijfsevenementen, conferenties, privéfeesten en nog veel meer.",
     "nightlifeDescription": "Clubnachten, fuiven en festivals, gefotografeerd vanuit het publiek.",
-    "sportDescription": "Wedstrijden, toernooien en sportdagen.",
     "nightlifeHero": {
-      "eyebrowPrefix": "HS Studio is een",
-      "eyebrowAccent": "nightlife-fotostudio",
+      "eyebrowPrefix": "Het",
+      "eyebrowAccent": "nightlife-fotoportfolio",
+      "eyebrowSuffix": "van",
       "headline1": "De nacht,",
       "headline2": "in beeld gebracht.",
       "badge": "Nightlife"
     },
     "eventHero": {
-      "eyebrowPrefix": "HS Studio is een",
-      "eyebrowAccent": "event- & bedrijfsfotostudio",
+      "eyebrowPrefix": "Het",
+      "eyebrowAccent": "event- & bedrijfsfotoportfolio",
+      "eyebrowSuffix": "van",
       "headline1": "Elk event,",
       "headline2Accent": "professioneel",
       "headline2": "in beeld.",
-      "badge": "Event & Corporate"
-    },
-    "sportHero": {
-      "eyebrowPrefix": "HS Studio is een",
-      "eyebrowAccent": "sportfotostudio",
-      "headline1": "Elke match,",
-      "headline2": "frame per frame.",
-      "ctaButton1": "Bekijk het werk",
-      "ctaButton2": "Diensten",
-      "badge": "Sport"
+      "badge": "Event & Corporate",
+      "cta1": "Corporate",
+      "cta2": "Event"
     },
     "introStats": {
       "photos": "Foto's",
@@ -96,7 +108,7 @@
       "copy": "Clubnachten, fuiven en festivals — gefotografeerd tussen het publiek. Beelden voor je socials, aftermovies en promotie. Ik werkte al met onder andere Place2Party, TagMag, Overpoort en Kokorico.",
       "photoAlt": "Feestgangers met een CO2-kanon op een nightlife-event",
       "photo2Alt": "Neonverlichting op een nightlife-event",
-      "clientsTitle": "Merken en locaties waarmee ik al samenwerkte"
+      "clientsTitle": "Gewerkt voor & bij"
     },
     "corporateIntro": {
       "eyebrow": "Voor bedrijven & evenementen",
@@ -105,7 +117,7 @@
       "copy": "Bedrijfsevents, galabals, congressen en privéfeesten: elk belangrijk moment vastgelegd, met een authentiek verhaal. Ik werkte al met onder andere ING, Oracle, Cronos Groep en UGent.",
       "photoAlt": "Gasten op een bedrijfsevenement",
       "photo2Alt": "Sfeerbeeld van een evenement",
-      "clientsTitle": "Merken en locaties waarmee ik al samenwerkte"
+      "clientsTitle": "Gewerkt voor & bij"
     },
     "corporateServices": {
       "eyebrow": "Diensten",
@@ -122,15 +134,6 @@
       "s5Copy": "Beelden voor social media, snel geleverd.",
       "s6Title": "Photobooth",
       "s6Copy": "Een photobooth waar gasten echt voor aanschuiven, met de foto's als blijvende herinnering."
-    },
-    "sportIntro": {
-      "eyebrow": "Voor clubs, teams & toernooien",
-      "title": "Foto's van je match,",
-      "lead2": "elke beslissende seconde.",
-      "copy": "Ik fotografeer wedstrijden, toernooien en sportdagen, van voetbal en wielrennen tot zelfs karting. Daarbij let ik zowel op de actie als op wat er naast het veld gebeurt. Je krijgt dus beelden die je kan gebruiken voor je website, je sponsors en je sociale media.",
-      "cta": "Plan je matchdag",
-      "photoAlt": "Sporter in actie tijdens een wedstrijd",
-      "photo2Alt": "Duel tijdens een straatvoetbaltoernooi"
     },
     "philosophy": {
       "eyebrow": "Op social media",
@@ -154,20 +157,6 @@
         "s3Copy": "Foto's en korte video's voor sociale media en marketing.",
         "s4Title": "Photobooth",
         "s4Copy": "Een photobooth op je event activeert gasten om samen het ijs te breken, plezier te maken en hun foto's te delen."
-      },
-      "sport": {
-        "title": "Wat bied ik aan?",
-        "cta": "Neem contact op",
-        "s1Title": "Wedstrijden & toernooien",
-        "s1TitleShort": "Wedstrijden",
-        "s1Copy": "Ik volg de volledige wedstrijd, van de opwarming tot het eindsignaal.",
-        "s2Title": "Actieportretten",
-        "s2Copy": "Portretten van spelers tijdens het spel, bruikbaar voor teampagina's en sponsordossiers.",
-        "s3Title": "Sfeer & beleving",
-        "s3Copy": "Alles rond de wedstrijd: supporters, mascottes, de opwarming en wat er naast het veld gebeurt.",
-        "s4Title": "Highlights & social content",
-        "s4TitleShort": "Social content",
-        "s4Copy": "Een selectie van de beste beelden, klaar voor de sociale media van je club en het wedstrijdverslag."
       }
     },
     "process": {
@@ -185,32 +174,14 @@
         "s4Copy": "Het laatste uur is rustiger. Dat levert vaak de mooiste beelden op.",
         "s5Title": "Levering",
         "s5Copy": "Binnen 3 tot 5 werkdagen ontvang je de bewerkte foto's. Een voorselectie kan ook sneller."
-      },
-      "sport": {
-        "title": "De match, op de klok",
-        "cta": "Plan je matchdag",
-        "s1Title": "Opwarming & verkenning",
-        "s1Copy": "Het licht en de zijlijn lezen voor er één speler opwarmt.",
-        "s2Title": "Aftrap",
-        "s2Copy": "Autofocus-tracking aan, sluitertijd al op bevriezen.",
-        "s3Title": "Rust",
-        "s3Copy": "Een kaart wisselen, een lens wisselen, een snelle blik op de beelden tot nu toe.",
-        "s4Title": "Eindsignaal",
-        "s4Copy": "Het fluitsignaal en de tien onbewaakte seconden die erop volgen.",
-        "s5Title": "Levering",
-        "s5Copy": "Een geselecteerde, kleurgecorrigeerde galerij, binnen 3 tot 5 werkdagen geleverd. Een voorselectie kan ook sneller."
       }
-    },
-    "testimonials": {
-      "eyebrow": "Ervaringen"
     },
     "work": {
       "eyebrow": "Portfolio",
       "eventTitle1": "Corporate fotografie",
       "eventTitle2": "Eventfotografie",
       "nightTitle1": "Nacht één",
-      "nightTitle2": "Nacht twee",
-      "sportTitle": "Recent sportwerk"
+      "nightTitle2": "Nacht twee"
     },
     "nightlifeCta": {
       "intro": "Plan je nacht",
@@ -219,6 +190,152 @@
     "corporateCta": {
       "intro": "Plan je shoot",
       "services": "Vraag een offerte"
+    },
+    "photoSwitcher": {
+      "label": "Foto",
+      "aria": "Kies een fotoportfolio",
+      "toNight": "Wissel naar nightlife",
+      "toDay": "Wissel naar event & corporate"
+    },
+    "videoPage": {
+      "hero": {
+        "eyebrowPrefix": "HS Studio maakt ook",
+        "eyebrowAccent": "video",
+        "headline1": "Niet alleen gezien,",
+        "headline2": "maar gevoeld.",
+        "cta1": "Wat ik maak",
+        "cta2": "Neem contact op",
+        "mute": "Geluid aan",
+        "unmute": "Geluid uit"
+      },
+      "intro": {
+        "eyebrow": "Video",
+        "title": "Beweging vertelt wat een foto niet kan.",
+        "body": "Naast fotografie maak ik ook video: van aftermovies die goesting geven in je volgende editie tot korte clips voor stories en reels. Ik film, monteer en lever af in de formaten die je echt gebruikt."
+      },
+      "services": {
+        "eyebrow": "Wat ik maak",
+        "title": "Eén draaidag, elk formaat",
+        "hint": "Kies een clip op de tijdlijn",
+        "s1Title": "Aftermovie",
+        "s1Copy": "Een korte montage van je event die de sfeer vasthoudt en zin geeft in de volgende editie.",
+        "s2Title": "Social clips",
+        "s2Copy": "Verticale clips uit dezelfde shoot, klaar voor stories en reels.",
+        "s3Title": "Artiest- & DJ-promo",
+        "s3Copy": "Een performance-edit voor je bookingpagina of presskit.",
+        "s4Title": "Recap & testimonial",
+        "s4Copy": "Reacties en quotes van gasten, gemonteerd tot bewijs voor je volgende partner."
+      },
+      "process": {
+        "eyebrow": "Werkwijze",
+        "title": "Van draaidag tot export",
+        "s1Title": "Briefing",
+        "s1Copy": "We bepalen samen het verhaal, de formaten en de deadline.",
+        "s2Title": "Draaien",
+        "s2Copy": "Ik film tussen het publiek, zonder het moment te storen.",
+        "s3Title": "Montage",
+        "s3Copy": "Ritme, kleur en geluid: in de montage wordt het een video.",
+        "s4Title": "Export",
+        "s4Copy": "Je krijgt elk formaat, klaar om te posten."
+      },
+      "players": {
+        "reels": {
+          "eyebrow": "Reels & stories",
+          "title": "Gemaakt voor je feed",
+          "body": "Verticale clips uit dezelfde shoot, gemonteerd voor stories en reels. Zet het geluid aan, of bekijk ze op volledig scherm."
+        },
+        "work": {
+          "eyebrow": "Recent werk",
+          "title": "Een greep uit de montages"
+        },
+        "monitor": {
+          "eyebrow": "Breedbeeld",
+          "title": "Op groot scherm",
+          "soonLabel": "Breedbeeld",
+          "soon": "Binnenkort"
+        },
+        "nowPlaying": "Speelt nu",
+        "soundOn": "Geluid aanzetten",
+        "soundOff": "Geluid uitzetten",
+        "volume": "Volume",
+        "fullscreen": "Bekijk op volledig scherm",
+        "close": "Sluiten"
+      },
+      "cta": "Plan je video"
+    },
+    "designPage": {
+      "hero": {
+        "eyebrow": "Design & web",
+        "headline1": "Ontworpen",
+        "headline2": "én gebouwd.",
+        "body": "Als student Toegepaste Informatica ontwerp ik niet alleen, ik bouw ook. Websites, huisstijlen en content: van eerste schets tot live.",
+        "cta1": "Wat ik bouw",
+        "cta2": "Neem contact op"
+      },
+      "services": {
+        "eyebrow": "Diensten",
+        "title": "Wat ik bouw",
+        "s1Title": "Website design",
+        "s1Copy": "Van wireframe tot een snelle, responsieve site die op elk scherm werkt.",
+        "s2Title": "Branding",
+        "s2Copy": "Logo, kleuren, typografie en de regels om ze toe te passen, zodat je merk overal herkenbaar blijft.",
+        "s3Title": "Social content",
+        "s3Copy": "Templates en content voor posts, stories, reels en shorts, zodat alles wat je deelt ontworpen oogt.",
+        "s4Title": "Drukwerk",
+        "s4Copy": "Visitekaartjes, flyers, affiches en brochures, drukklaar aangeleverd met afloop en snijtekens."
+      },
+      "projects": {
+        "eyebrow": "Projecten",
+        "title": "Recent werk",
+        "p1Title": "HS Studio",
+        "p1Tags": "Website · Huisstijl · Fotografie",
+        "p1Copy": "Deze site: ontwerp, fotografie en code in één. Gebouwd met React en Tailwind CSS.",
+        "live": "Live",
+        "p2Title": "Snap",
+        "p2Client": "voor Mirco Photo",
+        "p2Tags": "Webapp · PWA · Ontwerp & code",
+        "p2Copy": "De webapp waarmee het team van Mirco Photo opdrachten, klanten, kosten en planning beheert. Installeerbaar op de gsm, met pushmeldingen en een aanvraagformulier dat klanten als link krijgen.",
+        "p2ShotLogin": "Inloggen",
+        "inUse": "In gebruik",
+        "p2ShotDashboard": "Dashboard",
+        "p2ShotCalendar": "Kalender",
+        "p2ShotCommissions": "Commissies",
+        "p2ShotRequests": "Aanvragen",
+        "p2Screens": "Schermen van Snap",
+        "p3Eyebrow": "Huidig werk",
+        "p3Status": "In ontwikkeling",
+        "p3Title": "AI-fotoselectie",
+        "p3Client": "voor Mirco Photo",
+        "p3Tags": "AI · Data · Onderzoek",
+        "p3Copy": "Na elk event levert Mirco Photo zo'n 250 foto's af. Ik onderzoek hoe een model daar zelf de tien beste uit kiest en ordent voor een Instagram-carrousel: per fototype, met een kwaliteitsscore en afgestemd op de huisstijl van het bedrijf. Die selectie vormt daarna de basis voor een automatische contentplanning: een carrousel per album, een maand- en jaaroverzicht met de sterkste beelden, en korte reels die er rechtstreeks uit opgebouwd worden.",
+        "p3From": "Foto's per event",
+        "p3To": "In de carrousel",
+        "p4Title": "Mirco Photo",
+        "p4Client": "voor Mirco Photo",
+        "p4Tags": "Website · Ontwerp & code",
+        "p4Copy": "De portfoliosite van Mirco Photo: nightlife, events & corporate en huwelijken, in het Nederlands en Engels. Met een aanvraagformulier dat rechtstreeks in Snap terechtkomt."
+      },
+      "upcoming": {
+        "eyebrow": "Binnenkort",
+        "title": "In de maak"
+      },
+      "stack": "Gebouwd met",
+      "cta": "Start je project"
+    },
+    "eventSections": {
+      "why": {
+        "eyebrow": "Waarom HS Studio",
+        "title": "Waarom mij boeken?",
+        "cta": "Neem contact op",
+        "s1Title": "Onopvallend aanwezig",
+        "s1Copy": "Ik beweeg me discreet tussen je gasten, zodat ze de camera snel vergeten. Daardoor poseert niemand.",
+        "s2Title": "Echte momenten",
+        "s2Copy": "Geen stijve groepsfoto's, maar de lach, de toast en de knuffel op het moment dat ze gebeuren.",
+        "s3Title": "Rechtstreeks contact",
+        "s3Copy": "Van offerte tot levering heb je rechtstreeks contact met mij of mijn collega, zonder tussenpersoon.",
+        "s4Title": "Dag én nacht",
+        "s4Copy": "Een receptie bij daglicht, een donkere zaal of een podium vol licht: ik ben op elk voorbereid."
+      }
     }
   },
   "contact": {
@@ -285,7 +402,9 @@
     "dates": {
       "toggle": "Datum & locatie toevoegen",
       "toggleHint": "Shoot boeken? Laat me weten wanneer en waar."
-    }
+    },
+    "consent": "Je gegevens gebruik ik enkel om je aanvraag te beantwoorden. Meer daarover in het",
+    "consentLink": "privacybeleid"
   },
   "footer": {
     "contact": "Contact",
@@ -296,12 +415,14 @@
     "vat": "BTW",
     "ctaTitle": "Klaar om je shoot te boeken?",
     "ctaSubtitle": "Neem gerust contact op, ik antwoord zo snel als mogelijk",
-    "referencesTitle": "Merken en locaties waarmee ik al samenwerkte",
     "newsletterTitle": "Blijf op de hoogte",
     "newsletterPlaceholder": "Jouw e-mailadres",
     "newsletterButton": "Inschrijven",
     "newsletterSuccess": "Bedankt! Je bent ingeschreven.",
     "newsletterError": "Inschrijven mislukt. Probeer het later opnieuw.",
+    "newsletterLabel": "Je e-mailadres voor de nieuwsbrief",
+    "newsletterConsent": "Af en toe nieuws over nieuw werk en blogposts. Uitschrijven kan altijd.",
+    "newsletterPrivacy": "Privacybeleid",
     "sitemap": "Sitemap",
     "legal": "Juridisch",
     "privacyPolicy": "Privacybeleid",
@@ -311,40 +432,85 @@
   },
   "landing": {
     "cta": "Bekijk portfolio",
-    "blogCta": "Lees de blog",
+    "blogCta": "Lees de verhalen",
     "blogDescription": "Verslagen van evenementen, locaties en artiesten.",
     "contactDescription": "Heb je een project in gedachten? Neem gerust contact op.",
     "contactCta": "Neem contact op",
+    "contactNote": "Zeg hallo",
     "footerLabel": "Footer",
-    "swipeDown": "Swipe naar beneden"
+    "swipeDown": "Swipe naar beneden",
+    "photoDescription": "Events & corporate en nightlife: één portfolio, dag en nacht.",
+    "videoDescription": "Aftermovies, recaps en korte clips voor je socials.",
+    "designDescription": "Design dat je merk laat opvallen.",
+    "aboutDescription": "Wie achter de camera én code zit.",
+    "aboutCta": "Leer me kennen",
+    "introLabel": "Persoonlijk portfolio",
+    "photoTitle": "Foto portfolio",
+    "videoTitle": "Video producties",
+    "videoCta": "Bekijk de video’s",
+    "designCta": "Bekijk de projecten"
   },
-  "comingSoon": {
-    "title": "Binnenkort beschikbaar",
-    "description": "De blog wordt momenteel gebouwd. Kom snel nog eens terug.",
-    "cta": "Terug naar home",
-    "pageTitle": "Blog | HS Studio"
+  "blog": {
+    "pageTitle": "Blog | HS Studio",
+    "photoBy": "Foto: {{name}}, {{studio}}",
+    "eyebrow": "Journal, verhalen & albums",
+    "title": "Blog",
+    "intro": "Wat er achter de lens gebeurt: verhalen van de avonden en events die ik fotografeer, albums, en af en toe een journal over hoe ik werk.",
+    "filterLabel": "Soort bericht",
+    "types": {
+      "all": "Alles",
+      "journal": "Journal",
+      "story": "Verhalen",
+      "photo": "Albums"
+    },
+    "cta": {
+      "journal": "Lees het journal",
+      "story": "Lees het verhaal",
+      "photo": "Bekijk het album"
+    },
+    "readMin_one": "{{count}} min lezen",
+    "readMin_other": "{{count}} min lezen",
+    "photoCount_one": "{{count}} foto",
+    "photoCount_other": "{{count}} foto’s",
+    "empty": "Hier staat nog niets.",
+    "post": {
+      "back": "Alle berichten",
+      "all": "Alle berichten",
+      "newer": "Nieuwer",
+      "older": "Ouder",
+      "more": "Meer berichten",
+      "place": "De locatie",
+      "artist": "De artiest",
+      "placeLink": "Meer over de locatie",
+      "enlarge": "Foto {{n}} vergroten",
+      "close": "Sluiten",
+      "prev": "Vorige foto",
+      "next": "Volgende foto",
+      "missingTitle": "Bericht niet gevonden",
+      "missingText": "Dit bericht bestaat niet (meer). Misschien vind je het tussen de andere."
+    }
   },
   "legal": {
     "eyebrow": "Juridisch",
     "privacyPolicy": {
       "title": "Privacybeleid",
       "version": "Versie 1.0",
-      "lastUpdated": "Laatst bijgewerkt op 31 augustus 2026.",
+      "lastUpdated": "Laatst bijgewerkt op 26 november 2026.",
       "intro": "HS Studio hecht veel belang aan de bescherming van je persoonsgegevens. In dit privacybeleid leg ik uit welke gegevens ik verzamel wanneer je mijn website gebruikt of een aanvraag indient, waarom ik dat doe en welke rechten je hebt.",
       "contact": {
         "heading": "Contactgegevens",
         "lines": [
-          "Hendrik Senechal",
-          "Gent, België",
+          "HS Studio – Hendrik Senechal",
+          "Georges Pannemaekerstraat 3, 8700 Tielt",
           "info@hsstudio.be",
           "+32 478 68 30 11",
-          "BTW BE1023.786.005"
+          "Ondernemingsnummer/BTW BE1023.786.005"
         ]
       },
       "sections": [
         {
           "heading": "1. Wie is de verwerkingsverantwoordelijke?",
-          "body": "HS Studio (Hendrik Senechal), met ondernemingsnummer/BTW BE1023.786.005 en actief in Gent & Oost-Vlaanderen, is verantwoordelijk voor de verwerking van je persoonsgegevens zoals beschreven in dit beleid.\n\nVoor vragen over dit beleid of je gegevens kan je terecht op info@hsstudio.be of +32 478 68 30 11."
+          "body": "HS Studio (Hendrik Senechal), met ondernemingsnummer/BTW BE1023.786.005 en factuuradres Georges Pannemaekerstraat 3, 8700 Tielt, actief in Gent & Oost-Vlaanderen, is verantwoordelijk voor de verwerking van je persoonsgegevens zoals beschreven in dit beleid.\n\nVoor vragen over dit beleid of je gegevens kan je terecht op info@hsstudio.be of +32 478 68 30 11."
         },
         {
           "heading": "2. Welke gegevens verzamel ik?",
@@ -377,7 +543,12 @@
         },
         {
           "heading": "6. Deel ik je gegevens met derden?",
-          "body": "Ik verkoop je gegevens nooit aan derden. Ik kan wel beroep doen op betrouwbare dienstverleners (zoals mijn hostingprovider of software voor e-mailverkeer) die in mijn opdracht en volgens mijn instructies gegevens verwerken. Gegevens worden enkel gedeeld met derden wanneer dit wettelijk verplicht is."
+          "body": "Ik verkoop je gegevens nooit aan derden. Ik doe wel beroep op een beperkt aantal dienstverleners die in mijn opdracht en volgens mijn instructies gegevens verwerken:",
+          "list": [
+            "Mijn hostingprovider, voor de website, het contactformulier, de nieuwsbrief-inschrijving en e-mailverkeer",
+            "Google, voor de adressuggesties in het locatieveld van het contactformulier (enkel wanneer je dat veld gebruikt)"
+          ],
+          "after": "Ik bewaar je gegevens zo veel mogelijk binnen de Europese Economische Ruimte. Verwerkt een dienstverlener zoals Google gegevens buiten de EER, dan gebeurt dat met passende waarborgen, zoals het EU-VS Data Privacy Framework of de standaardcontractbepalingen van de Europese Commissie. Gegevens worden enkel gedeeld met andere derden wanneer dit wettelijk verplicht is."
         },
         {
           "heading": "7. Beveiliging",
@@ -385,7 +556,7 @@
         },
         {
           "heading": "8. Beeldmateriaal en portretrecht",
-          "body": "Beelden die tijdens een opdracht voor een klant worden gemaakt, worden enkel gebruikt in mijn portfolio, op mijn website of sociale media wanneer daarvoor uitdrukkelijk toestemming is gegeven of dit contractueel is overeengekomen. Wens je dat beeldmateriaal waarop jij herkenbaar bent niet langer wordt gebruikt, neem dan contact met mij op."
+          "body": "Beelden die tijdens een opdracht voor een klant worden gemaakt, worden enkel gebruikt in mijn portfolio, op mijn website of sociale media wanneer daarvoor uitdrukkelijk toestemming is gegeven of dit contractueel is overeengekomen.\n\nOp events en in het nachtleven fotografeer ik ook gasten en bezoekers. Ben je herkenbaar te zien op een foto op mijn website of sociale media en wil je dat die niet langer gebruikt wordt? Dan kan je, ook als je geen klant bent, altijd vragen om die foto te verwijderen. Stuur daarvoor een e-mail naar info@hsstudio.be met een link naar of een screenshot van de foto. Ik verwijder de foto binnen 5 werkdagen van mijn website en sociale media en laat je weten wanneer dat gebeurd is. Je hoeft daarvoor geen reden op te geven."
         },
         {
           "heading": "9. Cookies",
@@ -410,23 +581,27 @@
     },
     "terms": {
       "title": "Algemene voorwaarden",
-      "version": "Versie 1.0",
-      "lastUpdated": "Laatst bijgewerkt op 31 augustus 2026.",
-      "intro": "Deze algemene voorwaarden zijn van toepassing op alle offertes, overeenkomsten en diensten van HS Studio (Hendrik Senechal), BTW BE1023.786.005. Door een opdracht te bevestigen, ga je akkoord met deze voorwaarden.",
+      "version": "Versie 2.0",
+      "lastUpdated": "Laatst bijgewerkt op 26 november 2026.",
+      "intro": "Deze algemene voorwaarden zijn van toepassing op alle offertes, overeenkomsten en diensten van HS Studio (Hendrik Senechal), BTW BE1023.786.005. Door een opdracht te bevestigen, ga je akkoord met deze voorwaarden. Waar de regels voor particulieren en bedrijven verschillen, staat dat er telkens bij.",
       "contact": {
         "heading": "Contactgegevens",
         "lines": [
-          "Hendrik Senechal",
-          "Gent, België",
+          "HS Studio – Hendrik Senechal",
+          "Georges Pannemaekerstraat 3, 8700 Tielt",
           "info@hsstudio.be",
           "+32 478 68 30 11",
-          "BTW BE1023.786.005"
+          "Ondernemingsnummer/BTW BE1023.786.005"
         ]
       },
       "sections": [
         {
           "heading": "1. Toepasselijkheid",
-          "body": "Deze voorwaarden zijn van toepassing op elke offerte en overeenkomst tussen HS Studio en de klant, tenzij uitdrukkelijk en schriftelijk anders is overeengekomen."
+          "body": "Deze voorwaarden zijn van toepassing op elke offerte en overeenkomst tussen HS Studio en de klant, tenzij uitdrukkelijk en schriftelijk anders is overeengekomen. In deze voorwaarden betekent:",
+          "list": [
+            "Particuliere klant: een natuurlijke persoon die een opdracht geeft voor privédoeleinden, bijvoorbeeld voor een feest of een huwelijk (een consument).",
+            "Zakelijke klant: een bedrijf, organisatie, vereniging of zelfstandige die een opdracht geeft in het kader van zijn beroeps- of bedrijfsactiviteit."
+          ]
         },
         {
           "heading": "2. Offertes en totstandkoming van de overeenkomst",
@@ -434,51 +609,55 @@
         },
         {
           "heading": "3. Prijzen en betaling",
-          "body": "Alle prijzen zijn, tenzij anders vermeld, exclusief btw. Voor opdrachten kan een voorschot worden gevraagd bij bevestiging. Facturen zijn betaalbaar binnen 14 dagen na factuurdatum. Bij laattijdige betaling is van rechtswege en zonder ingebrekestelling verwijlrente verschuldigd, evenals een forfaitaire schadevergoeding van 10% van het factuurbedrag met een minimum van 50 euro."
+          "body": "Prijzen voor particuliere klanten zijn inclusief btw. Prijzen voor zakelijke klanten zijn exclusief btw, tenzij anders vermeld. Voor opdrachten kan een voorschot worden gevraagd bij bevestiging. Facturen zijn betaalbaar binnen 14 dagen na factuurdatum.\n\nBij laattijdige betaling door een zakelijke klant is van rechtswege en zonder ingebrekestelling verwijlrente verschuldigd volgens de wet van 2 augustus 2002, evenals een forfaitaire schadevergoeding van 10% van het factuurbedrag met een minimum van 50 euro.\n\nBij laattijdige betaling door een particuliere klant stuur ik eerst een kosteloze herinnering met een termijn van minstens 14 dagen. Pas daarna kunnen de wettelijke interest en een schadevergoeding worden aangerekend, binnen de grenzen van boek XIX van het Wetboek van economisch recht."
         },
         {
-          "heading": "4. Annulering en verplaatsing",
-          "body": "Annuleert de klant een bevestigde opdracht, dan is een vergoeding verschuldigd afhankelijk van het tijdstip van annulering: kosteloos tot 14 dagen voor de opdracht, 50% van de overeengekomen prijs bij annulering tussen 14 en 7 dagen voordien, en 100% bij annulering minder dan 7 dagen voordien of bij no-show. Een opdracht verplaatsen kan mits tijdige communicatie en in onderling overleg, afhankelijk van beschikbaarheid."
+          "heading": "4. Herroepingsrecht (particuliere klanten)",
+          "body": "Komt de overeenkomst op afstand tot stand, bijvoorbeeld per e-mail, telefoon of via het contactformulier, dan heb je als particuliere klant het recht om binnen 14 dagen na het sluiten van de overeenkomst af te zien van de opdracht, zonder opgave van reden en zonder kosten. Laat dat ondubbelzinnig weten via info@hsstudio.be.\n\nVraag je uitdrukkelijk om de opdracht binnen die 14 dagen uit te voeren en zie je daarna toch af van de overeenkomst, dan betaal je enkel een bedrag in verhouding tot wat al gepresteerd is. Werd de opdracht op jouw uitdrukkelijke vraag al volledig uitgevoerd binnen die 14 dagen, dan vervalt het herroepingsrecht.\n\nBetalingen die je al deed, betaal ik binnen 14 dagen na je herroeping terug, op dezelfde manier als waarop je betaald hebt."
         },
         {
-          "heading": "5. Uitvoering van de opdracht",
+          "heading": "5. Annulering en verplaatsing",
+          "body": "Annuleert een particuliere klant een bevestigde opdracht na afloop van de herroepingstermijn van 14 dagen, of daagt de klant niet op, dan is een vergoeding van 50% van de overeengekomen prijs verschuldigd.\n\nAnnuleert een zakelijke klant een bevestigde opdracht, dan is een vergoeding verschuldigd afhankelijk van het tijdstip van annulering: kosteloos tot 14 dagen voor de opdracht, 50% van de overeengekomen prijs bij annulering tussen 14 en 7 dagen voordien, en 100% bij annulering minder dan 7 dagen voordien of bij no-show.\n\nEen opdracht verplaatsen kan mits tijdige communicatie en in onderling overleg, afhankelijk van beschikbaarheid."
+        },
+        {
+          "heading": "6. Uitvoering van de opdracht",
           "body": "HS Studio voert elke opdracht naar best vermogen uit. Bij opdrachten in openlucht kunnen weersomstandigheden het verloop beïnvloeden; in dat geval wordt in overleg met de klant naar een oplossing gezocht. De klant zorgt voor tijdige en correcte informatie (locatie, tijdstip, contactpersoon) en voor toegang tot de locatie."
         },
         {
-          "heading": "6. Levering van het beeldmateriaal",
-          "body": "Na de opdracht selecteert en bewerkt HS Studio het beeldmateriaal volgens haar eigen stijl. De levertermijn wordt bij bevestiging van de opdracht meegedeeld en bedraagt doorgaans enkele weken. Ruwe, onbewerkte bestanden worden niet geleverd, tenzij dit uitdrukkelijk werd overeengekomen."
+          "heading": "7. Levering van het beeldmateriaal",
+          "body": "Na de opdracht selecteert en bewerkt HS Studio het beeldmateriaal volgens haar eigen stijl. De levertermijn wordt bij bevestiging van de opdracht meegedeeld. Ruwe, onbewerkte bestanden worden niet geleverd, tenzij dit uitdrukkelijk werd overeengekomen."
         },
         {
-          "heading": "7. Auteursrecht en gebruiksrecht",
+          "heading": "8. Auteursrecht en gebruiksrecht",
           "body": "HS Studio behoudt het auteursrecht op alle door haar gemaakte beelden. De klant ontvangt een gebruiksrecht voor het overeengekomen, persoonlijke of commerciële gebruik. Zonder uitdrukkelijke toestemming mag beeldmateriaal niet bewerkt, doorverkocht of aan derden in licentie gegeven worden.\n\nHS Studio mag het beeldmateriaal, tenzij anders overeengekomen, gebruiken voor haar eigen portfolio, website en sociale media ter promotie van haar diensten."
         },
         {
-          "heading": "8. Aansprakelijkheid",
-          "body": "HS Studio is enkel aansprakelijk voor schade die het rechtstreekse gevolg is van een bewezen fout, en dit beperkt tot het bedrag van de overeengekomen opdracht. HS Studio is niet aansprakelijk voor overmacht, technische defecten aan apparatuur, of verlies van beeldmateriaal door omstandigheden buiten haar controle. Er wordt steeds gestreefd naar back-up van het materiaal, zonder dat dit een resultaatsverbintenis inhoudt."
+          "heading": "9. Aansprakelijkheid",
+          "body": "HS Studio is enkel aansprakelijk voor schade die het rechtstreekse gevolg is van een bewezen fout, en dit beperkt tot het bedrag van de overeengekomen opdracht. HS Studio is niet aansprakelijk voor overmacht, technische defecten aan apparatuur, of verlies van beeldmateriaal door omstandigheden buiten haar controle. Er wordt steeds gestreefd naar back-up van het materiaal, zonder dat dit een resultaatsverbintenis inhoudt.\n\nDeze beperkingen gelden niet bij opzet of zware fout van HS Studio, en doen geen afbreuk aan de rechten die particuliere klanten volgens de wet hebben."
         },
         {
-          "heading": "9. Klachten",
-          "body": "Klachten over de uitvoering van de opdracht of het geleverde beeldmateriaal dienen binnen de 8 dagen na levering schriftelijk gemeld te worden via info@hsstudio.be."
+          "heading": "10. Klachten",
+          "body": "Meld klachten over de uitvoering van de opdracht of het geleverde beeldmateriaal schriftelijk binnen 8 dagen na levering via info@hsstudio.be, zodat er snel een oplossing gezocht kan worden. Voor zakelijke klanten is dit een vervaltermijn. Voor particuliere klanten doet deze termijn geen afbreuk aan hun wettelijke rechten."
         },
         {
-          "heading": "10. Toepasselijk recht en geschillen",
-          "body": "Op alle overeenkomsten met HS Studio is het Belgisch recht van toepassing. Bij een geschil zijn enkel de rechtbanken van het gerechtelijk arrondissement Oost-Vlaanderen bevoegd."
+          "heading": "11. Toepasselijk recht en geschillen",
+          "body": "Op alle overeenkomsten met HS Studio is het Belgisch recht van toepassing. Bij een geschil met een zakelijke klant zijn enkel de rechtbanken van het gerechtelijk arrondissement Oost-Vlaanderen bevoegd. Een particuliere klant kan een geschil ook voorleggen aan de rechtbank die volgens de wet bevoegd is, of aan de Consumentenombudsdienst (www.consumentenombudsdienst.be)."
         }
       ]
     },
     "cookiePolicy": {
       "title": "Cookiebeleid",
       "version": "Versie 1.0",
-      "lastUpdated": "Laatst bijgewerkt op 31 augustus 2026.",
+      "lastUpdated": "Laatst bijgewerkt op 26 november 2026.",
       "intro": "Dit cookiebeleid legt uit wat cookies zijn en hoe HS Studio hiermee omgaat op www.hsstudio.be.",
       "contact": {
         "heading": "Contactgegevens",
         "lines": [
-          "Hendrik Senechal",
-          "Gent, België",
+          "HS Studio – Hendrik Senechal",
+          "Georges Pannemaekerstraat 3, 8700 Tielt",
           "info@hsstudio.be",
           "+32 478 68 30 11",
-          "BTW BE1023.786.005"
+          "Ondernemingsnummer/BTW BE1023.786.005"
         ]
       },
       "sections": [
@@ -488,11 +667,11 @@
         },
         {
           "heading": "2. Welke cookies gebruik ik?",
-          "body": "Mijn website maakt momenteel geen gebruik van tracking- of marketingcookies. Ik plaats enkel technisch noodzakelijke functionaliteit die vereist is voor het correct laten werken van de website. Er worden geen gegevens verzameld voor advertentiedoeleinden."
+          "body": "Mijn website gebruikt geen tracking-, analyse- of marketingcookies, en er worden geen gegevens verzameld voor advertentiedoeleinden. Daarom vraag ik ook geen toestemming via een cookiebanner.\n\nWel bewaart je browser één klein gegeven in zijn lokale opslag: dat je de korte intro-animatie al gezien hebt, zodat die niet bij elk bezoek opnieuw speelt. Dat zegt niets over wie je bent en wordt nergens naartoe gestuurd. Je kan het wissen via de instellingen van je browser.\n\nHet lettertype van de website wordt vanaf deze website zelf geladen, niet via een externe dienst."
         },
         {
           "heading": "3. Cookies van derden",
-          "body": "Mijn website bevat links naar externe platformen zoals Instagram, Facebook, LinkedIn en WhatsApp. Wanneer je op deze links klikt, verlaat je mijn website en kunnen deze platformen hun eigen cookies plaatsen. Ik heb geen controle over deze cookies; raadpleeg het cookiebeleid van het betreffende platform voor meer informatie."
+          "body": "Mijn website bevat links naar externe platformen zoals Instagram, Facebook, LinkedIn en WhatsApp. Wanneer je op deze links klikt, verlaat je mijn website en kunnen deze platformen hun eigen cookies plaatsen.\n\nIn het contactformulier kan je een locatie invullen. Zodra je in dat veld klikt, wordt Google Maps geladen om adressen voor te stellen. Google ontvangt dan onder meer je IP-adres en wat je in dat veld typt, en kan eigen cookies plaatsen, volgens het privacybeleid van Google. Gebruik je dat veld niet, dan wordt Google Maps ook niet geladen.\n\nOp de pagina Design & Web toon ik live voorbeelden van websites die ik gemaakt heb en zelf beheer (mircophoto.com en snap.mircophoto.com).\n\nOp cookies van externe platformen heb ik geen invloed; raadpleeg daarvoor het cookiebeleid van het betreffende platform."
         },
         {
           "heading": "4. Toekomstig gebruik",
@@ -525,45 +704,43 @@
     "cta": "Boek een shoot"
   },
   "common": {
-    "fiveStars": "5 op 5 sterren",
     "close": "Sluiten",
     "previous": "Vorige",
     "next": "Volgende"
   },
   "seo": {
     "home": {
-      "title": "HS Studio – Hendrik Senechal | Fotograaf in Gent & Oost-Vlaanderen",
-      "description": "HS Studio is de fotostudio van Hendrik Senechal, fotograaf uit Gent. Eventfotografie, nightlife-, corporate en sportfotografie in Gent, Oost-Vlaanderen en heel Vlaanderen.",
+      "title": "Fotograaf Gent & Oost-Vlaanderen | Hendrik Senechal – HS Studio",
+      "description": "Fotograaf en videograaf Hendrik Senechal (HS Studio) uit Gent: corporate-, event-, nightlife- en festivalfotografie in Gent en Oost-Vlaanderen. Ook design en web.",
       "name": "Home",
-      "h1": "HS Studio – Hendrik Senechal, fotograaf in Gent en Oost-Vlaanderen voor events, nightlife, bedrijven en sport"
+      "h1": "HS Studio – Hendrik Senechal, fotograaf en videograaf in Gent en Oost-Vlaanderen voor corporate, events, nightlife en festivals"
     },
     "contact": {
-      "title": "Contact – fotograaf boeken in Gent | HS Studio",
-      "description": "Boek fotograaf Hendrik Senechal (HS Studio) voor je event, clubavond, bedrijfsevent of wedstrijd. Vraag een offerte aan. Gevestigd in Gent, actief in heel Vlaanderen.",
+      "title": "Contact – fotograaf & videograaf boeken in Gent | HS Studio",
+      "description": "Boek fotograaf en videograaf Hendrik Senechal (HS Studio) voor je bedrijfsevent, clubavond of festival. Vraag een offerte aan. Uit Gent, actief in heel Vlaanderen.",
       "name": "Contact"
     },
-    "galleryAlt": "{{title}} – foto {{n}} door Hendrik Senechal, HS Studio",
+    "galleryAlt": "{{title}} – foto {{n}} door fotograaf Hendrik Senechal, HS Studio Gent",
     "event": {
       "title": "Eventfotograaf & corporate fotograaf in Gent | HS Studio",
-      "description": "Eventfotograaf en corporate fotograaf Hendrik Senechal (HS Studio) fotografeert bedrijfsevents, congressen, galabals en privéfeesten in Gent, Oost-Vlaanderen en Vlaanderen.",
+      "description": "Corporate fotograaf en eventfotograaf Hendrik Senechal (HS Studio): bedrijfsfotografie, bedrijfsevents, congressen, galabals en feesten in Gent en Oost-Vlaanderen.",
       "name": "Event- & corporate fotografie",
-      "h1": "Eventfotograaf en corporate fotograaf in Gent – HS Studio"
+      "h1": "Eventfotograaf en corporate fotograaf in Gent en Oost-Vlaanderen – HS Studio"
     },
     "nightlife": {
-      "title": "Nightlife fotograaf in Gent & Vlaanderen | HS Studio",
-      "description": "Nightlife fotograaf Hendrik Senechal (HS Studio) fotografeert clubnachten, fuiven en festivals in Gent, Oost-Vlaanderen en heel Vlaanderen. Ook artiestenportretten en photobooth.",
+      "title": "Nightlife & festival fotograaf in Gent & Vlaanderen | HS Studio",
+      "description": "Nightlife- en festivalfotograaf Hendrik Senechal (HS Studio) fotografeert clubnachten, fuiven, festivals en artiesten in Gent, Oost-Vlaanderen en heel Vlaanderen.",
       "name": "Nightlifefotografie",
-      "h1": "Nightlife fotograaf in Gent en Vlaanderen – HS Studio"
+      "h1": "Nightlife- en festivalfotograaf in Gent en Vlaanderen – HS Studio"
     },
-    "sport": {
-      "title": "Sportfotograaf in Gent & Oost-Vlaanderen | HS Studio",
-      "description": "Sportfotograaf Hendrik Senechal (HS Studio) fotografeert wedstrijden, toernooien en sportevents in Gent en Oost-Vlaanderen, voor je website, sponsors en sociale media.",
-      "name": "Sportfotografie",
-      "h1": "Sportfotograaf in Gent en Oost-Vlaanderen – HS Studio"
+    "blog": {
+      "title": "Blog – verhalen en albums van events en nightlife | HS Studio",
+      "description": "Verhalen, albums en journals van fotograaf Hendrik Senechal (HS Studio): de avonden, events, festivals en artiesten die ik fotografeer in Gent en Oost-Vlaanderen.",
+      "name": "Blog"
     },
     "about": {
-      "title": "Hendrik Senechal – fotograaf in Gent | HS Studio",
-      "description": "Hendrik Senechal is fotograaf, designer en developer uit Gent en de persoon achter HS Studio. Event-, nightlife- en corporate fotografie in Oost-Vlaanderen en Vlaanderen.",
+      "title": "Hendrik Senechal – fotograaf & videograaf in Gent | HS Studio",
+      "description": "Hendrik Senechal is fotograaf, videograaf, designer en developer uit Gent en de persoon achter HS Studio. Corporate-, event-, nightlife- en festivalfotografie.",
       "name": "Over mij"
     },
     "privacyPolicy": {
@@ -585,8 +762,59 @@
       "title": "Pagina niet gevonden | HS Studio"
     },
     "person": {
-      "jobTitle": "Fotograaf",
-      "description": "Fotograaf uit Gent, gespecialiseerd in eventfotografie, nightlifefotografie, corporate fotografie en sportfotografie."
+      "jobTitle": "Fotograaf en videograaf",
+      "description": "Fotograaf en videograaf uit Gent, gespecialiseerd in corporate-, event-, nightlife- en festivalfotografie. Ook designer en developer."
+    },
+    "video": {
+      "title": "Videograaf Gent & Oost-Vlaanderen: aftermovies & clips | HS Studio",
+      "description": "Videograaf Hendrik Senechal (HS Studio) maakt aftermovies, social clips, recaps en artiestenpromo voor events, clubs en festivals in Gent en Oost-Vlaanderen.",
+      "name": "Videografie",
+      "h1": "Videograaf in Gent en Oost-Vlaanderen – HS Studio"
+    },
+    "designWeb": {
+      "title": "Webdesign, design & software development in Gent | HS Studio",
+      "description": "HS Studio ontwerpt en bouwt websites, webapps, huisstijlen en social content in Gent: design en software development, van eerste schets tot live.",
+      "name": "Webdesign & software development",
+      "h1": "Webdesign, grafisch design en software development in Gent – HS Studio"
+    },
+    "alt": {
+      "portrait": "Hendrik Senechal, fotograaf en videograaf uit Gent",
+      "photoTile": "Eventfotografie en nightlifefotografie in Gent door fotograaf Hendrik Senechal",
+      "blogTile": "Blog van fotograaf Hendrik Senechal: albums van events en nightlife in Gent",
+      "aboutTile": "Fotograaf Hendrik Senechal uit Gent met zijn camera"
     }
+  },
+  "booking": {
+    "eyebrow": "Boeken",
+    "shoot": {
+      "kicker": "Foto & video",
+      "title": "Boek een shoot",
+      "text": "Fotografie of video voor je event, bedrijf of nacht. Vraag het aan via het formulier van Mircophoto.",
+      "cta": "Naar Mircophoto"
+    },
+    "web": {
+      "kicker": "Web & design",
+      "title": "Start een project",
+      "text": "Een website, huisstijl of ander designwerk? Vertel me wat je nodig hebt via mijn eigen formulier.",
+      "cta": "Naar het formulier"
+    }
+  },
+  "login": {
+    "eyebrow": "Login",
+    "title": "Welkom terug",
+    "email": "E-mail",
+    "emailPlaceholder": "jouw@email.be",
+    "emailRequired": "E-mail is verplicht",
+    "emailInvalid": "Ongeldig e-mailadres",
+    "password": "Wachtwoord",
+    "passwordPlaceholder": "Voer je wachtwoord in",
+    "passwordRequired": "Wachtwoord is verplicht",
+    "submit": "Inloggen",
+    "submitting": "Aan het inloggen...",
+    "remember": "Ingelogd blijven op dit apparaat",
+    "unavailable": "Inloggen is nog niet beschikbaar.",
+    "wrong": "Het e-mailadres en wachtwoord komen niet overeen.",
+    "unreachable": "De server is niet bereikbaar. Probeer het zo opnieuw.",
+    "failed": "Inloggen lukte niet. Probeer het opnieuw."
   }
 }

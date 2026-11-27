@@ -124,7 +124,7 @@ function Wheel({ items, labelFn, selectedIndex, onSettle, ariaLabel, dark }) {
             className={`flex items-center justify-center cursor-pointer select-none transition-colors duration-150 ${
               isSelected
                 ? 'text-gold-200 text-xl font-semibold'
-                : dark ? 'text-white/35 text-base' : 'text-neutral-400 text-base'
+                : dark ? 'text-white/55 text-base' : 'text-neutral-500 text-base'
             }`}
             style={{ height: ITEM_HEIGHT, scrollSnapAlign: 'center' }}
           >
@@ -255,7 +255,7 @@ export default function DateTimePickerField({
         } ${
           displayValue
             ? dark ? 'text-white' : 'text-neutral-900'
-            : strong ? 'text-white' : dark ? 'text-white/40' : 'text-neutral-400'
+            : strong ? 'text-white' : dark ? 'text-white/55' : 'text-neutral-500'
         }`}
       >
         <CalendarClock className="h-4 w-4 shrink-0 text-gold-200" />
@@ -305,7 +305,7 @@ export default function DateTimePickerField({
                 <CalendarGridHeader>
                   {(day) => (
                     <CalendarHeaderCell
-                      className={`pb-1 text-xs font-normal ${dark ? 'text-white/50' : 'text-neutral-400'}`}
+                      className={`pb-1 text-xs font-normal ${dark ? 'text-white/50' : 'text-neutral-500'}`}
                     >
                       {day}
                     </CalendarHeaderCell>
@@ -347,7 +347,7 @@ export default function DateTimePickerField({
                 ariaLabel={t('timepicker.hour', 'Hour')}
                 dark={dark}
               />
-              <div className={`flex items-center text-xl select-none ${dark ? 'text-white/40' : 'text-neutral-400'}`}>:</div>
+              <div className={`flex items-center text-xl select-none ${dark ? 'text-white/55' : 'text-neutral-500'}`}>:</div>
               <Wheel
                 items={MINUTES}
                 labelFn={pad}

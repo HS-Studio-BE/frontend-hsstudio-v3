@@ -8,6 +8,7 @@ export default function WashiTape({ className = '' }) {
   return (
     <span
       aria-hidden="true"
+      data-tape=""
       className={`pointer-events-none absolute -top-3 z-20 h-6 w-16 ${className}`}
       style={{
         background:

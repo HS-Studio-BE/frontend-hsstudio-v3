@@ -1,12 +1,12 @@
 import { useTranslation } from 'react-i18next';
 import { cascadeStyle } from '../../lib/use-cascade.js';
 
-// Shown in the event, nightlife and sport intros and on the about page.
+// Shown in the event and nightlife intros and on the about page.
 const STATS = [
   { value: '350k', key: 'photos', fallback: 'Photos' },
   { value: '400', key: 'events', fallback: 'Events' },
   { value: '6', key: 'years', fallback: 'Years of experience' },
-  { value: '35', key: 'clients', fallback: 'Happy clients' },
+  { value: '55', key: 'clients', fallback: 'Happy clients' },
 ];
 
 /**
@@ -19,8 +19,9 @@ const STATS = [
  * part in the intro's cascade: pass `revealed` and the step of the first
  * stat (`cascadeFrom`); each following stat is one step later.
  */
-// `wide` (compact only, used on the about page): from lg the row aligns
-// left and adds the fourth stat back, since the copy column has room.
+// `wide` (compact only, used on the about page): from lg the row adds the
+// fourth stat back, since the copy column has room, and spreads the four
+// across the column's full width (first at the left edge, last at the right).
 export default function IntroStats({ dark = false, compact = false, wide = false, className = 'mt-26', revealed, cascadeFrom }) {
   const { t } = useTranslation();
   const stats = compact && !wide ? STATS.filter((s) => s.key !== 'clients') : STATS;
@@ -29,7 +30,7 @@ export default function IntroStats({ dark = false, compact = false, wide = false
     <dl
       className={`${className} grid ${
         compact
-          ? `grid-cols-3 gap-x-6 ${wide ? 'lg:grid-cols-4' : ''}`
+          ? `grid-cols-3 gap-x-6 ${wide ? 'lg:flex lg:justify-between' : ''}`
           : 'grid-cols-2 gap-x-8 gap-y-8 lg:flex lg:justify-between'
       }`}
       {...(compact ? {} : { 'data-aos': 'fade-up' })}

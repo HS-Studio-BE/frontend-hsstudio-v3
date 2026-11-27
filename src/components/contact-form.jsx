@@ -10,7 +10,8 @@ import GoldButton from './general/gold-button.jsx';
 import PhoneInput, { isValidPhoneNumber } from 'react-phone-number-input';
 import 'react-phone-number-input/style.css';
 import { Building2, CalendarClock, Mail, Plus, Receipt, User, X } from 'lucide-react';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 
 const EMPTY_DAY = { start: '', end: '' };
 
@@ -26,7 +27,7 @@ const isValidVat = (value) => /^[A-Z]{2}[0-9A-Z]{8,12}$/i.test(value.replace(/[.
 // Opaque fill (= bg-white/5 over neutral-900) so a page's background grid
 // doesn't show through the fields, as it did on the contact page.
 const fieldClassDark =
-  'rounded-xl border border-white/10 bg-[#232323] px-4 py-3 text-white placeholder-white/40 transition focus:border-gold-200/60 focus:outline-none focus:ring-1 focus:ring-gold-200/60';
+  'rounded-xl border border-white/10 bg-[#232323] px-4 py-3 text-white placeholder-white/55 transition focus:border-gold-200/60 focus:outline-none focus:ring-1 focus:ring-gold-200/60';
 const fieldClassStrong =
   'rounded-xl border border-white/25 bg-white/15 px-4 py-3 text-white placeholder-white transition focus:border-gold-200/70 focus:outline-none focus:ring-1 focus:ring-gold-200/70';
 const fieldClassLight =
@@ -205,6 +206,10 @@ export default function ContactForm({
 }) {
   const { t, i18n } = useTranslation();
   const [submitStatus, setSubmitStatus] = useState(null);
+  // Spam guard: a field people never see (bots fill it in) and when the form
+  // appeared (a person takes more than a few seconds); send_email.php checks both.
+  const trapRef = useRef(null);
+  const shownAt = useRef(Date.now());
   const isPage = layout === 'page';
   const dark = variant !== 'white';
   const strong = variant === 'pastel';
@@ -313,6 +318,8 @@ export default function ContactForm({
         message: data.message,
         page: window.location.pathname,
         lang: i18n.language,
+        website: trapRef.current?.value ?? '',
+        elapsed: String(Date.now() - shownAt.current),
         ...(data.hasCompany && {
           companyName: data.companyName,
           vatNumber: data.vatNumber,
@@ -351,7 +358,15 @@ export default function ContactForm({
   const errorTextClass = dark ? 'mt-1 text-xs text-red-400' : 'mt-1 text-xs text-red-500';
 
   const ErrorText = ({ field }) =>
-    errors[field] ? <p className={errorTextClass}>{errors[field].message}</p> : null;
+    errors[field] ? <p id={`${field}-error`} role="alert" className={errorTextClass}>{errors[field].message}</p> : null;
+
+  // A field's name for screen readers (the placeholder is only a hint), and
+  // its error linked to it when there is one.
+  const describe = (field, label) => ({
+    'aria-label': label,
+    'aria-invalid': errors[field] ? true : undefined,
+    'aria-describedby': errors[field] ? `${field}-error` : undefined,
+  });
 
   const cardBgClass = {
     black: 'bg-neutral-900 shadow-neutral-900/20',
@@ -386,9 +401,11 @@ export default function ContactForm({
             <div className={`grid md:grid-cols-2 ${isPage ? 'grid-cols-2 gap-4' : 'grid-cols-1 gap-6'}`}>
               <div>
                 <div className="relative">
-                  <User className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" />
+                  <User className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" aria-hidden="true" />
                   <input
                     {...register('firstName')}
+                    {...describe('firstName', t('contactform.firstName'))}
+                    autoComplete="given-name"
                     placeholder={t('contactform.firstName')}
                     className={`pl-10 ${inputClass('firstName')}`}
                   />
@@ -397,9 +414,11 @@ export default function ContactForm({
               </div>
               <div>
                 <div className="relative">
-                  <User className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" />
+                  <User className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" aria-hidden="true" />
                   <input
                     {...register('surname')}
+                    {...describe('surname', t('contactform.surname'))}
+                    autoComplete="family-name"
                     placeholder={t('contactform.surname')}
                     className={`pl-10 ${inputClass('surname')}`}
                   />
@@ -412,9 +431,11 @@ export default function ContactForm({
             <div className={isPage ? 'space-y-4' : 'space-y-6'}>
               <div>
                 <div className="relative">
-                  <Mail className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" />
+                  <Mail className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" aria-hidden="true" />
                   <input
                     {...register('email')}
+                    {...describe('email', t('contactform.email'))}
+                    autoComplete="email"
                     type="email"
                     placeholder={t('contactform.email')}
                     className={`pl-10 ${inputClass('email')}`}
@@ -431,6 +452,8 @@ export default function ContactForm({
                   render={({ field }) => (
                     <PhoneInput
                       {...field}
+                      {...describe('phone', t('contactform.phone'))}
+                      autoComplete="tel"
                       international
                       defaultCountry="BE"
                       placeholder={`📞 ${t('contactform.phone')}`}
@@ -458,9 +481,10 @@ export default function ContactForm({
               <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                 <div>
                   <div className="relative">
-                    <Building2 className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" />
+                    <Building2 className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" aria-hidden="true" />
                     <input
                       {...register('companyName')}
+                      {...describe('companyName', t('contactform.company.name'))}
                       placeholder={t('contactform.company.name')}
                       autoComplete="organization"
                       className={`pl-10 ${inputClass('companyName', true)}`}
@@ -470,9 +494,10 @@ export default function ContactForm({
                 </div>
                 <div>
                   <div className="relative">
-                    <Receipt className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" />
+                    <Receipt className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-gold-200" aria-hidden="true" />
                     <input
                       {...register('vatNumber')}
+                      {...describe('vatNumber', t('contactform.company.vat'))}
                       placeholder={t('contactform.company.vat')}
                       className={`pl-10 ${inputClass('vatNumber', true)}`}
                     />
@@ -557,6 +582,7 @@ export default function ContactForm({
             <div>
               <textarea
                 {...register('message')}
+                {...describe('message', t('contactform.message'))}
                 rows={isPage ? 3 : 4}
                 placeholder={t('contactform.message')}
                 className={inputClass('message')}
@@ -565,15 +591,34 @@ export default function ContactForm({
             </div>
 
             {submitStatus === 'success' && (
-              <p className={`text-center text-sm ${dark ? 'text-green-400' : 'text-green-600'}`}>
+              <p role="status" className={`text-center text-sm ${dark ? 'text-green-400' : 'text-green-600'}`}>
                 {t('contactform.success')}
               </p>
             )}
             {submitStatus === 'error' && (
-              <p className={`text-center text-sm ${dark ? 'text-red-400' : 'text-red-500'}`}>
+              <p role="alert" className={`text-center text-sm ${dark ? 'text-red-400' : 'text-red-500'}`}>
                 {t('contactform.submitError')}
               </p>
             )}
+
+            {/* Left empty by people: hidden from view and from screen readers */}
+            <input
+              ref={trapRef}
+              type="text"
+              name="website"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              className="absolute -left-[9999px] h-px w-px opacity-0"
+            />
+
+            <p className={`text-center text-xs ${dark ? 'text-white/60' : 'text-neutral-600'}`}>
+              {t('contactform.consent')}{' '}
+              <Link to={`/${i18n.resolvedLanguage === 'en' ? 'en' : 'nl'}/privacy-policy`} className="underline underline-offset-2 hover:text-gold-200">
+                {t('contactform.consentLink')}
+              </Link>
+              .
+            </p>
 
             <div className={`flex justify-center ${isPage ? 'pt-2' : 'pt-6'}`}>
               <GoldButton

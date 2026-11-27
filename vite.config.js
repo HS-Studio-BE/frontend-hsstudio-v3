@@ -12,6 +12,14 @@ const VENDOR = ['react', 'react-dom', 'scheduler', 'react-router', 'react-router
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  server: {
+    watch: {
+      // Don't watch video files: while a big video is still being copied in,
+      // Windows keeps it locked and the watcher's EBUSY error takes the dev
+      // server down. After swapping a video, refresh the page yourself.
+      ignored: ['**/*.mp4', '**/*.mov', '**/*.webm'],
+    },
+  },
   build: {
     // Read by scripts/prerender.mjs to preload each page's (hashed) hero image.
     manifest: true,

@@ -15,7 +15,10 @@ export default function LocationPickerField({ value, onChange, error, placeholde
   const debounceRef = useRef(null);
   const wrapperRef = useRef(null);
 
-  useEffect(() => {
+  // Google Maps only loads once someone actually uses the field, so a visit
+  // that doesn't touch it sends nothing to Google (see the cookie policy).
+  const loadPlaces = useCallback(() => {
+    if (placesLib) return;
     if (!API_KEY) {
       console.error('Missing VITE_GOOGLE_MAPS_API_KEY');
       return;
@@ -24,7 +27,7 @@ export default function LocationPickerField({ value, onChange, error, placeholde
       setPlacesLib(maps.places);
       sessionToken = new maps.places.AutocompleteSessionToken();
     });
-  }, []);
+  }, [placesLib]);
 
   // Keep the visible input text (and any stale suggestions) in sync with
   // the external value — e.g. when the parent form calls reset() after a
@@ -88,14 +91,18 @@ export default function LocationPickerField({ value, onChange, error, placeholde
       <input
         value={query}
         onChange={handleInputChange}
-        onFocus={() => query && setOpen(true)}
+        onFocus={() => {
+          loadPlaces();
+          if (query) setOpen(true);
+        }}
         placeholder={placeholder}
+        aria-label={placeholder}
         autoComplete="off"
         className={`w-full rounded-xl border px-4 py-3 pl-10 transition focus:outline-none focus:ring-1 ${
           strong
             ? 'border-white/25 bg-white/15 text-white placeholder-white'
             : dark
-              ? 'border-white/10 bg-white/5 text-white placeholder-white/40'
+              ? 'border-white/10 bg-white/5 text-white placeholder-white/55'
               : 'border-neutral-300 bg-neutral-100 text-neutral-900 placeholder-neutral-400'
         } ${
           error

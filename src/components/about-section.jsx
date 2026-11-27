@@ -1,3 +1,4 @@
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import pressPic from '../assets/about/presspic-camera.jpg';
 import pressPic2 from '../assets/about/presspic-camera-2.jpg';
@@ -6,6 +7,87 @@ import ContactLink from './general/contact-link.jsx';
 import IntroStats from './portfolio/intro-stats.jsx';
 import { contact } from '../api/site.js';
 import { useShrinkWrap } from '../lib/use-shrink-wrap.js';
+import { useCascade, cascadeStyle } from '../lib/use-cascade.js';
+import { NAME, STUDIO, glitch } from './general/glitch.js';
+
+// The heading's name, with the brand's glitch (general/glitch.js): it
+// comes in as the studio's, and STUDIO_HOLD after it's on screen glitches
+// into the photographer's. From then on, every BLIP_EVERY it flashes the
+// studio's name for BLIP_HOLD (a glitch there and back).
+const STUDIO_HOLD = 1200;
+const BLIP_EVERY = 12000;
+const BLIP_HOLD = 800;
+
+/**
+ * The name in the heading: "HS Studio" glitching into "Hendrik Senechal",
+ * with a short "HS Studio" glitch now and then; while `hover` (the pointer
+ * is on the title or the line under it) it shows "HS Studio". Shown only
+ * (the heading reads the real name to screen readers).
+ */
+function GlitchName({ hover }) {
+  const box = useRef(null);
+  const text = useRef(null);
+  const gold = useRef(null);
+  const ghost = useRef(null);
+  const showing = useRef(STUDIO);
+  const [live, setLive] = useState(false);
+  const [blip, setBlip] = useState(false);
+
+  // Goes live (the photographer's name) STUDIO_HOLD after it first comes
+  // on screen.
+  useEffect(() => {
+    let timer;
+    const seen = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      seen.disconnect();
+      timer = setTimeout(() => setLive(true), STUDIO_HOLD);
+    });
+    seen.observe(box.current);
+    return () => {
+      seen.disconnect();
+      clearTimeout(timer);
+    };
+  }, []);
+
+  // Then, now and then, a flash of the studio's name.
+  useEffect(() => {
+    if (!live || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+    let off;
+    const every = setInterval(() => {
+      setBlip(true);
+      off = setTimeout(() => setBlip(false), BLIP_HOLD);
+    }, BLIP_EVERY);
+    return () => {
+      clearInterval(every);
+      clearTimeout(off);
+    };
+  }, [live]);
+
+  const want = live && !hover && !blip ? NAME : STUDIO;
+  useLayoutEffect(() => {
+    if (showing.current === want) return undefined;
+    const from = showing.current;
+    showing.current = want;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      [text, gold, ghost].forEach((el) => {
+        el.current.textContent = want;
+      });
+      return undefined;
+    }
+    const run = glitch({ text: text.current, gold: gold.current, ghost: ghost.current }, { from, to: want });
+    // (A new change mid-glitch: this one jumps to its end first.)
+    return () => run.finish();
+  }, [want]);
+
+  return (
+    <span ref={box} aria-hidden="true" className="relative inline-block whitespace-nowrap">
+      <span ref={text} className="relative inline-block whitespace-pre">{STUDIO}</span>
+      {/* The glitch's torn copies, in gold and white */}
+      <span ref={gold} className="absolute inset-0 whitespace-pre text-[#fbb81f] opacity-0">{STUDIO}</span>
+      <span ref={ghost} className="absolute inset-0 whitespace-pre text-white opacity-0">{STUDIO}</span>
+    </span>
+  );
+}
 
 /**
  * AboutSection
@@ -17,6 +99,11 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
   const { t } = useTranslation();
   // Keeps the gold rules next to the label when it wraps onto two lines
   const eyebrowRef = useShrinkWrap();
+  // The copy comes in in order: title, subtitle, text, then the stats one
+  // by one (left to right), then the contact and socials row.
+  const [copyRef, copyIn] = useCascade();
+  // Hovering the title or the line under it shows the studio's name.
+  const [hover, setHover] = useState(false);
 
   return (
     <section id="about" className="relative overflow-hidden text-white pt-24 pb-28 md:pt-32 md:pb-36">
@@ -35,33 +122,37 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-10 items-center">
           {/* Copy */}
-          <div className="lg:col-span-7 text-center lg:text-left" data-aos="fade-up">
+          <div ref={copyRef} className="lg:col-span-7 text-center lg:text-left">
             {/* Type blends the first version (name first, the role as a
                 gold line under it, bright body copy) with v3 (gold rules,
                 wide tracking, softer grey). */}
-            <Title className="text-4xl md:text-5xl font-black uppercase leading-none tracking-tight">
-              {t('home.about.title')}
-            </Title>
-            <div className="mt-4 inline-flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] md:text-base">
-              <span className="h-px w-8 gold-bg" />
-              <p ref={eyebrowRef} className="gold-text text-center lg:text-left">{t('home.about.subtitle')}</p>
-              {/* Mobile: matching line on the right for the centered label */}
-              <span className="h-px w-8 gold-bg lg:hidden" />
+            {/* Title and the line under it, as one hover group (just as
+                wide as they are): hovering either shows the studio's name */}
+            <div className="mx-auto w-fit lg:mx-0" onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}>
+              <Title className="text-4xl md:text-5xl font-black uppercase leading-none tracking-tight" style={cascadeStyle(copyIn, 0)}>
+                <span className="sr-only">{t('home.about.title')}</span>
+                <GlitchName hover={hover} />
+              </Title>
+              <div className="mt-4 inline-flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] md:text-base" style={cascadeStyle(copyIn, 1)}>
+                <span className="h-px w-8 gold-bg" />
+                <p ref={eyebrowRef} className="gold-text text-center lg:text-left">{t('home.about.subtitle')}</p>
+                {/* Mobile: matching line on the right for the centered label */}
+                <span className="h-px w-8 gold-bg lg:hidden" />
+              </div>
             </div>
 
-            <div className="mx-auto mt-7 max-w-xl space-y-4 text-justify text-[15px] leading-relaxed text-white/75 hyphens-auto md:text-base lg:mx-0 lg:pe-6 lg:text-left lg:hyphens-none">
+            <div className="mx-auto mt-7 max-w-xl space-y-4 text-justify text-[15px] leading-relaxed text-white/75 hyphens-auto md:text-base lg:mx-0 lg:max-w-none" style={cascadeStyle(copyIn, 2)}>
               <p>{t('home.about.descriptionParagraph1')}</p>
               <p>{t('home.about.descriptionParagraph2')}</p>
             </div>
 
             {/* Stats under the description, in the copy column next to the
-                portrait: three on mobile, all four from lg */}
-            <div data-aos="fade-up">
-              <IntroStats dark compact wide className="mx-auto mt-8 max-w-md lg:mx-0 lg:max-w-xl lg:pe-6" />
-            </div>
+                portrait: three on mobile, all four from lg. They cascade in
+                left to right (steps 4-7), then the contact row (step 9). */}
+            <IntroStats dark compact wide className="mx-auto mt-8 max-w-md lg:mx-0 lg:max-w-none" revealed={copyIn} cascadeFrom={4} />
 
-            {/* Contact + socials (and the mobile CTA) fade in on their own */}
-            <div data-aos="fade-up">
+            {/* Contact + socials (and the mobile CTA), after the stats */}
+            <div style={cascadeStyle(copyIn, 9)}>
               <div className="mt-8 flex flex-col items-center gap-y-4 border-t border-white/10 pt-6 text-sm text-white/75 lg:flex-row lg:flex-wrap lg:justify-start lg:gap-x-10">
                 <p>
                   <span className="font-bold uppercase tracking-[0.15em] text-xs text-white">{t('footer.mail')}</span>{' '}
@@ -103,7 +194,7 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
                 <div className="relative overflow-hidden rounded-xs aspect-6/7 lg:aspect-3/4">
                   <img
                     src={pressPic}
-                    alt="Hendrik Senechal"
+                    alt={t('seo.alt.portrait')}
                     className="h-full w-full object-cover object-top grayscale-8 contrast-[1.03] transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                   />
                   {/* Second shot, crossfading in on hover with the same zoom */}
@@ -117,8 +208,8 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
                 </div>
 
                 {/* slate caption */}
-                <div aria-hidden="true" className="mt-6 flex items-center justify-between font-mono text-[10px] tracking-[0.2em] uppercase text-white/40 transition-colors duration-500 ease-out group-hover:text-white/70">
-                  <span>HS — Senechal</span>
+                <div aria-hidden="true" className="mt-6 flex items-center justify-between font-mono text-[10px] tracking-[0.2em] uppercase text-white/55 transition-colors duration-500 ease-out group-hover:text-white/70">
+                  <span>Headshot</span>
                   <span>85mm · f/2.8</span>
                 </div>
               </div>

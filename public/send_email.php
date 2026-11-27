@@ -10,6 +10,7 @@
 // short confirmation in their language (lang: 'nl' | 'en').
 
 require __DIR__ . '/_confirmation.php';
+require __DIR__ . '/_guard.php';
 
 const MAIL_TO = 'info@hsstudio.be';
 
@@ -17,6 +18,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
     exit;
 }
+
+guard_request('contact');
 
 $field = fn($name) => trim((string) ($_POST[$name] ?? ''));
 

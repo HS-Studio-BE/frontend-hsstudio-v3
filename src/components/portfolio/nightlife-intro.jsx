@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { useCascade, cascadeStyle } from '../../lib/use-cascade.js';
 import { useShrinkWrap } from '../../lib/use-shrink-wrap.js';
 import { nightlifeLogos } from '../../api/clients.js';
-import LogoMark from '../general/logo-mark.jsx';
+import LogoCarousel from '../general/logo-carousel.jsx';
 import IntroStats from './intro-stats.jsx';
 import ContactLink from '../general/contact-link.jsx';
 import IntroPhotoPair from './intro-photo-pair.jsx';
@@ -85,28 +85,14 @@ export default function NightlifeIntro() {
         {/* CLIENTS — the logos are white-on-transparent, so they sit on the
             dark background as-is */}
         <div className="mt-20" data-aos="fade-up">
-          <div className="mb-14 flex items-center justify-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
+          <div className="mb-4 flex items-center justify-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
             <span className="h-px w-10 gold-bg" />
             <p ref={clientsTitleRef} className="gold-text text-center">
               {t('portfolio.nightlifeIntro.clientsTitle', 'Our clients')}
             </p>
             <span className="h-px w-10 gold-bg" />
           </div>
-          <ul className="mx-auto flex max-w-[66rem] flex-wrap [--logo:1.75rem] md:[--logo:2.25rem] items-center justify-center gap-x-12 gap-y-10 md:gap-x-16 md:gap-y-12">
-            {nightlifeLogos.map((ref) => {
-              const logo = <LogoMark src={ref.img} alt={ref.name} className="opacity-70 transition-opacity duration-300 hover:opacity-100" />;
-
-              return (
-                <li key={ref.name}>
-                  {ref.href ? (
-                    <a href={ref.href} target="_blank" rel="noopener noreferrer" aria-label={ref.name}>
-                      {logo}
-                    </a>
-                  ) : logo}
-                </li>
-              );
-            })}
-          </ul>
+          <LogoCarousel logos={nightlifeLogos} />
 
           {/* Mobile: CTA under the logos, part of the same fade-in */}
           <div className="mt-14 flex justify-center lg:hidden">

@@ -1,24 +1,75 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 
 import Seo from '../components/general/seo.jsx';
 import ContactForm from '../components/contact-form.jsx';
+import BookingCta from '../components/booking-cta.jsx';
 
 // Share of the spare vertical space that goes above the form; the rest goes below.
 const TOP_SHARE = 0.4;
 
+/**
+ * Contact
+ * First the two ways to book (a shoot through Mircophoto, or web and design
+ * work here), the same choice that closes the other pages. Coming from the
+ * web option, there or here, it opens straight on the form.
+ */
 function Contact() {
+  const { state } = useLocation();
+  return state?.form ? <FormView /> : <Choice />;
+}
+
+const BACKDROP = 'relative overflow-hidden bg-linear-to-b from-neutral-900 to-neutral-950';
+const fade = (loaded) => `transition-[opacity,translate] duration-700 ease-out ${loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`;
+
+// The two options, on the same backdrop as the form, fading in like it.
+function Choice() {
+  const loaded = useLoaded();
+  return (
+    <div className={BACKDROP}>
+      <Seo page="contact" />
+      <Grid />
+      <div className={fade(loaded)}>
+        <BookingCta page />
+      </div>
+    </div>
+  );
+}
+
+// Faint grid behind the content, same as the nightlife and about intros.
+function Grid() {
+  return (
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute inset-0 opacity-[0.08]"
+      style={{
+        backgroundImage:
+          'linear-gradient(to right, #fff 1px, transparent 1px), linear-gradient(to bottom, #fff 1px, transparent 1px)',
+        backgroundSize: '80px 80px',
+        maskImage: 'linear-gradient(to bottom, black, transparent 75%)',
+        WebkitMaskImage: 'linear-gradient(to bottom, black, transparent 75%)',
+      }}
+    />
+  );
+}
+
+function useLoaded() {
   const [loaded, setLoaded] = useState(false);
+  useEffect(() => {
+    const timer = setTimeout(() => setLoaded(true), 50);
+    return () => clearTimeout(timer);
+  }, []);
+  return loaded;
+}
+
+function FormView() {
+  const loaded = useLoaded();
   // Vertical padding around the form (spare space split TOP_SHARE above, the
   // rest below). The bottom stays fixed; the top shrinks while toggles open,
   // so the space below the form never changes.
   const [padding, setPadding] = useState(null);
   const pageRef = useRef(null);
   const formRef = useRef(null);
-
-  useEffect(() => {
-    const timer = setTimeout(() => setLoaded(true), 50);
-    return () => clearTimeout(timer);
-  }, []);
 
   useLayoutEffect(() => {
     const page = pageRef.current;
@@ -46,24 +97,11 @@ function Contact() {
     <div
       ref={pageRef}
       style={padding ?? undefined}
-      className={`relative overflow-hidden flex min-h-svh bg-linear-to-b from-neutral-900 to-neutral-950 flex-col pt-20 pb-12 md:pt-16 transition-[opacity,translate] duration-700 ease-out ${
-        padding ? '' : 'justify-center'
-      } ${loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+      className={`${BACKDROP} flex min-h-svh flex-col pt-20 pb-12 md:pt-16 ${padding ? '' : 'justify-center'}`}
     >
       <Seo page="contact" />
-      {/* Faint grid behind the form, same as the nightlife and about intros */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-[0.08]"
-        style={{
-          backgroundImage:
-            'linear-gradient(to right, #fff 1px, transparent 1px), linear-gradient(to bottom, #fff 1px, transparent 1px)',
-          backgroundSize: '80px 80px',
-          maskImage: 'linear-gradient(to bottom, black, transparent 75%)',
-          WebkitMaskImage: 'linear-gradient(to bottom, black, transparent 75%)',
-        }}
-      />
-      <div ref={formRef} className="relative">
+      <Grid />
+      <div ref={formRef} className={`relative ${fade(loaded)}`}>
         <ContactForm layout="page" variant="black" />
       </div>
     </div>

@@ -7,21 +7,16 @@ import eventCoverageImg from '../../assets/prtf-night/services/event-coverage.jp
 import portraitImg from '../../assets/prtf-night/services/artist-portraits.jpg';
 import promoImg from '../../assets/prtf-night/services/promo.jpg';
 import photoboothImg from '../../assets/prtf-night/services/photobooth.jpg';
-import sportMatchImg from '../../assets/prtf-sport/prtf-sport-1.jpg';
-import sportPortraitImg from '../../assets/prtf-sport/prtf-sport-5.jpg';
-import sportTeamImg from '../../assets/prtf-sport/prtf-sport-20.jpg';
-import sportSocialImg from '../../assets/prtf-sport/prtf-sport-13.jpg';
 
 // One photo per service; the copy lives in the locale files under
 // portfolio.services.<prtf>.s<n>Title / s<n>Copy.
 const SERVICE_IMAGES = {
   night: [eventCoverageImg, portraitImg, promoImg, photoboothImg],
-  sport: [sportMatchImg, sportPortraitImg, sportTeamImg, sportSocialImg],
 };
 
 /**
  * ServicesStrip
- * The "what you can book" beat on the nightlife and sport pages (`prtf`). Sits after proof-of-work (the portfolio
+ * The "what you can book" beat on the nightlife page (`prtf`). Sits after proof-of-work (the portfolio
  * grid) so the reader already trusts the eye before being pitched.
  *
  * Signature element: lens irises sitting side by side at a fixed height.

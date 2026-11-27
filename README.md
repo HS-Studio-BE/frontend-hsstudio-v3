@@ -1,8 +1,8 @@
 # HS Studio — website
 
-Portfolio site for HS Studio (Hendrik Senechal — event, nightlife and sports photography). React 19 + Vite, styled with Tailwind CSS v4, in Dutch and English.
+Portfolio site for HS Studio (Hendrik Senechal — event, nightlife and corporate photography). React 19 + Vite, styled with Tailwind CSS v4, in Dutch and English.
 
-Rebuilt on the structure of the Mi Media site (`mi-media-frontend`): same components, SEO/prerender setup and conventions, with the bento landing page, photos and content of the previous HS Studio site (`frontend-hsstudio`). `scripts/import-hsstudio-assets.mjs` is the one-off script that copied those photos over.
+Rebuilt on the structure of the Mi Media site (`mi-media-frontend`): same components, SEO/prerender setup and conventions, with the bento landing page, photos and content of the previous HS Studio site (`frontend-hsstudio`).
 
 ## Commands
 
@@ -50,7 +50,7 @@ public/
 
 - **Per page**: `src/seo/pages.js` lists every indexable route. Its title, description and breadcrumb name live in the locale files under `seo.<page>`. `src/seo/head.js` turns that into the `<title>`, meta description, canonical, `hreflang` (nl / en / x-default), Open Graph / Twitter tags and JSON-LD (business, website, breadcrumbs, services, FAQ).
 - **At runtime** the `<Seo page="…" />` component renders those tags (React 19 moves them into `<head>`).
-- **At build time** `scripts/prerender.mjs` (part of `pnpm build`) writes `dist/<lang>/<path>/index.html` for every page with the same tags already in the HTML, plus `dist/sitemap.xml`. This is for crawlers and link previews that don't run JavaScript.
+- **At build time** `scripts/prerender.mjs` (part of `pnpm build`) writes `dist/<lang>/<path>/index.html` for every page with the same tags already in the HTML, plus `dist/sitemap.xml`. This is for crawlers and link previews that don't run JavaScript. Then `scripts/prerender-content.mjs` opens each of those pages in a headless Chrome or Edge (`puppeteer-core`, using the browser installed on the machine; set `CHROME_PATH` for another) and writes the rendered page into its HTML, hidden until the app starts. Without a browser that step is skipped with a warning.
 - **Adding a page**: add it to `pages.js`, add `seo.<key>.title/description/name` to both locale files, render `<Seo page="<key>" />` in the page, and give the page exactly one `<h1>`.
 - **Static files**: `public/robots.txt`, `public/og/*.jpg` (1200×630 share images), `public/logo.png` (logo used in structured data).
 - **Hosting**: `public/.htaccess` (Apache) redirects `/` to `/nl`, serves `/<lang>/<path>` from the prerendered folder, falls back to the SPA, and sets caching. On another host, recreate those rules.
@@ -58,8 +58,8 @@ public/
 
 ## Portfolio images
 
-Each portfolio has a folder `src/assets/prtf-<name>/` (`event`, `night`, `sport`):
+Each portfolio has a folder `src/assets/prtf-<name>/` (`event`, `night`):
 
-- `prtf-<name>-1.jpg` … `prtf-<name>-40.jpg`: the two gallery batches (1–20, 21–40); sport has one batch (1–20)
+- `prtf-<name>-1.jpg` … `prtf-<name>-40.jpg`: the two gallery batches (1–20, 21–40)
 - `sized/`: compressed mosaic versions, made by `pnpm photos`
 - other subfolders: photos for that page's sections (services, process, …)

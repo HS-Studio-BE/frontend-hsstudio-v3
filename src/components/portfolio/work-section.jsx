@@ -3,7 +3,7 @@ import Gallery from './gallery.jsx';
 /**
  * WorkSection
  * A titled masonry gallery batch (see gallery.jsx). Extracted out of
- * nightlife.jsx so the event and sport pages can reuse the same "proof" beat with
+ * nightlife.jsx so the event page can reuse the same "proof" beat with
  * their own copy and image folder injected via props. `dark` switches
  * between nightlife's solid-black band (light heading) and a transparent
  * band that shows through the page's own light/pastel background (dark

@@ -9,6 +9,7 @@ export const contact = {
   phone: business.phone,
   phoneHref: `tel:${business.phone.replace(/\s/g, '')}`,
   vat: business.vat,
+  billingAddress: business.billingAddress,
 };
 
 export const socialLinks = [

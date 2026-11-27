@@ -6,6 +6,7 @@
 // confirmation in their language.
 
 require __DIR__ . '/_confirmation.php';
+require __DIR__ . '/_guard.php';
 
 const MAIL_TO = 'info@hsstudio.be';
 
@@ -13,6 +14,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
     exit;
 }
+
+guard_request('newsletter');
 
 $field = fn($name) => trim((string) ($_POST[$name] ?? ''));
 

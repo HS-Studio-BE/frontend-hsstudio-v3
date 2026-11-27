@@ -1,0 +1,2876 @@
+{
+  "nl": {
+    "list": [
+      {
+        "slug": "lil-kleine-in-kokorico",
+        "type": "story",
+        "no": 3,
+        "date": "2026-11-14",
+        "readMin": 5,
+        "tags": [
+          "hiphop",
+          "nightlife",
+          "zomergem"
+        ],
+        "title": "Lil Kleine in Kokorico",
+        "excerpt": "Een blik op de avond in Zomergem waar Lil Kleine op het programma stond bij Kokorico.",
+        "photos": [
+          {
+            "src": "/blog-backup/31ec7a2f-e65f-4a97-b46f-89cb6ac77c1e.webp",
+            "large": "/blog-backup/31ec7a2f-e65f-4a97-b46f-89cb6ac77c1e.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/4dcaf1b2-3d22-48bd-99ce-8b6eb3fde0c4.webp",
+            "large": "/blog-backup/4dcaf1b2-3d22-48bd-99ce-8b6eb3fde0c4.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/ac8d95fa-ed97-49cb-affc-28c7790a936f.webp",
+            "large": "/blog-backup/ac8d95fa-ed97-49cb-affc-28c7790a936f.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/cda9fa72-ded9-4fbb-ab63-f326350a4d03.webp",
+            "large": "/blog-backup/cda9fa72-ded9-4fbb-ab63-f326350a4d03.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d2e09473-c026-4dd8-9e8e-8ea9588739c8.webp",
+            "large": "/blog-backup/d2e09473-c026-4dd8-9e8e-8ea9588739c8.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/ebd11127-ee20-448f-a695-0575bc408a0b.webp",
+            "large": "/blog-backup/ebd11127-ee20-448f-a695-0575bc408a0b.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/b39a7101-fa7e-49f9-8796-b94f1fcff9d9.webp",
+            "large": "/blog-backup/b39a7101-fa7e-49f9-8796-b94f1fcff9d9.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/95ff1339-c4fb-4bf2-b3f5-5221b65eb914.webp",
+            "large": "/blog-backup/95ff1339-c4fb-4bf2-b3f5-5221b65eb914.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/744d38a5-6e79-489c-b870-61c490c545ff.webp",
+            "large": "/blog-backup/744d38a5-6e79-489c-b870-61c490c545ff.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/37ce1834-fa12-49f5-b3ca-e099cf05c734.webp",
+            "large": "/blog-backup/37ce1834-fa12-49f5-b3ca-e099cf05c734.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/59c4a2a5-147b-4ad8-be93-774a217fb003.webp",
+            "large": "/blog-backup/59c4a2a5-147b-4ad8-be93-774a217fb003.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/1cb47eb1-6ffb-42b6-a989-8b9aa8b63836.webp",
+            "large": "/blog-backup/1cb47eb1-6ffb-42b6-a989-8b9aa8b63836.webp",
+            "width": 1600,
+            "height": 900,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/e9def317-1cff-4f7a-8865-038a9580a69a.webp",
+            "large": "/blog-backup/e9def317-1cff-4f7a-8865-038a9580a69a.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/517d118f-fe7d-4588-bd32-036de328160c.webp",
+            "large": "/blog-backup/517d118f-fe7d-4588-bd32-036de328160c.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/7e7c0521-a7f8-496d-addd-6622f2fa42e3.webp",
+            "large": "/blog-backup/7e7c0521-a7f8-496d-addd-6622f2fa42e3.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/44b963d8-8db5-427d-aec2-4445fdcba489.webp",
+            "large": "/blog-backup/44b963d8-8db5-427d-aec2-4445fdcba489.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          }
+        ],
+        "place": {
+          "name": "Kokorico",
+          "city": "Zomergem",
+          "type": "Club",
+          "url": "https://kokorico.be/",
+          "about": "Kokorico ligt aan de Grote Baan in Lievegem, langs de N9 tussen Gent en Eeklo, en is al sinds 1995 een vaste waarde in het Oost-Vlaamse nachtleven. Met drie zalen, een draaiend lichtplafond, bewegende dansliften en verdwijnende muren voelt elke avond er als een show. "
+        },
+        "artist": {
+          "name": "Lil Kleine",
+          "role": "Live act",
+          "genres": [
+            "hiphop",
+            "rap"
+          ],
+          "about": "Lil Kleine groeide uit tot een van de bekendste namen in de Nederlandse hiphop, met hits als \"Drank & Drugs\" en \"Alleen\". Zijn energie op het podium en de herkenbare refreinen zorgen dat het publiek vanaf het eerste nummer meezingt."
+        }
+      },
+      {
+        "slug": "milk-inc-ft-lynda",
+        "type": "story",
+        "no": 2,
+        "date": "2026-10-17",
+        "readMin": 2,
+        "tags": [
+          "house",
+          "torhout",
+          "place2party"
+        ],
+        "title": "Milk inc. ft. Lynda",
+        "excerpt": "12 years Place2Party in Torhout: een avond vol house en dance met Regi ft. Linda (Milk Inc.), Voltrack, RVG, Denoo en Brainwashed x Michiel Cnudde. Twaalf jaar feesten kwam samen in één nacht, van tien uur 's avonds tot zes uur 's ochtends.",
+        "photos": [
+          {
+            "src": "/blog-backup/9f55e5f4-f083-45bb-92a6-22fd781e19e9.webp",
+            "large": "/blog-backup/9f55e5f4-f083-45bb-92a6-22fd781e19e9.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/59e0656f-68ed-49e2-bd32-45b597e2c963.webp",
+            "large": "/blog-backup/59e0656f-68ed-49e2-bd32-45b597e2c963.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/e28be47d-d8d3-4bdc-bae7-e8484f5c2084.webp",
+            "large": "/blog-backup/e28be47d-d8d3-4bdc-bae7-e8484f5c2084.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/22fbbf4f-12b8-44a1-912e-8e95ce75e6ba.webp",
+            "large": "/blog-backup/22fbbf4f-12b8-44a1-912e-8e95ce75e6ba.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/08c08353-3b6f-4ef6-8fa6-16ccbd4c2a9b.webp",
+            "large": "/blog-backup/08c08353-3b6f-4ef6-8fa6-16ccbd4c2a9b.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/9454af98-9a90-401c-ba25-0890053d8ede.webp",
+            "large": "/blog-backup/9454af98-9a90-401c-ba25-0890053d8ede.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/b1937919-7006-472b-a52e-451d1bdc1c6a.webp",
+            "large": "/blog-backup/b1937919-7006-472b-a52e-451d1bdc1c6a.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/97516c2d-4b9f-466d-97bd-d8e140aba07b.webp",
+            "large": "/blog-backup/97516c2d-4b9f-466d-97bd-d8e140aba07b.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/30b6560a-6597-4bee-adab-5e7d5d64662f.webp",
+            "large": "/blog-backup/30b6560a-6597-4bee-adab-5e7d5d64662f.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/032f7f0c-8332-419e-8fab-216454f5e21a.webp",
+            "large": "/blog-backup/032f7f0c-8332-419e-8fab-216454f5e21a.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/c59f7bfe-dfc3-41c2-b69d-11688b979353.webp",
+            "large": "/blog-backup/c59f7bfe-dfc3-41c2-b69d-11688b979353.webp",
+            "width": 1256,
+            "height": 1571,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d14b7d72-b8af-4065-83f0-087bb718f97c.webp",
+            "large": "/blog-backup/d14b7d72-b8af-4065-83f0-087bb718f97c.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/8aa8495a-c4cb-47d0-bab9-8ef1ce87329f.webp",
+            "large": "/blog-backup/8aa8495a-c4cb-47d0-bab9-8ef1ce87329f.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d4b252de-a894-4098-9177-9b701c920020.webp",
+            "large": "/blog-backup/d4b252de-a894-4098-9177-9b701c920020.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/ce91d346-950b-44d2-ba16-aa75c75ef743.webp",
+            "large": "/blog-backup/ce91d346-950b-44d2-ba16-aa75c75ef743.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/821250fc-c6ad-41dc-a9a1-8485a6c5abba.webp",
+            "large": "/blog-backup/821250fc-c6ad-41dc-a9a1-8485a6c5abba.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/6574726e-8da4-4d87-8bdf-f46f19017e57.webp",
+            "large": "/blog-backup/6574726e-8da4-4d87-8bdf-f46f19017e57.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d516ce7f-f9e3-45d7-9e4e-445ff8477bf2.webp",
+            "large": "/blog-backup/d516ce7f-f9e3-45d7-9e4e-445ff8477bf2.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/f619eb83-c072-4686-bdb3-4c39d4cedc23.webp",
+            "large": "/blog-backup/f619eb83-c072-4686-bdb3-4c39d4cedc23.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/28d28380-528b-4186-b962-948e8128aa22.webp",
+            "large": "/blog-backup/28d28380-528b-4186-b962-948e8128aa22.webp",
+            "width": 1279,
+            "height": 1600,
+            "alt": null
+          }
+        ],
+        "place": {
+          "name": "Place2Party",
+          "city": "Torhout",
+          "type": "Club",
+          "url": "https://place2party.be",
+          "about": "Place2Party is een club aan de Roeselaarseweg in Torhout en bestaat sinds twaalf jaar. De club werkt met een eigen P2P-lidkaart, een dresscode in stadskledij en een minimumleeftijd van 18 jaar. Er zijn VIP-tafels te reserveren, en parking, vestiaire en oordoppen zijn gratis."
+        },
+        "artist": {
+          "name": "Milk Inc.",
+          "role": "Artist",
+          "genres": [
+            "Vocal trance",
+            "eurodance",
+            "dance-pop"
+          ],
+          "about": "Op 12 years Place2Party stonden Regi en Linda samen op het podium in Torhout. Als het gezicht en de stem van Milk Inc. maakten ze generaties lang dancegeschiedenis in België. Ze maakten hits als \"Walk on Water\" en \"In My Eyes\". Met meerdere uitverkochte shows in het Sportpaleis behoort Milk Inc. tot de grootste Belgische dance-acts ooit."
+        }
+      },
+      {
+        "slug": "studentenwelkom-oude-markt",
+        "type": "story",
+        "no": 1,
+        "date": "2026-09-24",
+        "readMin": 4,
+        "tags": [
+          "leuven",
+          "studentwelcome",
+          "party",
+          "nightlife"
+        ],
+        "title": "Studentenwelkom Oude Markt",
+        "excerpt": "Studentenwelkom op de Oude Markt in Leuven: een avond vol muziek, dansende studenten en sets van onder anderen Omdat Het Kan & Average Rob, Nina Black en Ruby XX.",
+        "photos": [
+          {
+            "src": "/blog-backup/8281a2ca-4a4a-4a7d-b4ba-5ff19216c9f5.webp",
+            "large": "/blog-backup/8281a2ca-4a4a-4a7d-b4ba-5ff19216c9f5.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/ae961941-4ea0-4cac-a0ca-2996825e228b.webp",
+            "large": "/blog-backup/ae961941-4ea0-4cac-a0ca-2996825e228b.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/faac89ba-f493-4b69-a2c1-2a3966246380.webp",
+            "large": "/blog-backup/faac89ba-f493-4b69-a2c1-2a3966246380.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/2f6e799d-58da-43bc-bb8d-17561700f05a.webp",
+            "large": "/blog-backup/2f6e799d-58da-43bc-bb8d-17561700f05a.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/31fdb4e2-0fca-43a9-aedd-25b9bf5a19eb.webp",
+            "large": "/blog-backup/31fdb4e2-0fca-43a9-aedd-25b9bf5a19eb.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/662d4928-52df-43c1-a961-94097571f5ef.webp",
+            "large": "/blog-backup/662d4928-52df-43c1-a961-94097571f5ef.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/8fa88324-0367-4b6e-93c1-81e3a2daba04.webp",
+            "large": "/blog-backup/8fa88324-0367-4b6e-93c1-81e3a2daba04.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/c387de97-6147-4b30-88f3-2ecedf3d4a4a.webp",
+            "large": "/blog-backup/c387de97-6147-4b30-88f3-2ecedf3d4a4a.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/cfe80c07-5256-4be3-a386-d7d2dc09e6c2.webp",
+            "large": "/blog-backup/cfe80c07-5256-4be3-a386-d7d2dc09e6c2.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/bb7cc968-0561-4a05-80e0-9781237c36ea.webp",
+            "large": "/blog-backup/bb7cc968-0561-4a05-80e0-9781237c36ea.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/a65c4b7c-35ed-4b4f-89ce-a9127f0c7aac.webp",
+            "large": "/blog-backup/a65c4b7c-35ed-4b4f-89ce-a9127f0c7aac.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/25e1f060-f555-429c-93f8-fedeba401395.webp",
+            "large": "/blog-backup/25e1f060-f555-429c-93f8-fedeba401395.webp",
+            "width": 1600,
+            "height": 900,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/78a2064d-e595-4b0b-9f0e-69d87c1cf8cd.webp",
+            "large": "/blog-backup/78a2064d-e595-4b0b-9f0e-69d87c1cf8cd.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/53207f02-0783-4943-a15d-8115f5682c32.webp",
+            "large": "/blog-backup/53207f02-0783-4943-a15d-8115f5682c32.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/16942157-adba-4a63-98cb-2c41b6beb4b1.webp",
+            "large": "/blog-backup/16942157-adba-4a63-98cb-2c41b6beb4b1.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/1c5151e1-a54c-4128-9009-66e204c0e0e1.webp",
+            "large": "/blog-backup/1c5151e1-a54c-4128-9009-66e204c0e0e1.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d122e6b8-21c4-43a9-b553-b1f2b7f9c355.webp",
+            "large": "/blog-backup/d122e6b8-21c4-43a9-b553-b1f2b7f9c355.webp",
+            "width": 1600,
+            "height": 900,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/962009f4-ff19-4b2f-8260-248fdcebed80.webp",
+            "large": "/blog-backup/962009f4-ff19-4b2f-8260-248fdcebed80.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d0d7172f-481f-4824-870d-d223135970d2.webp",
+            "large": "/blog-backup/d0d7172f-481f-4824-870d-d223135970d2.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/0aa805e2-2be6-4c83-b368-64ddd4fe8c2e.webp",
+            "large": "/blog-backup/0aa805e2-2be6-4c83-b368-64ddd4fe8c2e.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          }
+        ],
+        "place": {
+          "name": "Oude Markt",
+          "city": "Leuven",
+          "type": "plein",
+          "url": null,
+          "about": "De Grote Markt is het kloppende hart van Leuven, omringd door het laatgotische stadhuis en de Sint-Pieterskerk. Overdag is het een historisch plein vol terrasjes, tijdens evenementen verandert het in één grote openluchtdansvloer. Met het verlichte stadhuis als achtergrond zorgt deze locatie ervoor dat elk beeld eruit springt."
+        },
+        "artist": {
+          "name": "Omdat Het Kan & Average Rob",
+          "role": "DJ",
+          "genres": [
+            "Hard dance",
+            "Shtamp",
+            "Mashups"
+          ],
+          "about": "Omdat Het Kan Soundsystem en Average Rob vormen sinds 2018 een dj-duo. Met hun hectische high-energy show schopten ze het in 2024 tot op de mainstage van Tomorrowland. Waar ze ook spelen, het wordt een feest waar niemand stilstaat."
+        }
+      }
+    ],
+    "posts": {
+      "lil-kleine-in-kokorico": {
+        "post": {
+          "slug": "lil-kleine-in-kokorico",
+          "type": "story",
+          "no": 3,
+          "date": "2026-11-14",
+          "readMin": 5,
+          "tags": [
+            "hiphop",
+            "nightlife",
+            "zomergem"
+          ],
+          "title": "Lil Kleine in Kokorico",
+          "excerpt": "Een blik op de avond in Zomergem waar Lil Kleine op het programma stond bij Kokorico.",
+          "photos": [
+            {
+              "src": "/blog-backup/31ec7a2f-e65f-4a97-b46f-89cb6ac77c1e.webp",
+              "large": "/blog-backup/31ec7a2f-e65f-4a97-b46f-89cb6ac77c1e.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/4dcaf1b2-3d22-48bd-99ce-8b6eb3fde0c4.webp",
+              "large": "/blog-backup/4dcaf1b2-3d22-48bd-99ce-8b6eb3fde0c4.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/ac8d95fa-ed97-49cb-affc-28c7790a936f.webp",
+              "large": "/blog-backup/ac8d95fa-ed97-49cb-affc-28c7790a936f.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/cda9fa72-ded9-4fbb-ab63-f326350a4d03.webp",
+              "large": "/blog-backup/cda9fa72-ded9-4fbb-ab63-f326350a4d03.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d2e09473-c026-4dd8-9e8e-8ea9588739c8.webp",
+              "large": "/blog-backup/d2e09473-c026-4dd8-9e8e-8ea9588739c8.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/ebd11127-ee20-448f-a695-0575bc408a0b.webp",
+              "large": "/blog-backup/ebd11127-ee20-448f-a695-0575bc408a0b.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/b39a7101-fa7e-49f9-8796-b94f1fcff9d9.webp",
+              "large": "/blog-backup/b39a7101-fa7e-49f9-8796-b94f1fcff9d9.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/95ff1339-c4fb-4bf2-b3f5-5221b65eb914.webp",
+              "large": "/blog-backup/95ff1339-c4fb-4bf2-b3f5-5221b65eb914.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/744d38a5-6e79-489c-b870-61c490c545ff.webp",
+              "large": "/blog-backup/744d38a5-6e79-489c-b870-61c490c545ff.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/37ce1834-fa12-49f5-b3ca-e099cf05c734.webp",
+              "large": "/blog-backup/37ce1834-fa12-49f5-b3ca-e099cf05c734.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/59c4a2a5-147b-4ad8-be93-774a217fb003.webp",
+              "large": "/blog-backup/59c4a2a5-147b-4ad8-be93-774a217fb003.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/1cb47eb1-6ffb-42b6-a989-8b9aa8b63836.webp",
+              "large": "/blog-backup/1cb47eb1-6ffb-42b6-a989-8b9aa8b63836.webp",
+              "width": 1600,
+              "height": 900,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/e9def317-1cff-4f7a-8865-038a9580a69a.webp",
+              "large": "/blog-backup/e9def317-1cff-4f7a-8865-038a9580a69a.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/517d118f-fe7d-4588-bd32-036de328160c.webp",
+              "large": "/blog-backup/517d118f-fe7d-4588-bd32-036de328160c.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/7e7c0521-a7f8-496d-addd-6622f2fa42e3.webp",
+              "large": "/blog-backup/7e7c0521-a7f8-496d-addd-6622f2fa42e3.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/44b963d8-8db5-427d-aec2-4445fdcba489.webp",
+              "large": "/blog-backup/44b963d8-8db5-427d-aec2-4445fdcba489.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            }
+          ],
+          "place": {
+            "name": "Kokorico",
+            "city": "Zomergem",
+            "type": "Club",
+            "url": "https://kokorico.be/",
+            "about": "Kokorico ligt aan de Grote Baan in Lievegem, langs de N9 tussen Gent en Eeklo, en is al sinds 1995 een vaste waarde in het Oost-Vlaamse nachtleven. Met drie zalen, een draaiend lichtplafond, bewegende dansliften en verdwijnende muren voelt elke avond er als een show. "
+          },
+          "artist": {
+            "name": "Lil Kleine",
+            "role": "Live act",
+            "genres": [
+              "hiphop",
+              "rap"
+            ],
+            "about": "Lil Kleine groeide uit tot een van de bekendste namen in de Nederlandse hiphop, met hits als \"Drank & Drugs\" en \"Alleen\". Zijn energie op het podium en de herkenbare refreinen zorgen dat het publiek vanaf het eerste nummer meezingt."
+          },
+          "body": [
+            {
+              "of": [
+                0
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                1
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                2
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                3
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "artist"
+            },
+            {
+              "of": [
+                4
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                5
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "quote",
+              "text": "Ik zeg het altijd: het is hier zo gezellig bij jullie, gezelliger dan in Amsterdam. Ik kom al 13 jaar naar Kokorico, en dat is nog altijd zo."
+            },
+            {
+              "of": [
+                6
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                7
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "Sfeer in de zaal"
+            },
+            {
+              "kind": "text",
+              "text": "De zaal in Kokorico zat in geen tijd vol en het optreden was volledig uitverkocht. Vooral veel jonge fans stonden al vroeg tegen het podium, klaar voor het eerste nummer. Ik focuste op de dansende mensen en de vibe die de hele avond door de zaal ging."
+            },
+            {
+              "of": [
+                8
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                9
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                10
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "venue"
+            },
+            {
+              "of": [
+                11
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                12
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                13
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "Het optreden"
+            },
+            {
+              "kind": "text",
+              "text": "Zodra de show begon, ging alle aandacht meteen naar het podium. Een bewogen Lil Kleine samen met de belichting & massa vooraan zorgden samen voor dynamische beelden. Dat zijn precies de momenten die we het liefst vastleggen!\n"
+            },
+            {
+              "of": [
+                14
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                15
+              ],
+              "kind": "photos"
+            }
+          ]
+        },
+        "newer": null,
+        "older": {
+          "slug": "milk-inc-ft-lynda",
+          "type": "story",
+          "title": "Milk inc. ft. Lynda"
+        }
+      },
+      "milk-inc-ft-lynda": {
+        "post": {
+          "slug": "milk-inc-ft-lynda",
+          "type": "story",
+          "no": 2,
+          "date": "2026-10-17",
+          "readMin": 2,
+          "tags": [
+            "house",
+            "torhout",
+            "place2party"
+          ],
+          "title": "Milk inc. ft. Lynda",
+          "excerpt": "12 years Place2Party in Torhout: een avond vol house en dance met Regi ft. Linda (Milk Inc.), Voltrack, RVG, Denoo en Brainwashed x Michiel Cnudde. Twaalf jaar feesten kwam samen in één nacht, van tien uur 's avonds tot zes uur 's ochtends.",
+          "photos": [
+            {
+              "src": "/blog-backup/9f55e5f4-f083-45bb-92a6-22fd781e19e9.webp",
+              "large": "/blog-backup/9f55e5f4-f083-45bb-92a6-22fd781e19e9.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/59e0656f-68ed-49e2-bd32-45b597e2c963.webp",
+              "large": "/blog-backup/59e0656f-68ed-49e2-bd32-45b597e2c963.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/e28be47d-d8d3-4bdc-bae7-e8484f5c2084.webp",
+              "large": "/blog-backup/e28be47d-d8d3-4bdc-bae7-e8484f5c2084.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/22fbbf4f-12b8-44a1-912e-8e95ce75e6ba.webp",
+              "large": "/blog-backup/22fbbf4f-12b8-44a1-912e-8e95ce75e6ba.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/08c08353-3b6f-4ef6-8fa6-16ccbd4c2a9b.webp",
+              "large": "/blog-backup/08c08353-3b6f-4ef6-8fa6-16ccbd4c2a9b.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/9454af98-9a90-401c-ba25-0890053d8ede.webp",
+              "large": "/blog-backup/9454af98-9a90-401c-ba25-0890053d8ede.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/b1937919-7006-472b-a52e-451d1bdc1c6a.webp",
+              "large": "/blog-backup/b1937919-7006-472b-a52e-451d1bdc1c6a.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/97516c2d-4b9f-466d-97bd-d8e140aba07b.webp",
+              "large": "/blog-backup/97516c2d-4b9f-466d-97bd-d8e140aba07b.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/30b6560a-6597-4bee-adab-5e7d5d64662f.webp",
+              "large": "/blog-backup/30b6560a-6597-4bee-adab-5e7d5d64662f.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/032f7f0c-8332-419e-8fab-216454f5e21a.webp",
+              "large": "/blog-backup/032f7f0c-8332-419e-8fab-216454f5e21a.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/c59f7bfe-dfc3-41c2-b69d-11688b979353.webp",
+              "large": "/blog-backup/c59f7bfe-dfc3-41c2-b69d-11688b979353.webp",
+              "width": 1256,
+              "height": 1571,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d14b7d72-b8af-4065-83f0-087bb718f97c.webp",
+              "large": "/blog-backup/d14b7d72-b8af-4065-83f0-087bb718f97c.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/8aa8495a-c4cb-47d0-bab9-8ef1ce87329f.webp",
+              "large": "/blog-backup/8aa8495a-c4cb-47d0-bab9-8ef1ce87329f.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d4b252de-a894-4098-9177-9b701c920020.webp",
+              "large": "/blog-backup/d4b252de-a894-4098-9177-9b701c920020.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/ce91d346-950b-44d2-ba16-aa75c75ef743.webp",
+              "large": "/blog-backup/ce91d346-950b-44d2-ba16-aa75c75ef743.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/821250fc-c6ad-41dc-a9a1-8485a6c5abba.webp",
+              "large": "/blog-backup/821250fc-c6ad-41dc-a9a1-8485a6c5abba.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/6574726e-8da4-4d87-8bdf-f46f19017e57.webp",
+              "large": "/blog-backup/6574726e-8da4-4d87-8bdf-f46f19017e57.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d516ce7f-f9e3-45d7-9e4e-445ff8477bf2.webp",
+              "large": "/blog-backup/d516ce7f-f9e3-45d7-9e4e-445ff8477bf2.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/f619eb83-c072-4686-bdb3-4c39d4cedc23.webp",
+              "large": "/blog-backup/f619eb83-c072-4686-bdb3-4c39d4cedc23.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/28d28380-528b-4186-b962-948e8128aa22.webp",
+              "large": "/blog-backup/28d28380-528b-4186-b962-948e8128aa22.webp",
+              "width": 1279,
+              "height": 1600,
+              "alt": null
+            }
+          ],
+          "place": {
+            "name": "Place2Party",
+            "city": "Torhout",
+            "type": "Club",
+            "url": "https://place2party.be",
+            "about": "Place2Party is een club aan de Roeselaarseweg in Torhout en bestaat sinds twaalf jaar. De club werkt met een eigen P2P-lidkaart, een dresscode in stadskledij en een minimumleeftijd van 18 jaar. Er zijn VIP-tafels te reserveren, en parking, vestiaire en oordoppen zijn gratis."
+          },
+          "artist": {
+            "name": "Milk Inc.",
+            "role": "Artist",
+            "genres": [
+              "Vocal trance",
+              "eurodance",
+              "dance-pop"
+            ],
+            "about": "Op 12 years Place2Party stonden Regi en Linda samen op het podium in Torhout. Als het gezicht en de stem van Milk Inc. maakten ze generaties lang dancegeschiedenis in België. Ze maakten hits als \"Walk on Water\" en \"In My Eyes\". Met meerdere uitverkochte shows in het Sportpaleis behoort Milk Inc. tot de grootste Belgische dance-acts ooit."
+          },
+          "body": [
+            {
+              "of": [
+                0
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                1
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                2
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                3
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                4
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "artist"
+            },
+            {
+              "of": [
+                5
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                6
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                7
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "quote",
+              "text": "“Bij de eerste noten van \"Walk on Water\" gingen alle telefoons tegelijk de lucht in.”"
+            },
+            {
+              "of": [
+                8
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                9
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "Ruben Van Gucht"
+            },
+            {
+              "kind": "text",
+              "text": "Ook Ruben Van Gucht stond die avond op de line-up, onder zijn dj-naam RVG. Bij het grote publiek is hij vooral bekend als sportjournalist en presentator van programma's als Sportweekend, De Kleedkamer en De Zevende Dag. Maar op Place2Party ruilde hij de microfoon in voor de draaitafels en draaide hij een dj-set voor het jubileumpubliek."
+            },
+            {
+              "of": [
+                10
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                11
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                12
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "venue"
+            },
+            {
+              "of": [
+                13
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                14
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                15
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                16
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "12 Jaar Place2Party"
+            },
+            {
+              "kind": "text",
+              "text": "Place2Party in Torhout vierde op 17 oktober zijn twaalfde verjaardag met een feest van 22u tot 6u. De line-up bestond uit Regi ft. Linda, Voltrack, RVG, Denoo en Brainwashed x Michiel Cnudde."
+            },
+            {
+              "of": [
+                17
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                18
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                19
+              ],
+              "kind": "photos"
+            }
+          ]
+        },
+        "newer": {
+          "slug": "lil-kleine-in-kokorico",
+          "type": "story",
+          "title": "Lil Kleine in Kokorico"
+        },
+        "older": {
+          "slug": "studentenwelkom-oude-markt",
+          "type": "story",
+          "title": "Studentenwelkom Oude Markt"
+        }
+      },
+      "studentenwelkom-oude-markt": {
+        "post": {
+          "slug": "studentenwelkom-oude-markt",
+          "type": "story",
+          "no": 1,
+          "date": "2026-09-24",
+          "readMin": 4,
+          "tags": [
+            "leuven",
+            "studentwelcome",
+            "party",
+            "nightlife"
+          ],
+          "title": "Studentenwelkom Oude Markt",
+          "excerpt": "Studentenwelkom op de Oude Markt in Leuven: een avond vol muziek, dansende studenten en sets van onder anderen Omdat Het Kan & Average Rob, Nina Black en Ruby XX.",
+          "photos": [
+            {
+              "src": "/blog-backup/8281a2ca-4a4a-4a7d-b4ba-5ff19216c9f5.webp",
+              "large": "/blog-backup/8281a2ca-4a4a-4a7d-b4ba-5ff19216c9f5.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/ae961941-4ea0-4cac-a0ca-2996825e228b.webp",
+              "large": "/blog-backup/ae961941-4ea0-4cac-a0ca-2996825e228b.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/faac89ba-f493-4b69-a2c1-2a3966246380.webp",
+              "large": "/blog-backup/faac89ba-f493-4b69-a2c1-2a3966246380.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/2f6e799d-58da-43bc-bb8d-17561700f05a.webp",
+              "large": "/blog-backup/2f6e799d-58da-43bc-bb8d-17561700f05a.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/31fdb4e2-0fca-43a9-aedd-25b9bf5a19eb.webp",
+              "large": "/blog-backup/31fdb4e2-0fca-43a9-aedd-25b9bf5a19eb.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/662d4928-52df-43c1-a961-94097571f5ef.webp",
+              "large": "/blog-backup/662d4928-52df-43c1-a961-94097571f5ef.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/8fa88324-0367-4b6e-93c1-81e3a2daba04.webp",
+              "large": "/blog-backup/8fa88324-0367-4b6e-93c1-81e3a2daba04.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/c387de97-6147-4b30-88f3-2ecedf3d4a4a.webp",
+              "large": "/blog-backup/c387de97-6147-4b30-88f3-2ecedf3d4a4a.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/cfe80c07-5256-4be3-a386-d7d2dc09e6c2.webp",
+              "large": "/blog-backup/cfe80c07-5256-4be3-a386-d7d2dc09e6c2.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/bb7cc968-0561-4a05-80e0-9781237c36ea.webp",
+              "large": "/blog-backup/bb7cc968-0561-4a05-80e0-9781237c36ea.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/a65c4b7c-35ed-4b4f-89ce-a9127f0c7aac.webp",
+              "large": "/blog-backup/a65c4b7c-35ed-4b4f-89ce-a9127f0c7aac.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/25e1f060-f555-429c-93f8-fedeba401395.webp",
+              "large": "/blog-backup/25e1f060-f555-429c-93f8-fedeba401395.webp",
+              "width": 1600,
+              "height": 900,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/78a2064d-e595-4b0b-9f0e-69d87c1cf8cd.webp",
+              "large": "/blog-backup/78a2064d-e595-4b0b-9f0e-69d87c1cf8cd.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/53207f02-0783-4943-a15d-8115f5682c32.webp",
+              "large": "/blog-backup/53207f02-0783-4943-a15d-8115f5682c32.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/16942157-adba-4a63-98cb-2c41b6beb4b1.webp",
+              "large": "/blog-backup/16942157-adba-4a63-98cb-2c41b6beb4b1.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/1c5151e1-a54c-4128-9009-66e204c0e0e1.webp",
+              "large": "/blog-backup/1c5151e1-a54c-4128-9009-66e204c0e0e1.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d122e6b8-21c4-43a9-b553-b1f2b7f9c355.webp",
+              "large": "/blog-backup/d122e6b8-21c4-43a9-b553-b1f2b7f9c355.webp",
+              "width": 1600,
+              "height": 900,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/962009f4-ff19-4b2f-8260-248fdcebed80.webp",
+              "large": "/blog-backup/962009f4-ff19-4b2f-8260-248fdcebed80.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d0d7172f-481f-4824-870d-d223135970d2.webp",
+              "large": "/blog-backup/d0d7172f-481f-4824-870d-d223135970d2.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/0aa805e2-2be6-4c83-b368-64ddd4fe8c2e.webp",
+              "large": "/blog-backup/0aa805e2-2be6-4c83-b368-64ddd4fe8c2e.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            }
+          ],
+          "place": {
+            "name": "Oude Markt",
+            "city": "Leuven",
+            "type": "plein",
+            "url": null,
+            "about": "De Grote Markt is het kloppende hart van Leuven, omringd door het laatgotische stadhuis en de Sint-Pieterskerk. Overdag is het een historisch plein vol terrasjes, tijdens evenementen verandert het in één grote openluchtdansvloer. Met het verlichte stadhuis als achtergrond zorgt deze locatie ervoor dat elk beeld eruit springt."
+          },
+          "artist": {
+            "name": "Omdat Het Kan & Average Rob",
+            "role": "DJ",
+            "genres": [
+              "Hard dance",
+              "Shtamp",
+              "Mashups"
+            ],
+            "about": "Omdat Het Kan Soundsystem en Average Rob vormen sinds 2018 een dj-duo. Met hun hectische high-energy show schopten ze het in 2024 tot op de mainstage van Tomorrowland. Waar ze ook spelen, het wordt een feest waar niemand stilstaat."
+          },
+          "body": [
+            {
+              "of": [
+                0
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                1
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                2
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                3
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                4
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "text",
+              "text": "Rond twintig uur kwam ik aan bij de stand van TAGMAG, waar de voorbereidingen al volop bezig waren. De hele avond legde ik de opnames achter de schermen vast, maar ook alles daarrond: de studenten die het plein vulden, de artiesten op het podium en de energie die steeds verder opbouwde. Ik zocht vooral de spontane momenten op, de blikken, de lach en de beweging."
+            },
+            {
+              "of": [
+                5
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                6
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                7
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "quote",
+              "text": "‘De beats werden steeds intenser, de menigte bewoog als één.’"
+            },
+            {
+              "of": [
+                8
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                9
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                10
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "Nina Black"
+            },
+            {
+              "kind": "text",
+              "text": "Later op de avond nam Nina Black het over achter de draaitafels op de Oude Markt. Als allround dj bij MNM staat ze ook op festivals als Tomorrowland, Rock Werchter en Pukkelpop. Ze is bekend om haar aanstekelijke energie, die meteen overslaat op de dansvloer."
+            },
+            {
+              "of": [
+                11
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                12
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "venue"
+            },
+            {
+              "of": [
+                13
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                14
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                15
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "Omdat Het Kan & Average Rob"
+            },
+            {
+              "kind": "text",
+              "text": "Daarna was het podium voor Omdat Het Kan & Average Rob. Sinds 2018 vormen ze een dj-duo dat het met zijn high-energy show al tot op de mainstage van Tomorrowland schopte. Hun \"shtamp\"-beats van 135 BPM en hoger zorgen ervoor dat niemand stilstaat."
+            },
+            {
+              "of": [
+                16
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                17
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                18
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                19
+              ],
+              "kind": "photos"
+            }
+          ]
+        },
+        "newer": {
+          "slug": "milk-inc-ft-lynda",
+          "type": "story",
+          "title": "Milk inc. ft. Lynda"
+        },
+        "older": null
+      }
+    }
+  },
+  "en": {
+    "list": [
+      {
+        "slug": "lil-kleine-in-kokorico",
+        "type": "story",
+        "no": 3,
+        "date": "2026-11-14",
+        "readMin": 5,
+        "tags": [
+          "hiphop",
+          "nightlife",
+          "zomergem"
+        ],
+        "title": "Lil Kleine in Kokorico",
+        "excerpt": "A look at the evening in Zomergem where Lil Kleine was on the bill at Kokorico.",
+        "photos": [
+          {
+            "src": "/blog-backup/31ec7a2f-e65f-4a97-b46f-89cb6ac77c1e.webp",
+            "large": "/blog-backup/31ec7a2f-e65f-4a97-b46f-89cb6ac77c1e.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/4dcaf1b2-3d22-48bd-99ce-8b6eb3fde0c4.webp",
+            "large": "/blog-backup/4dcaf1b2-3d22-48bd-99ce-8b6eb3fde0c4.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/ac8d95fa-ed97-49cb-affc-28c7790a936f.webp",
+            "large": "/blog-backup/ac8d95fa-ed97-49cb-affc-28c7790a936f.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/cda9fa72-ded9-4fbb-ab63-f326350a4d03.webp",
+            "large": "/blog-backup/cda9fa72-ded9-4fbb-ab63-f326350a4d03.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d2e09473-c026-4dd8-9e8e-8ea9588739c8.webp",
+            "large": "/blog-backup/d2e09473-c026-4dd8-9e8e-8ea9588739c8.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/ebd11127-ee20-448f-a695-0575bc408a0b.webp",
+            "large": "/blog-backup/ebd11127-ee20-448f-a695-0575bc408a0b.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/b39a7101-fa7e-49f9-8796-b94f1fcff9d9.webp",
+            "large": "/blog-backup/b39a7101-fa7e-49f9-8796-b94f1fcff9d9.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/95ff1339-c4fb-4bf2-b3f5-5221b65eb914.webp",
+            "large": "/blog-backup/95ff1339-c4fb-4bf2-b3f5-5221b65eb914.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/744d38a5-6e79-489c-b870-61c490c545ff.webp",
+            "large": "/blog-backup/744d38a5-6e79-489c-b870-61c490c545ff.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/37ce1834-fa12-49f5-b3ca-e099cf05c734.webp",
+            "large": "/blog-backup/37ce1834-fa12-49f5-b3ca-e099cf05c734.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/59c4a2a5-147b-4ad8-be93-774a217fb003.webp",
+            "large": "/blog-backup/59c4a2a5-147b-4ad8-be93-774a217fb003.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/1cb47eb1-6ffb-42b6-a989-8b9aa8b63836.webp",
+            "large": "/blog-backup/1cb47eb1-6ffb-42b6-a989-8b9aa8b63836.webp",
+            "width": 1600,
+            "height": 900,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/e9def317-1cff-4f7a-8865-038a9580a69a.webp",
+            "large": "/blog-backup/e9def317-1cff-4f7a-8865-038a9580a69a.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/517d118f-fe7d-4588-bd32-036de328160c.webp",
+            "large": "/blog-backup/517d118f-fe7d-4588-bd32-036de328160c.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/7e7c0521-a7f8-496d-addd-6622f2fa42e3.webp",
+            "large": "/blog-backup/7e7c0521-a7f8-496d-addd-6622f2fa42e3.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/44b963d8-8db5-427d-aec2-4445fdcba489.webp",
+            "large": "/blog-backup/44b963d8-8db5-427d-aec2-4445fdcba489.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          }
+        ],
+        "place": {
+          "name": "Kokorico",
+          "city": "Zomergem",
+          "type": "Club",
+          "url": "https://kokorico.be/",
+          "about": "Kokorico sits on the Grote Baan in Lievegem, along the N9 between Ghent and Eeklo, and has been a fixture of East Flanders nightlife since 1995. With three rooms, a rotating light ceiling, moving dance lifts and disappearing walls, every night there feels like a show."
+        },
+        "artist": {
+          "name": "Lil Kleine",
+          "role": "Live act",
+          "genres": [
+            "hiphop",
+            "rap"
+          ],
+          "about": "Lil Kleine grew into one of the biggest names in Dutch hip-hop, with hits like \"Drank & Drugs\" and \"Alleen\". His energy on stage and instantly recognisable hooks have the crowd singing along from the very first track."
+        }
+      },
+      {
+        "slug": "milk-inc-ft-lynda",
+        "type": "story",
+        "no": 2,
+        "date": "2026-10-17",
+        "readMin": 2,
+        "tags": [
+          "house",
+          "torhout",
+          "place2party"
+        ],
+        "title": "Milk inc. ft. Lynda",
+        "excerpt": "12 Years Place2Party in Torhout: a night full of house and dance with Regi ft. Linda (Milk Inc.), Voltrack, RVG, Denoo and Brainwashed x Michiel Cnudde. Twelve years of partying came together in one night, from 10 PM to 6 AM.",
+        "photos": [
+          {
+            "src": "/blog-backup/9f55e5f4-f083-45bb-92a6-22fd781e19e9.webp",
+            "large": "/blog-backup/9f55e5f4-f083-45bb-92a6-22fd781e19e9.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/59e0656f-68ed-49e2-bd32-45b597e2c963.webp",
+            "large": "/blog-backup/59e0656f-68ed-49e2-bd32-45b597e2c963.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/e28be47d-d8d3-4bdc-bae7-e8484f5c2084.webp",
+            "large": "/blog-backup/e28be47d-d8d3-4bdc-bae7-e8484f5c2084.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/22fbbf4f-12b8-44a1-912e-8e95ce75e6ba.webp",
+            "large": "/blog-backup/22fbbf4f-12b8-44a1-912e-8e95ce75e6ba.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/08c08353-3b6f-4ef6-8fa6-16ccbd4c2a9b.webp",
+            "large": "/blog-backup/08c08353-3b6f-4ef6-8fa6-16ccbd4c2a9b.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/9454af98-9a90-401c-ba25-0890053d8ede.webp",
+            "large": "/blog-backup/9454af98-9a90-401c-ba25-0890053d8ede.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/b1937919-7006-472b-a52e-451d1bdc1c6a.webp",
+            "large": "/blog-backup/b1937919-7006-472b-a52e-451d1bdc1c6a.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/97516c2d-4b9f-466d-97bd-d8e140aba07b.webp",
+            "large": "/blog-backup/97516c2d-4b9f-466d-97bd-d8e140aba07b.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/30b6560a-6597-4bee-adab-5e7d5d64662f.webp",
+            "large": "/blog-backup/30b6560a-6597-4bee-adab-5e7d5d64662f.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/032f7f0c-8332-419e-8fab-216454f5e21a.webp",
+            "large": "/blog-backup/032f7f0c-8332-419e-8fab-216454f5e21a.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/c59f7bfe-dfc3-41c2-b69d-11688b979353.webp",
+            "large": "/blog-backup/c59f7bfe-dfc3-41c2-b69d-11688b979353.webp",
+            "width": 1256,
+            "height": 1571,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d14b7d72-b8af-4065-83f0-087bb718f97c.webp",
+            "large": "/blog-backup/d14b7d72-b8af-4065-83f0-087bb718f97c.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/8aa8495a-c4cb-47d0-bab9-8ef1ce87329f.webp",
+            "large": "/blog-backup/8aa8495a-c4cb-47d0-bab9-8ef1ce87329f.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d4b252de-a894-4098-9177-9b701c920020.webp",
+            "large": "/blog-backup/d4b252de-a894-4098-9177-9b701c920020.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/ce91d346-950b-44d2-ba16-aa75c75ef743.webp",
+            "large": "/blog-backup/ce91d346-950b-44d2-ba16-aa75c75ef743.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/821250fc-c6ad-41dc-a9a1-8485a6c5abba.webp",
+            "large": "/blog-backup/821250fc-c6ad-41dc-a9a1-8485a6c5abba.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/6574726e-8da4-4d87-8bdf-f46f19017e57.webp",
+            "large": "/blog-backup/6574726e-8da4-4d87-8bdf-f46f19017e57.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d516ce7f-f9e3-45d7-9e4e-445ff8477bf2.webp",
+            "large": "/blog-backup/d516ce7f-f9e3-45d7-9e4e-445ff8477bf2.webp",
+            "width": 1280,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/f619eb83-c072-4686-bdb3-4c39d4cedc23.webp",
+            "large": "/blog-backup/f619eb83-c072-4686-bdb3-4c39d4cedc23.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/28d28380-528b-4186-b962-948e8128aa22.webp",
+            "large": "/blog-backup/28d28380-528b-4186-b962-948e8128aa22.webp",
+            "width": 1279,
+            "height": 1600,
+            "alt": null
+          }
+        ],
+        "place": {
+          "name": "Place2Party",
+          "city": "Torhout",
+          "type": "Club",
+          "url": "https://place2party.be",
+          "about": "Place2Party is a club on the Roeselaarseweg in Torhout and has been open for twelve years. The club runs its own P2P membership card, a smart-casual dress code and an 18+ age policy. VIP tables are available, and parking, cloakroom and earplugs are free."
+        },
+        "artist": {
+          "name": "Milk Inc.",
+          "role": "Artist",
+          "genres": [
+            "Vocal trance",
+            "eurodance",
+            "dance-pop"
+          ],
+          "about": "At 12 Years Place2Party, Regi and Linda took the stage together in Torhout. As the face and voice of Milk Inc., they've been shaping Belgian dance history for generations. They made hits like \"Walk on Water\" and \"In My Eyes\". With several sold-out shows at the Sportpaleis, Milk Inc. ranks among the biggest Belgian dance acts ever."
+        }
+      },
+      {
+        "slug": "studentenwelkom-oude-markt",
+        "type": "story",
+        "no": 1,
+        "date": "2026-09-24",
+        "readMin": 4,
+        "tags": [
+          "leuven",
+          "studentwelcome",
+          "party",
+          "nightlife"
+        ],
+        "title": "Student Welcome Oude Markt",
+        "excerpt": "Student welcome at the Oude Markt in Leuven: a night full of music, dancing students and sets by Omdat Het Kan & Average Rob, Nina Black and Ruby XX, among others.",
+        "photos": [
+          {
+            "src": "/blog-backup/8281a2ca-4a4a-4a7d-b4ba-5ff19216c9f5.webp",
+            "large": "/blog-backup/8281a2ca-4a4a-4a7d-b4ba-5ff19216c9f5.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/ae961941-4ea0-4cac-a0ca-2996825e228b.webp",
+            "large": "/blog-backup/ae961941-4ea0-4cac-a0ca-2996825e228b.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/faac89ba-f493-4b69-a2c1-2a3966246380.webp",
+            "large": "/blog-backup/faac89ba-f493-4b69-a2c1-2a3966246380.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/2f6e799d-58da-43bc-bb8d-17561700f05a.webp",
+            "large": "/blog-backup/2f6e799d-58da-43bc-bb8d-17561700f05a.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/31fdb4e2-0fca-43a9-aedd-25b9bf5a19eb.webp",
+            "large": "/blog-backup/31fdb4e2-0fca-43a9-aedd-25b9bf5a19eb.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/662d4928-52df-43c1-a961-94097571f5ef.webp",
+            "large": "/blog-backup/662d4928-52df-43c1-a961-94097571f5ef.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/8fa88324-0367-4b6e-93c1-81e3a2daba04.webp",
+            "large": "/blog-backup/8fa88324-0367-4b6e-93c1-81e3a2daba04.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/c387de97-6147-4b30-88f3-2ecedf3d4a4a.webp",
+            "large": "/blog-backup/c387de97-6147-4b30-88f3-2ecedf3d4a4a.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/cfe80c07-5256-4be3-a386-d7d2dc09e6c2.webp",
+            "large": "/blog-backup/cfe80c07-5256-4be3-a386-d7d2dc09e6c2.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/bb7cc968-0561-4a05-80e0-9781237c36ea.webp",
+            "large": "/blog-backup/bb7cc968-0561-4a05-80e0-9781237c36ea.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/a65c4b7c-35ed-4b4f-89ce-a9127f0c7aac.webp",
+            "large": "/blog-backup/a65c4b7c-35ed-4b4f-89ce-a9127f0c7aac.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/25e1f060-f555-429c-93f8-fedeba401395.webp",
+            "large": "/blog-backup/25e1f060-f555-429c-93f8-fedeba401395.webp",
+            "width": 1600,
+            "height": 900,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/78a2064d-e595-4b0b-9f0e-69d87c1cf8cd.webp",
+            "large": "/blog-backup/78a2064d-e595-4b0b-9f0e-69d87c1cf8cd.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/53207f02-0783-4943-a15d-8115f5682c32.webp",
+            "large": "/blog-backup/53207f02-0783-4943-a15d-8115f5682c32.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/16942157-adba-4a63-98cb-2c41b6beb4b1.webp",
+            "large": "/blog-backup/16942157-adba-4a63-98cb-2c41b6beb4b1.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/1c5151e1-a54c-4128-9009-66e204c0e0e1.webp",
+            "large": "/blog-backup/1c5151e1-a54c-4128-9009-66e204c0e0e1.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d122e6b8-21c4-43a9-b553-b1f2b7f9c355.webp",
+            "large": "/blog-backup/d122e6b8-21c4-43a9-b553-b1f2b7f9c355.webp",
+            "width": 1600,
+            "height": 900,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/962009f4-ff19-4b2f-8260-248fdcebed80.webp",
+            "large": "/blog-backup/962009f4-ff19-4b2f-8260-248fdcebed80.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/d0d7172f-481f-4824-870d-d223135970d2.webp",
+            "large": "/blog-backup/d0d7172f-481f-4824-870d-d223135970d2.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          },
+          {
+            "src": "/blog-backup/0aa805e2-2be6-4c83-b368-64ddd4fe8c2e.webp",
+            "large": "/blog-backup/0aa805e2-2be6-4c83-b368-64ddd4fe8c2e.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": null
+          }
+        ],
+        "place": {
+          "name": "Oude Markt",
+          "city": "Leuven",
+          "type": "square",
+          "url": null,
+          "about": "The Grote Markt is the beating heart of Leuven, framed by the late-Gothic Town Hall and St. Peter's Church. By day it's a historic square full of terraces, and during events it turns into one big open-air dancefloor. With the illuminated Town Hall as a backdrop, it's a setting that makes every shot stand out."
+        },
+        "artist": {
+          "name": "Omdat Het Kan & Average Rob",
+          "role": "DJ",
+          "genres": [
+            "Hard dance",
+            "Shtamp",
+            "Mashups"
+          ],
+          "about": "Omdat Het Kan Soundsystem and Average Rob have been a DJ duo since 2018. Their hectic, high-energy show took them all the way to the Tomorrowland mainstage in 2024. Wherever they play, it turns into a party where nobody stands still."
+        }
+      }
+    ],
+    "posts": {
+      "lil-kleine-in-kokorico": {
+        "post": {
+          "slug": "lil-kleine-in-kokorico",
+          "type": "story",
+          "no": 3,
+          "date": "2026-11-14",
+          "readMin": 5,
+          "tags": [
+            "hiphop",
+            "nightlife",
+            "zomergem"
+          ],
+          "title": "Lil Kleine in Kokorico",
+          "excerpt": "A look at the evening in Zomergem where Lil Kleine was on the bill at Kokorico.",
+          "photos": [
+            {
+              "src": "/blog-backup/31ec7a2f-e65f-4a97-b46f-89cb6ac77c1e.webp",
+              "large": "/blog-backup/31ec7a2f-e65f-4a97-b46f-89cb6ac77c1e.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/4dcaf1b2-3d22-48bd-99ce-8b6eb3fde0c4.webp",
+              "large": "/blog-backup/4dcaf1b2-3d22-48bd-99ce-8b6eb3fde0c4.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/ac8d95fa-ed97-49cb-affc-28c7790a936f.webp",
+              "large": "/blog-backup/ac8d95fa-ed97-49cb-affc-28c7790a936f.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/cda9fa72-ded9-4fbb-ab63-f326350a4d03.webp",
+              "large": "/blog-backup/cda9fa72-ded9-4fbb-ab63-f326350a4d03.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d2e09473-c026-4dd8-9e8e-8ea9588739c8.webp",
+              "large": "/blog-backup/d2e09473-c026-4dd8-9e8e-8ea9588739c8.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/ebd11127-ee20-448f-a695-0575bc408a0b.webp",
+              "large": "/blog-backup/ebd11127-ee20-448f-a695-0575bc408a0b.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/b39a7101-fa7e-49f9-8796-b94f1fcff9d9.webp",
+              "large": "/blog-backup/b39a7101-fa7e-49f9-8796-b94f1fcff9d9.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/95ff1339-c4fb-4bf2-b3f5-5221b65eb914.webp",
+              "large": "/blog-backup/95ff1339-c4fb-4bf2-b3f5-5221b65eb914.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/744d38a5-6e79-489c-b870-61c490c545ff.webp",
+              "large": "/blog-backup/744d38a5-6e79-489c-b870-61c490c545ff.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/37ce1834-fa12-49f5-b3ca-e099cf05c734.webp",
+              "large": "/blog-backup/37ce1834-fa12-49f5-b3ca-e099cf05c734.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/59c4a2a5-147b-4ad8-be93-774a217fb003.webp",
+              "large": "/blog-backup/59c4a2a5-147b-4ad8-be93-774a217fb003.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/1cb47eb1-6ffb-42b6-a989-8b9aa8b63836.webp",
+              "large": "/blog-backup/1cb47eb1-6ffb-42b6-a989-8b9aa8b63836.webp",
+              "width": 1600,
+              "height": 900,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/e9def317-1cff-4f7a-8865-038a9580a69a.webp",
+              "large": "/blog-backup/e9def317-1cff-4f7a-8865-038a9580a69a.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/517d118f-fe7d-4588-bd32-036de328160c.webp",
+              "large": "/blog-backup/517d118f-fe7d-4588-bd32-036de328160c.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/7e7c0521-a7f8-496d-addd-6622f2fa42e3.webp",
+              "large": "/blog-backup/7e7c0521-a7f8-496d-addd-6622f2fa42e3.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/44b963d8-8db5-427d-aec2-4445fdcba489.webp",
+              "large": "/blog-backup/44b963d8-8db5-427d-aec2-4445fdcba489.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            }
+          ],
+          "place": {
+            "name": "Kokorico",
+            "city": "Zomergem",
+            "type": "Club",
+            "url": "https://kokorico.be/",
+            "about": "Kokorico sits on the Grote Baan in Lievegem, along the N9 between Ghent and Eeklo, and has been a fixture of East Flanders nightlife since 1995. With three rooms, a rotating light ceiling, moving dance lifts and disappearing walls, every night there feels like a show."
+          },
+          "artist": {
+            "name": "Lil Kleine",
+            "role": "Live act",
+            "genres": [
+              "hiphop",
+              "rap"
+            ],
+            "about": "Lil Kleine grew into one of the biggest names in Dutch hip-hop, with hits like \"Drank & Drugs\" and \"Alleen\". His energy on stage and instantly recognisable hooks have the crowd singing along from the very first track."
+          },
+          "body": [
+            {
+              "of": [
+                0
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                1
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                2
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                3
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "artist"
+            },
+            {
+              "of": [
+                4
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                5
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "quote",
+              "text": "I always say: it's so cozy here, cozier than in Amsterdam. I've been coming to Kokorico for 13 years, and it still feels that way."
+            },
+            {
+              "of": [
+                6
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                7
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "Atmosphere in the hall"
+            },
+            {
+              "kind": "text",
+              "text": "Kokorico filled up in no time and the show was completely sold out. Lots of young fans were pressed up against the stage early on, ready for the first track. I focused on the people dancing and the vibe that carried through the room all night."
+            },
+            {
+              "of": [
+                8
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                9
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                10
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "venue"
+            },
+            {
+              "of": [
+                11
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                12
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                13
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "The performance"
+            },
+            {
+              "kind": "text",
+              "text": "As soon as the show started, all eyes were on the stage. An energetic Lil Kleine, the lighting and the packed crowd up front made for dynamic shots. Those are exactly the moments we love capturing most!"
+            },
+            {
+              "of": [
+                14
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                15
+              ],
+              "kind": "photos"
+            }
+          ]
+        },
+        "newer": null,
+        "older": {
+          "slug": "milk-inc-ft-lynda",
+          "type": "story",
+          "title": "Milk inc. ft. Lynda"
+        }
+      },
+      "milk-inc-ft-lynda": {
+        "post": {
+          "slug": "milk-inc-ft-lynda",
+          "type": "story",
+          "no": 2,
+          "date": "2026-10-17",
+          "readMin": 2,
+          "tags": [
+            "house",
+            "torhout",
+            "place2party"
+          ],
+          "title": "Milk inc. ft. Lynda",
+          "excerpt": "12 Years Place2Party in Torhout: a night full of house and dance with Regi ft. Linda (Milk Inc.), Voltrack, RVG, Denoo and Brainwashed x Michiel Cnudde. Twelve years of partying came together in one night, from 10 PM to 6 AM.",
+          "photos": [
+            {
+              "src": "/blog-backup/9f55e5f4-f083-45bb-92a6-22fd781e19e9.webp",
+              "large": "/blog-backup/9f55e5f4-f083-45bb-92a6-22fd781e19e9.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/59e0656f-68ed-49e2-bd32-45b597e2c963.webp",
+              "large": "/blog-backup/59e0656f-68ed-49e2-bd32-45b597e2c963.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/e28be47d-d8d3-4bdc-bae7-e8484f5c2084.webp",
+              "large": "/blog-backup/e28be47d-d8d3-4bdc-bae7-e8484f5c2084.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/22fbbf4f-12b8-44a1-912e-8e95ce75e6ba.webp",
+              "large": "/blog-backup/22fbbf4f-12b8-44a1-912e-8e95ce75e6ba.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/08c08353-3b6f-4ef6-8fa6-16ccbd4c2a9b.webp",
+              "large": "/blog-backup/08c08353-3b6f-4ef6-8fa6-16ccbd4c2a9b.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/9454af98-9a90-401c-ba25-0890053d8ede.webp",
+              "large": "/blog-backup/9454af98-9a90-401c-ba25-0890053d8ede.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/b1937919-7006-472b-a52e-451d1bdc1c6a.webp",
+              "large": "/blog-backup/b1937919-7006-472b-a52e-451d1bdc1c6a.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/97516c2d-4b9f-466d-97bd-d8e140aba07b.webp",
+              "large": "/blog-backup/97516c2d-4b9f-466d-97bd-d8e140aba07b.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/30b6560a-6597-4bee-adab-5e7d5d64662f.webp",
+              "large": "/blog-backup/30b6560a-6597-4bee-adab-5e7d5d64662f.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/032f7f0c-8332-419e-8fab-216454f5e21a.webp",
+              "large": "/blog-backup/032f7f0c-8332-419e-8fab-216454f5e21a.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/c59f7bfe-dfc3-41c2-b69d-11688b979353.webp",
+              "large": "/blog-backup/c59f7bfe-dfc3-41c2-b69d-11688b979353.webp",
+              "width": 1256,
+              "height": 1571,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d14b7d72-b8af-4065-83f0-087bb718f97c.webp",
+              "large": "/blog-backup/d14b7d72-b8af-4065-83f0-087bb718f97c.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/8aa8495a-c4cb-47d0-bab9-8ef1ce87329f.webp",
+              "large": "/blog-backup/8aa8495a-c4cb-47d0-bab9-8ef1ce87329f.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d4b252de-a894-4098-9177-9b701c920020.webp",
+              "large": "/blog-backup/d4b252de-a894-4098-9177-9b701c920020.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/ce91d346-950b-44d2-ba16-aa75c75ef743.webp",
+              "large": "/blog-backup/ce91d346-950b-44d2-ba16-aa75c75ef743.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/821250fc-c6ad-41dc-a9a1-8485a6c5abba.webp",
+              "large": "/blog-backup/821250fc-c6ad-41dc-a9a1-8485a6c5abba.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/6574726e-8da4-4d87-8bdf-f46f19017e57.webp",
+              "large": "/blog-backup/6574726e-8da4-4d87-8bdf-f46f19017e57.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d516ce7f-f9e3-45d7-9e4e-445ff8477bf2.webp",
+              "large": "/blog-backup/d516ce7f-f9e3-45d7-9e4e-445ff8477bf2.webp",
+              "width": 1280,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/f619eb83-c072-4686-bdb3-4c39d4cedc23.webp",
+              "large": "/blog-backup/f619eb83-c072-4686-bdb3-4c39d4cedc23.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/28d28380-528b-4186-b962-948e8128aa22.webp",
+              "large": "/blog-backup/28d28380-528b-4186-b962-948e8128aa22.webp",
+              "width": 1279,
+              "height": 1600,
+              "alt": null
+            }
+          ],
+          "place": {
+            "name": "Place2Party",
+            "city": "Torhout",
+            "type": "Club",
+            "url": "https://place2party.be",
+            "about": "Place2Party is a club on the Roeselaarseweg in Torhout and has been open for twelve years. The club runs its own P2P membership card, a smart-casual dress code and an 18+ age policy. VIP tables are available, and parking, cloakroom and earplugs are free."
+          },
+          "artist": {
+            "name": "Milk Inc.",
+            "role": "Artist",
+            "genres": [
+              "Vocal trance",
+              "eurodance",
+              "dance-pop"
+            ],
+            "about": "At 12 Years Place2Party, Regi and Linda took the stage together in Torhout. As the face and voice of Milk Inc., they've been shaping Belgian dance history for generations. They made hits like \"Walk on Water\" and \"In My Eyes\". With several sold-out shows at the Sportpaleis, Milk Inc. ranks among the biggest Belgian dance acts ever."
+          },
+          "body": [
+            {
+              "of": [
+                0
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                1
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                2
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                3
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                4
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "artist"
+            },
+            {
+              "of": [
+                5
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                6
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                7
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "quote",
+              "text": "“At the first notes of \"Walk on Water\", every phone in the room went up at once.”"
+            },
+            {
+              "of": [
+                8
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                9
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "Ruben Van Gucht"
+            },
+            {
+              "kind": "text",
+              "text": "Ruben Van Gucht was on the line-up that night as well, under his DJ name RVG. To the wider public he's best known as a sports journalist and presenter of shows like Sportweekend, De Kleedkamer and De Zevende Dag. But at Place2Party he traded the microphone for the decks and played a DJ set for the anniversary crowd."
+            },
+            {
+              "of": [
+                10
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                11
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                12
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "venue"
+            },
+            {
+              "of": [
+                13
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                14
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                15
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                16
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "12 Years Place2Party"
+            },
+            {
+              "kind": "text",
+              "text": "Place2Party in Torhout celebrated its twelfth anniversary on October 17 with a party from 10 PM to 6 AM. The line-up featured Regi ft. Linda, Voltrack, RVG, Denoo and Brainwashed x Michiel Cnudde."
+            },
+            {
+              "of": [
+                17
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                18
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                19
+              ],
+              "kind": "photos"
+            }
+          ]
+        },
+        "newer": {
+          "slug": "lil-kleine-in-kokorico",
+          "type": "story",
+          "title": "Lil Kleine in Kokorico"
+        },
+        "older": {
+          "slug": "studentenwelkom-oude-markt",
+          "type": "story",
+          "title": "Student Welcome Oude Markt"
+        }
+      },
+      "studentenwelkom-oude-markt": {
+        "post": {
+          "slug": "studentenwelkom-oude-markt",
+          "type": "story",
+          "no": 1,
+          "date": "2026-09-24",
+          "readMin": 4,
+          "tags": [
+            "leuven",
+            "studentwelcome",
+            "party",
+            "nightlife"
+          ],
+          "title": "Student Welcome Oude Markt",
+          "excerpt": "Student welcome at the Oude Markt in Leuven: a night full of music, dancing students and sets by Omdat Het Kan & Average Rob, Nina Black and Ruby XX, among others.",
+          "photos": [
+            {
+              "src": "/blog-backup/8281a2ca-4a4a-4a7d-b4ba-5ff19216c9f5.webp",
+              "large": "/blog-backup/8281a2ca-4a4a-4a7d-b4ba-5ff19216c9f5.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/ae961941-4ea0-4cac-a0ca-2996825e228b.webp",
+              "large": "/blog-backup/ae961941-4ea0-4cac-a0ca-2996825e228b.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/faac89ba-f493-4b69-a2c1-2a3966246380.webp",
+              "large": "/blog-backup/faac89ba-f493-4b69-a2c1-2a3966246380.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/2f6e799d-58da-43bc-bb8d-17561700f05a.webp",
+              "large": "/blog-backup/2f6e799d-58da-43bc-bb8d-17561700f05a.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/31fdb4e2-0fca-43a9-aedd-25b9bf5a19eb.webp",
+              "large": "/blog-backup/31fdb4e2-0fca-43a9-aedd-25b9bf5a19eb.webp",
+              "width": 1600,
+              "height": 1067,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/662d4928-52df-43c1-a961-94097571f5ef.webp",
+              "large": "/blog-backup/662d4928-52df-43c1-a961-94097571f5ef.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/8fa88324-0367-4b6e-93c1-81e3a2daba04.webp",
+              "large": "/blog-backup/8fa88324-0367-4b6e-93c1-81e3a2daba04.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/c387de97-6147-4b30-88f3-2ecedf3d4a4a.webp",
+              "large": "/blog-backup/c387de97-6147-4b30-88f3-2ecedf3d4a4a.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/cfe80c07-5256-4be3-a386-d7d2dc09e6c2.webp",
+              "large": "/blog-backup/cfe80c07-5256-4be3-a386-d7d2dc09e6c2.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/bb7cc968-0561-4a05-80e0-9781237c36ea.webp",
+              "large": "/blog-backup/bb7cc968-0561-4a05-80e0-9781237c36ea.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/a65c4b7c-35ed-4b4f-89ce-a9127f0c7aac.webp",
+              "large": "/blog-backup/a65c4b7c-35ed-4b4f-89ce-a9127f0c7aac.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/25e1f060-f555-429c-93f8-fedeba401395.webp",
+              "large": "/blog-backup/25e1f060-f555-429c-93f8-fedeba401395.webp",
+              "width": 1600,
+              "height": 900,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/78a2064d-e595-4b0b-9f0e-69d87c1cf8cd.webp",
+              "large": "/blog-backup/78a2064d-e595-4b0b-9f0e-69d87c1cf8cd.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/53207f02-0783-4943-a15d-8115f5682c32.webp",
+              "large": "/blog-backup/53207f02-0783-4943-a15d-8115f5682c32.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/16942157-adba-4a63-98cb-2c41b6beb4b1.webp",
+              "large": "/blog-backup/16942157-adba-4a63-98cb-2c41b6beb4b1.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/1c5151e1-a54c-4128-9009-66e204c0e0e1.webp",
+              "large": "/blog-backup/1c5151e1-a54c-4128-9009-66e204c0e0e1.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d122e6b8-21c4-43a9-b553-b1f2b7f9c355.webp",
+              "large": "/blog-backup/d122e6b8-21c4-43a9-b553-b1f2b7f9c355.webp",
+              "width": 1600,
+              "height": 900,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/962009f4-ff19-4b2f-8260-248fdcebed80.webp",
+              "large": "/blog-backup/962009f4-ff19-4b2f-8260-248fdcebed80.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/d0d7172f-481f-4824-870d-d223135970d2.webp",
+              "large": "/blog-backup/d0d7172f-481f-4824-870d-d223135970d2.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            },
+            {
+              "src": "/blog-backup/0aa805e2-2be6-4c83-b368-64ddd4fe8c2e.webp",
+              "large": "/blog-backup/0aa805e2-2be6-4c83-b368-64ddd4fe8c2e.webp",
+              "width": 1067,
+              "height": 1600,
+              "alt": null
+            }
+          ],
+          "place": {
+            "name": "Oude Markt",
+            "city": "Leuven",
+            "type": "square",
+            "url": null,
+            "about": "The Grote Markt is the beating heart of Leuven, framed by the late-Gothic Town Hall and St. Peter's Church. By day it's a historic square full of terraces, and during events it turns into one big open-air dancefloor. With the illuminated Town Hall as a backdrop, it's a setting that makes every shot stand out."
+          },
+          "artist": {
+            "name": "Omdat Het Kan & Average Rob",
+            "role": "DJ",
+            "genres": [
+              "Hard dance",
+              "Shtamp",
+              "Mashups"
+            ],
+            "about": "Omdat Het Kan Soundsystem and Average Rob have been a DJ duo since 2018. Their hectic, high-energy show took them all the way to the Tomorrowland mainstage in 2024. Wherever they play, it turns into a party where nobody stands still."
+          },
+          "body": [
+            {
+              "of": [
+                0
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                1
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                2
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                3
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                4
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "text",
+              "text": "I arrived around eight p.m. at the Oude Markt. The sky was clear, the first light beams glimmered on the facades. I readied my camera and found a spot to capture the crowd without disturbing the flow."
+            },
+            {
+              "of": [
+                5
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                6
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                7
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "quote",
+              "text": "‘The beats grew tighter, the crowd moved as one.’"
+            },
+            {
+              "of": [
+                8
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                9
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                10
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "Nina Black"
+            },
+            {
+              "kind": "text",
+              "text": "Later that night, Nina Black took over the decks at the Oude Markt. As an all-round DJ for MNM, she also plays festivals like Tomorrowland, Rock Werchter and Pukkelpop. She's known for her infectious energy, which instantly spreads to the dancefloor.\n"
+            },
+            {
+              "of": [
+                11
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                12
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "venue"
+            },
+            {
+              "of": [
+                13
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                14
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                15
+              ],
+              "kind": "photos"
+            },
+            {
+              "kind": "heading",
+              "text": "Omdat Het Kan & Average Rob"
+            },
+            {
+              "kind": "text",
+              "text": "Next up were Omdat Het Kan & Average Rob. A DJ duo since 2018, their hectic, high-energy show has taken them all the way to the Tomorrowland mainstage. Their \"shtamp\" beats of 135 BPM and up make sure nobody stands still."
+            },
+            {
+              "of": [
+                16
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                17
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                18
+              ],
+              "kind": "photos"
+            },
+            {
+              "of": [
+                19
+              ],
+              "kind": "photos"
+            }
+          ]
+        },
+        "newer": {
+          "slug": "milk-inc-ft-lynda",
+          "type": "story",
+          "title": "Milk inc. ft. Lynda"
+        },
+        "older": null
+      }
+    }
+  }
+}
