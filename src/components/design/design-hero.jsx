@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
 import { BlueprintGrid, BrowserFrame, PhoneFrame, Ruler, WireframePage } from './blueprint.jsx';
+import FrameMark from '../general/frame-mark.jsx';
 
 /**
  * DesignHero
@@ -24,8 +25,9 @@ export default function DesignHero() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-4 md:px-10 lg:grid-cols-12">
         <div className="lg:col-span-6">
           <p className="hero-reveal mb-5 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-            <span className="h-px w-8 gold-bg" />
+            <FrameMark />
             <span className="gold-text">{t('portfolio.designPage.hero.eyebrow')}</span>
+            <FrameMark side="right" />
           </p>
           <h1
             className="hero-reveal text-5xl font-black uppercase leading-[0.9] tracking-tight sm:text-6xl md:text-7xl lg:text-8xl"

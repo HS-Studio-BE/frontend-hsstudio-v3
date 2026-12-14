@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Plus } from 'lucide-react';
 import SectionHeader from '../general/section-header.jsx';
@@ -7,17 +7,38 @@ import eventCoverageImg from '../../assets/prtf-night/services/event-coverage.jp
 import portraitImg from '../../assets/prtf-night/services/artist-portraits.jpg';
 import promoImg from '../../assets/prtf-night/services/promo.jpg';
 import photoboothImg from '../../assets/prtf-night/services/photobooth.jpg';
+import { REEL } from '../video/clips.js';
 
-// One photo per service; the copy lives in the locale files under
-// portfolio.services.<prtf>.s<n>Title / s<n>Copy.
-const SERVICE_IMAGES = {
-  night: [eventCoverageImg, portraitImg, promoImg, photoboothImg],
+const REEL_SRC = REEL ? REEL.split('#')[0] : null;
+
+// One photo or clip per service; the copy lives in the locale files under
+// portfolio.services.<prtf>.s<n>Title / s<n>Copy. The video services
+// (short-form, multicam, aftermovies) each show a moment of the reel while
+// it's the only clip (start in seconds; it runs 31 s).
+const SERVICE_MEDIA = {
+  night: [eventCoverageImg, portraitImg, promoImg, photoboothImg].map((image) => ({ image })),
+  video: REEL_SRC ? [1, 11, 21].map((start) => ({ video: REEL_SRC, start })) : [],
 };
+
+/** A service card's clip: paused, playing (muted, looping) while `playing`. */
+function ServiceClip({ src, start, playing, label, className }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    if (playing) video.play().catch(() => {});
+    else video.pause();
+  }, [playing]);
+  return (
+    <video ref={ref} src={`${src}#t=${start}`} className={className} muted loop playsInline preload="metadata" aria-label={label} />
+  );
+}
 
 /**
  * ServicesStrip
- * The "what you can book" beat on the nightlife page (`prtf`). Sits after proof-of-work (the portfolio
- * grid) so the reader already trusts the eye before being pitched.
+ * The "what you can book" beat (`prtf`): on the video page ('video'),
+ * where each card holds a clip that plays while it's open. (The nightlife
+ * page has its polaroid version, ServicesPolaroids.)
  *
  * Signature element: lens irises sitting side by side at a fixed height.
  * At rest each is a narrow closed aperture with its number engraved in
@@ -38,11 +59,12 @@ const SERVICE_IMAGES = {
 export default function ServicesStrip({ prtf = 'night' }) {
   const { t } = useTranslation();
   const base = `portfolio.services.${prtf}`;
-  const services = SERVICE_IMAGES[prtf].map((image, i) => ({
+  const services = SERVICE_MEDIA[prtf].map((media, i) => ({
     title: t(`${base}.s${i + 1}Title`),
     copy: t(`${base}.s${i + 1}Copy`),
-    image,
+    ...media,
   }));
+  if (!services.length) return null;
 
   return (
     <section className="text-white relative overflow-hidden pt-20 pb-20 md:pt-28 md:pb-28">
@@ -172,13 +194,17 @@ export function ServiceIris({ services }) {
             >
               {/* Image, stopped down at rest - opens only for the active card.
                   Fills the card edge to edge at any width or height. */}
-              <img
-                src={s.image}
-                alt={s.title}
-                className={`absolute inset-0 h-full w-full object-cover object-center
+              {(() => {
+                const media = `absolute inset-0 h-full w-full object-cover object-center
                 transition-[clip-path,filter] duration-1000 ease-in-out
-                ${isActive ? 'grayscale-0 brightness-100 saturate-100' : 'grayscale brightness-[0.45] saturate-50'}`}
-              />
+                ${isActive ? 'grayscale-0 brightness-100 saturate-100' : 'grayscale brightness-[0.45] saturate-50'}`;
+                // A clip plays only while its card is open
+                return s.video ? (
+                  <ServiceClip src={s.video} start={s.start} playing={isActive} label={s.title} className={media} />
+                ) : (
+                  <img src={s.image} alt={s.title} className={media} />
+                );
+              })()}
 
               {/* Card number - an engraved lens marking */}
               <span className="absolute top-3 left-3 z-20 font-mono text-sm tracking-widest gold-text">

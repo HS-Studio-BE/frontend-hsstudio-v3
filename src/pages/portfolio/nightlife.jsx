@@ -6,7 +6,7 @@ import PortfolioHero from '../../components/portfolio/portfolio-hero.jsx';
 import WorkSection from '../../components/portfolio/work-section.jsx';
 import NightlifeIntro from '../../components/portfolio/nightlife-intro.jsx';
 import Philosophy from '../../components/portfolio/philosophy.jsx';
-import ServicesStrip from '../../components/portfolio/services-strip.jsx';
+import { NightServicesPolaroids } from '../../components/portfolio/services-polaroids.jsx';
 import Process from '../../components/portfolio/process.jsx';
 import BookingCta from '../../components/booking-cta.jsx';
 
@@ -54,7 +54,7 @@ function Nightlife() {
 
       {/* WHAT YOU CAN BOOK — now that trust is established */}
       <div id="services">
-        <ServicesStrip prtf="night" />
+        <NightServicesPolaroids />
       </div>
 
       <div id="work-night-two">

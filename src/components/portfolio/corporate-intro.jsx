@@ -8,6 +8,7 @@ import ContactLink from '../general/contact-link.jsx';
 import IntroPhotoPair from './intro-photo-pair.jsx';
 import groupPhoto from '../../assets/prtf-event/intro/group.jpg';
 import networkingPhoto from '../../assets/prtf-event/intro/networking.jpg';
+import FrameMark from '../general/frame-mark.jsx';
 
 /**
  * CorporateIntro
@@ -51,11 +52,11 @@ export default function CorporateIntro({ light = false }) {
           <div className="lg:col-span-6 text-center lg:text-left">
             <div ref={copyRef} data-aos="fade-up" data-aos-duration="600">
               <p className={`mb-6 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em] ${light ? 'text-neutral-500' : 'text-white/50'}`}>
-                <span className="h-px w-10 gold-bg" />
+                <FrameMark />
                 <span className="gold-text">
                   {t('portfolio.corporateIntro.eyebrow', 'For companies & events')}
                 </span>
-                <span className="h-px w-10 gold-bg lg:hidden" />
+                <FrameMark side="right" />
               </p>
               <h2 className="text-3xl md:text-4xl lg:text-[2.75rem] font-black uppercase leading-[1.05] tracking-tight">
                 {t('portfolio.corporateIntro.title', 'Photos for your brand')}
@@ -92,11 +93,11 @@ export default function CorporateIntro({ light = false }) {
             dark background as-is; on light paper they're turned black */}
         <div className="mt-20" data-aos="fade-up">
           <p className={`mb-4 flex items-center justify-center gap-3 text-xs font-black uppercase tracking-[0.35em] ${light ? 'text-neutral-500' : 'text-white/50'}`}>
-            <span className="h-px w-10 gold-bg" />
+            <FrameMark />
             <span ref={clientsTitleRef} className="gold-text text-center">
               {t('portfolio.corporateIntro.clientsTitle', 'Our clients')}
             </span>
-            <span className="h-px w-10 gold-bg" />
+            <FrameMark side="right" />
           </p>
           <LogoCarousel logos={corporateClients} light={light} />
 

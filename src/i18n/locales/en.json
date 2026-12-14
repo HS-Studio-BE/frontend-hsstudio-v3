@@ -62,7 +62,7 @@
     "btsCaption3": "Student Street Soccer",
     "btsCaption4": "Stadsschouwburg Gent",
     "btsCaption5": "Selfie time",
-    "btsCaption6": "Stadsschouwburg Gent"
+    "btsCaption6": "Group photo"
   },
   "home": {
     "about": {
@@ -97,7 +97,7 @@
     "introStats": {
       "photos": "Photos",
       "events": "Events",
-      "years": "Years of experience",
+      "years": "Years",
       "clients": "Happy clients"
     },
     "nightlifeIntro": {
@@ -139,7 +139,6 @@
       "eyebrow": "On social media",
       "quote": "Posted by the biggest names",
       "likes": "likes",
-      "footnote": "These posts feature photos I took as a subcontractor for Mirco Photo.",
       "p1Copy": "Setting the tone for the new uni year in Gent & Leuven 🥵📚🕺💕",
       "p2Copy": "Het weer kon de pret op @tdbtomorrow niet bederven! 😛🔥",
       "p3Copy": "Oktober 2026!🤪"
@@ -157,6 +156,16 @@
         "s3Copy": "Photos and short videos for social media and marketing.",
         "s4Title": "Photobooth",
         "s4Copy": "A photobooth at your event gets guests to break the ice, have fun together and share their photos."
+      },
+      "video": {
+        "title": "What do I film?",
+        "cta": "Get a quote",
+        "s1Title": "Short-form content",
+        "s1Copy": "Vertical clips for reels, TikTok and stories: short, quickly cut and ready to post.",
+        "s2Title": "Multicam",
+        "s2Copy": "Several cameras rolling at once on your stage, show or talk, so no moment or angle is missed.",
+        "s3Title": "Aftermovies",
+        "s3Copy": "A short edit of your event that holds on to the atmosphere and builds hype for the next edition."
       }
     },
     "process": {
@@ -468,8 +477,6 @@
       "story": "Read the story",
       "photo": "View the album"
     },
-    "readMin_one": "{{count}} min read",
-    "readMin_other": "{{count}} min read",
     "photoCount_one": "{{count}} photo",
     "photoCount_other": "{{count}} photos",
     "empty": "Nothing here yet.",

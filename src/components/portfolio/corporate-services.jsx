@@ -3,12 +3,16 @@ import { useTranslation } from 'react-i18next';
 import ContactLink from '../general/contact-link.jsx';
 import WashiTape from '../general/washi-tape.jsx';
 import { useCascade, cascadeStyle } from '../../lib/use-cascade.js';
+import useTallest from '../../lib/use-tallest.js';
+import useSteadyHeight from '../../lib/use-steady-height.js';
 import eventCoverage from '../../assets/prtf-event/services/event-coverage.jpg';
 import conference from '../../assets/prtf-event/services/conference.jpg';
 import headshot from '../../assets/prtf-event/services/headshot.jpg';
 import teamPhoto from '../../assets/prtf-event/services/team.jpg';
 import promo from '../../assets/prtf-event/services/promo.jpg';
 import photobooth from '../../assets/prtf-event/services/photobooth.jpg';
+import FocusMark from '../general/focus-mark.jsx';
+import FrameMark from '../general/frame-mark.jsx';
 
 /**
  * CorporateServices
@@ -88,6 +92,8 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
   const services = items ?? corporateServices;
   const [activeIndex, setActiveIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [register, tallest] = useTallest();
+  const [steadyRef, steadyHeight] = useSteadyHeight();
 
   // Auto-advance. Keyed on activeIndex, so any manual selection restarts
   // the countdown instead of jumping on right after it.
@@ -118,7 +124,7 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
 
   // Crossfading photo for the active service, mounted as a print like the
   // landing tiles and intro photos: dark film-mount frame, washi tape, a
-  // slight tilt that straightens on hover, and the title + "Nº" counter on
+  // slight tilt that straightens on hover, and the title + "01 / 06" counter on
   // the frame's bottom strip instead of over the photo. On a light page
   // it's a print on warm photo paper (like the why-me prints) instead of
   // the dark mount. Shared by the stacked mobile layout and the sticky lg+
@@ -149,11 +155,11 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
 
       <div className="flex items-baseline justify-between gap-4 px-1 pt-3 pb-0.5">
         <p className={`flex items-center gap-2.5 text-base font-extrabold uppercase leading-none tracking-tight lg:text-lg ${dark ? 'text-white/90' : 'text-neutral-900'}`}>
-          <span aria-hidden="true" className="block h-0.5 w-4 shrink-0 rounded-full gold-bg" />
+          <FocusMark />
           {displayTitle(services[activeIndex])}
         </p>
         <span className={`shrink-0 font-mono text-[10px] uppercase tracking-[0.2em] ${dark ? 'text-white/55' : 'text-black/60'}`}>
-          Nº {String(activeIndex + 1).padStart(2, '0')} / {String(services.length).padStart(2, '0')}
+          {String(activeIndex + 1).padStart(2, '0')} / {String(services.length).padStart(2, '0')}
         </span>
       </div>
     </div>
@@ -187,11 +193,11 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
         {/* Left-aligned header, matching CorporateIntro */}
         <div className="mb-2 lg:col-span-7 lg:mb-14" data-aos="fade-up">
           <p className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em] text-neutral-500">
-            <span className="h-px w-10 gold-bg" />
+            <FrameMark />
             <span className="gold-text">
               {eyebrow ?? t('portfolio.corporateServices.eyebrow', 'Services')}
             </span>
-
+            <FrameMark side="right" />
           </p>
           <h2 className="text-4xl md:text-5xl font-black uppercase leading-tight tracking-tight">
             {title ?? t('portfolio.corporateServices.title', 'What do we offer?')}
@@ -207,53 +213,62 @@ export default function CorporateServices({ items, eyebrow, title, cta, dark = f
 
           {/* INDEX */}
           <div className="lg:col-span-7 lg:col-start-1 lg:row-start-2">
-          <ol className="space-y-1">
-            {services.map((s, i) => {
-              const isActive = activeIndex === i;
+          {/* Held at its full height, so a quick switch mid-animation never
+              shrinks it (and moves what sits beside it) */}
+          <div style={{ minHeight: steadyHeight || undefined }}>
+            <div ref={steadyRef}>
+              <ol className="space-y-1">
+                {services.map((s, i) => {
+                  const isActive = activeIndex === i;
 
-              return (
-                // Reveal via inline style (not className), so the active
-                // item's class changes never touch it.
-                <li key={s.title} ref={i === 0 ? firstItemRef : undefined} style={cascadeStyle(revealed, i)}>
-                  <div
-                    tabIndex={0}
-                    onMouseEnter={() => setActiveIndex(i)}
-                    onFocus={() => setActiveIndex(i)}
-                    onClick={() => setActiveIndex(i)}
-                    className={`cursor-pointer rounded-sm px-4 py-2 outline-none transition-colors duration-300 lg:cursor-default lg:px-6 lg:py-4
-                      ${isActive ? (dark ? 'bg-white/5' : 'bg-black/5') : ''}`}
-                  >
+                  return (
+                    // Reveal via inline style (not className), so the active
+                    // item's class changes never touch it.
+                    <li key={s.title} ref={i === 0 ? firstItemRef : undefined} style={cascadeStyle(revealed, i)}>
+                      <div
+                        tabIndex={0}
+                        onMouseEnter={() => setActiveIndex(i)}
+                        onFocus={() => setActiveIndex(i)}
+                        onClick={() => setActiveIndex(i)}
+                        className={`cursor-pointer rounded-sm px-4 py-2 outline-none transition-colors duration-300 lg:cursor-default lg:px-6 lg:py-4
+                          ${isActive ? (dark ? 'bg-white/5' : 'bg-black/5') : ''}`}
+                      >
 
-                    <div className="flex items-baseline gap-5">
-                      <span className="w-8 shrink-0 text-sm font-black tabular-nums gold-text">
-                        {String(i + 1).padStart(2, '0')}
-                      </span>
-                      <div className="min-w-0">
-                        <h3
-                          className={`text-2xl md:text-3xl lg:text-4xl font-black uppercase tracking-tight transition-transform duration-500
-                          ${isActive ? 'lg:translate-x-2' : dark ? 'text-white/55' : 'text-neutral-500'}`}
-                        >
-                          <span className={isActive ? 'gold-text' : ''}>{displayTitle(s)}</span>
-                        </h3>
+                        <div className="flex items-baseline gap-5">
+                          <span className="w-8 shrink-0 text-sm font-black tabular-nums gold-text">
+                            {String(i + 1).padStart(2, '0')}
+                          </span>
+                          <div className="min-w-0">
+                            <h3
+                              className={`text-2xl md:text-3xl lg:text-4xl font-black uppercase tracking-tight transition-transform duration-500
+                              ${isActive ? 'lg:translate-x-2' : dark ? 'text-white/55' : 'text-neutral-500'}`}
+                            >
+                              <span className={isActive ? 'gold-text' : ''}>{displayTitle(s)}</span>
+                            </h3>
 
-                        {/* Copy — expands for the active item */}
-                        <div
-                          className={`grid transition-[grid-template-rows,opacity] duration-500 ease-out
-                          ${isActive ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}
-                        >
-                          <p className="overflow-hidden">
-                            <span className={`block pt-1.5 max-w-lg leading-relaxed lg:translate-x-2 ${dark ? 'text-white/60' : 'text-neutral-600'} lg:pr-2`}>
-                              {s.copy}
-                            </span>
-                          </p>
+                            {/* Copy — expands for the active item */}
+                            <div
+                              className={`grid transition-[grid-template-rows,opacity] duration-500 ease-out
+                              ${isActive ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}
+                            >
+                              <p className="overflow-hidden">
+                                {/* As tall as the longest copy, so the list keeps its height */}
+                                <span className="block" style={{ minHeight: tallest || undefined }}>
+                                  <span ref={register(i)} className={`block pt-1.5 max-w-lg leading-relaxed lg:translate-x-2 ${dark ? 'text-white/60' : 'text-neutral-600'} lg:pr-2`}>
+                                    {s.copy}
+                                  </span>
+                                </span>
+                              </p>
+                            </div>
+                          </div>
                         </div>
                       </div>
-                    </div>
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          </div>
 
           {/* CTA right under the six items, joining their cascade */}
           <div

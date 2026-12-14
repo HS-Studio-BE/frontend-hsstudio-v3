@@ -9,6 +9,7 @@ import { contact } from '../api/site.js';
 import { useShrinkWrap } from '../lib/use-shrink-wrap.js';
 import { useCascade, cascadeStyle } from '../lib/use-cascade.js';
 import { NAME, STUDIO, glitch } from './general/glitch.js';
+import FrameMark from './general/frame-mark.jsx';
 
 // The heading's name, with the brand's glitch (general/glitch.js): it
 // comes in as the studio's, and STUDIO_HOLD after it's on screen glitches
@@ -134,10 +135,9 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
                 <GlitchName hover={hover} />
               </Title>
               <div className="mt-4 inline-flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] md:text-base" style={cascadeStyle(copyIn, 1)}>
-                <span className="h-px w-8 gold-bg" />
+                <FrameMark />
                 <p ref={eyebrowRef} className="gold-text text-center lg:text-left">{t('home.about.subtitle')}</p>
-                {/* Mobile: matching line on the right for the centered label */}
-                <span className="h-px w-8 gold-bg lg:hidden" />
+                <FrameMark side="right" trail="0.2em" />
               </div>
             </div>
 
@@ -164,7 +164,8 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
                   <span className="font-bold uppercase tracking-[0.15em] text-xs text-white">{t('footer.region')}</span>
                   <span className="ml-2">{t('footer.regionValue')}</span>
                 </p>
-                <SocialLinks className="gap-5" linkClassName="text-white/50 hover:text-gold-200" iconClassName="h-4.5 w-4.5" />
+                {/* Desktop: pushed to the row's right end */}
+                <SocialLinks className="gap-5 lg:ml-auto" linkClassName="text-white/50 hover:text-gold-200" iconClassName="h-4.5 w-4.5" />
               </div>
 
               {/* Mobile: CTA right under the contact details, loading with them */}
@@ -175,18 +176,11 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
           </div>
 
           {/* Portrait — mounted like a film slide (from the first version of
-              the site): dark mount, sprocket holes, gold focus brackets and a
+              the site): dark mount, gold focus brackets and a
               slate caption. Sized to the column like the rest of v3. */}
           <div className="order-first lg:order-none lg:col-span-5" data-aos="fade-left" data-aos-duration="800">
             <div className="group relative mx-auto w-[85%] max-w-sm lg:ml-auto lg:mr-0 lg:w-full">
               <div className="relative p-6 bg-[#141416] border border-white/10 rounded-sm shadow-lg shadow-black/50 transition-shadow duration-500 ease-out group-hover:shadow-[0_20px_45px_-15px_rgba(201,162,39,0.25)]">
-                {/* sprocket perforations along the left edge */}
-                <div aria-hidden="true" className="absolute left-2 top-3 bottom-3 flex flex-col justify-between py-1">
-                  {Array.from({ length: 7 }).map((_, i) => (
-                    <span key={i} className="block w-1 h-1.5 rounded-[1px] bg-black/60 ring-1 ring-white/5" />
-                  ))}
-                </div>
-
                 {/* corner focus brackets */}
                 <span aria-hidden="true" className="pointer-events-none absolute top-3.5 left-3.5 w-3 h-3 border-t border-l border-gold-300/70 transition-all duration-500 ease-out group-hover:w-4 group-hover:h-4 group-hover:border-gold-300" />
                 <span aria-hidden="true" className="pointer-events-none absolute bottom-12.5 right-3.5 w-3 h-3 border-b border-r border-gold-300/70 transition-all duration-500 ease-out group-hover:w-4 group-hover:h-4 group-hover:border-gold-300" />
@@ -210,7 +204,7 @@ export default function AboutSection({ titleAs: Title = 'h2' }) {
                 {/* slate caption */}
                 <div aria-hidden="true" className="mt-6 flex items-center justify-between font-mono text-[10px] tracking-[0.2em] uppercase text-white/55 transition-colors duration-500 ease-out group-hover:text-white/70">
                   <span>Headshot</span>
-                  <span>85mm · f/2.8</span>
+                  <span>85mm · f/2.0</span>
                 </div>
               </div>
             </div>

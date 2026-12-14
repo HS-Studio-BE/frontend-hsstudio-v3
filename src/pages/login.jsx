@@ -11,6 +11,7 @@ import PrintPile from '../components/portfolio/print-pile.jsx';
 import WashiTape from '../components/general/washi-tape.jsx';
 import { PORTFOLIOS } from '../components/portfolio/pile-photos.js';
 import { hasApi, signIn } from '../api/admin.js';
+import FrameMark from '../components/general/frame-mark.jsx';
 
 // The pile behind the card: prints from the event and nightlife portfolios.
 const PILE_PHOTOS = [...PORTFOLIOS.event, ...PORTFOLIOS.night];
@@ -131,9 +132,9 @@ export default function Login() {
               under it between two rules */}
                 <h1 className="text-3xl font-black uppercase leading-none tracking-tight sm:text-4xl">{t('login.title')}</h1>
                 <div className="mt-3 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.2em]">
-                  <span className="h-px w-8 gold-bg" />
+                  <FrameMark />
                   <p className="gold-text">{t('login.eyebrow')}</p>
-                  <span className="h-px w-8 gold-bg" />
+                  <FrameMark side="right" trail="0.2em" />
                 </div>
                 {submitError ? (
                   <p className="mt-6 text-sm text-red-300" role="alert">

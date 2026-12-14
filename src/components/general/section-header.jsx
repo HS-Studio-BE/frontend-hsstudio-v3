@@ -1,9 +1,7 @@
-export default function SectionHeader({ label, title, as: Heading = 'h2', dark = false, titleClassName = '', labelClassName = '', className = 'mb-14 md:mb-16' }) {
-  // When labelClassName sets a color (e.g. "text-indigo-300"), the accent
-  // lines pick it up too via currentColor instead of staying gold-bg, so
-  // one class controls both the subtitle text and the lines around it.
-  const accentLineClassName = labelClassName ? 'h-px w-8 bg-current opacity-50' : 'h-px w-8 gold-bg opacity-50';
+import FocusMark from './focus-mark.jsx';
+import FrameMark from './frame-mark.jsx';
 
+export default function SectionHeader({ label, title, as: Heading = 'h2', dark = false, titleClassName = '', labelClassName = '', className = 'mb-14 md:mb-16' }) {
   return (
     <div className={`text-center ${className}`} data-aos="fade-up">
       <p
@@ -13,9 +11,10 @@ export default function SectionHeader({ label, title, as: Heading = 'h2', dark =
             : 'mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.45em] gold-text'
         }
       >
-        <span className={accentLineClassName} />
+        {/* A gold label is framed by brackets; one in its own color gets the focus point */}
+        {labelClassName ? <FocusMark /> : <FrameMark />}
         {label}
-        <span className={accentLineClassName} />
+        {labelClassName ? null : <FrameMark side="right" trail="0.45em" />}
       </p>
 
       <Heading

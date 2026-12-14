@@ -3,6 +3,7 @@ import { faqs } from '../api/faq.js';
 import { useTranslation } from 'react-i18next';
 import Section from './general/section.jsx';
 import ContactLink from './general/contact-link.jsx';
+import FrameMark from './general/frame-mark.jsx';
 
 export default function FAQAccordion() {
   const { t } = useTranslation();
@@ -18,8 +19,9 @@ export default function FAQAccordion() {
           other section headers on the page, in white */}
       <div className="mb-12">
         <div className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-          <span className="h-px w-10 gold-bg" />
+          <FrameMark />
           <p className="gold-text">{t('aboutPage.faqEyebrow', 'Questions')}</p>
+          <FrameMark side="right" />
         </div>
         <h2 className="text-3xl font-black uppercase tracking-tight text-white md:text-4xl">
           {t('contact.faq.title')}
@@ -47,12 +49,25 @@ export default function FAQAccordion() {
                   {t(faq.question)}
                 </span>
 
-                <span
-                  className={`ml-4 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border pb-0.5 transition-colors duration-300 ${
-                    isOpen ? 'border-gold-200 bg-gold-200 text-neutral-900' : 'border-gold-200 text-gold-200'
-                  }`}
-                >
-                  {isOpen ? '−' : '+'}
+                {/* The toggle: a gold-gradient ring with a plus drawn from two
+                    bars (not a text glyph, so it sits dead centre). Open, the
+                    ring fills with the gradient and the upright bar folds away,
+                    leaving a dark minus. */}
+                <span aria-hidden="true" className="relative ml-4 h-7 w-7 shrink-0 rounded-full">
+                  <span
+                    className={`absolute inset-0 rounded-full gold-bg transition-[padding] duration-300 ${isOpen ? 'p-3.5' : 'p-px'}`}
+                    style={{ mask: 'linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0)' }}
+                  />
+                  <span
+                    className={`absolute top-1/2 left-1/2 h-0.5 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full transition-colors duration-300 ${
+                      isOpen ? 'bg-neutral-900' : 'gold-bg'
+                    }`}
+                  />
+                  <span
+                    className={`absolute top-1/2 left-1/2 h-3 w-0.5 -translate-x-1/2 -translate-y-1/2 rounded-full gold-bg transition-transform duration-300 ${
+                      isOpen ? 'scale-y-0' : 'scale-y-100'
+                    }`}
+                  />
                 </span>
               </button>
 

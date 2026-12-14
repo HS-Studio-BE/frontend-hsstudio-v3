@@ -7,6 +7,12 @@ import VideoHero from '../components/video/video-hero.jsx';
 import VideoProcess from '../components/video/video-process.jsx';
 import VideoPhone from '../components/video/video-phone.jsx';
 import VideoMonitor from '../components/video/video-monitor.jsx';
+import FrameMark from '../components/general/frame-mark.jsx';
+import ServicesStrip from '../components/portfolio/services-strip.jsx';
+
+// The services section (short-form, multicam, aftermovies) is hidden for
+// now; set to true to show it again.
+const SHOW_SERVICES = false;
 
 /**
  * Video
@@ -25,9 +31,9 @@ function Video() {
       {/* WHY */}
       <section className="mx-auto max-w-4xl px-4 pt-20 text-center sm:px-6 md:pt-28" data-aos="fade-up">
         <p className="mb-5 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-          <span className="h-px w-8 gold-bg" />
+          <FrameMark />
           <span className="gold-text">{t('portfolio.videoPage.intro.eyebrow')}</span>
-          <span className="h-px w-8 gold-bg" />
+          <FrameMark side="right" />
         </p>
         <h2 className="text-3xl font-black uppercase leading-[1.05] tracking-tight md:text-5xl">
           {t('portfolio.videoPage.intro.title')}
@@ -36,6 +42,10 @@ function Video() {
           {t('portfolio.videoPage.intro.body')}
         </p>
       </section>
+
+      {/* WHAT YOU CAN BOOK — short-form, multicam, aftermovies: the iris
+          strip, each card a clip */}
+      {SHOW_SERVICES ? <ServicesStrip prtf="video" /> : null}
 
       <VideoPhone />
 

@@ -16,6 +16,7 @@ import avatarImg from '../../assets/landing/presspic-camera.jpg';
 import avatarImg2 from '../../assets/landing/presspic-camera-2.jpg';
 import { REEL } from '../video/clips.js';
 import FillVideo from '../video/fill-video.jsx';
+import FocusMark from '../general/focus-mark.jsx';
 
 /**
  * Landing
@@ -62,7 +63,6 @@ const MOBILE_FRAMES = [
 
 const CONTENT = {
   photo: {
-    no: 1,
     // Straight to a side: '/foto' only redirects there, and that redirect
     // showed a beat of empty page (just the footer) mid-transition.
     to: '/foto/event',
@@ -74,7 +74,6 @@ const CONTENT = {
     ctaKey: 'landing.cta',
   },
   video: {
-    no: 2,
     to: '/video',
     video: REEL,
     titleKey: 'landing.videoTitle',
@@ -82,7 +81,6 @@ const CONTENT = {
     ctaKey: 'landing.videoCta',
   },
   design: {
-    no: 3,
     to: '/design-web',
     mockup: true,
     titleKey: 'navbar.design',
@@ -90,7 +88,6 @@ const CONTENT = {
     ctaKey: 'landing.designCta',
   },
   blog: {
-    no: 4,
     to: '/blog',
     image: blogImg,
     altKey: 'seo.alt.blogTile',
@@ -99,7 +96,6 @@ const CONTENT = {
     ctaKey: 'landing.blogCta',
   },
   about: {
-    no: 5,
     to: '/about',
     // The about section's press picture, with the same hover: the second
     // shot crossfades in, framed from the top, slightly desaturated.
@@ -112,7 +108,6 @@ const CONTENT = {
     ctaKey: 'landing.aboutCta',
   },
   contact: {
-    no: 6,
     to: '/contact',
     note: true,
     titleKey: 'navbar.contact',
@@ -222,7 +217,7 @@ function DesktopLanding() {
         </div>
         <div
           ref={collageRef}
-          className={`hidden w-full gap-4 overflow-hidden bg-black p-3 pt-4 md:grid md:h-screen md:grid-cols-(--cols) md:grid-rows-(--rows) md:transition-[grid-template-columns,grid-template-rows] md:duration-1400 md:ease-[cubic-bezier(0.22,1,0.36,1)]`}
+          className="hidden w-full gap-4 overflow-hidden bg-black p-3 pt-4 md:grid md:h-screen md:grid-cols-(--cols) md:grid-rows-(--rows) md:transition-[grid-template-columns,grid-template-rows] md:duration-1400 md:ease-[cubic-bezier(0.22,1,0.36,1)]"
           style={{ '--cols': cols, '--rows': rows }}
           onMouseLeave={() => setHovered(null)}
         >
@@ -254,8 +249,8 @@ function DesktopLanding() {
  * MobileLanding
  * Small screens get an Instagram-style feed in the site's print style: the
  * same six tiles as posts that snap into place one by one, each a dark
- * film-mount print with tape and a slight tilt, a post header (avatar,
- * handle, typed "Nº") and a caption. Each post is a
+ * film-mount print with tape and a slight tilt, a post header (avatar
+ * and handle) and a caption. Each post is a
  * doorway to its page. The footer closes the feed.
  *
  * Dots down the right edge show which post you're on (the footer has the
@@ -307,7 +302,6 @@ function MobileLanding() {
                 key={contentKey}
                 tile={CONTENT[contentKey]}
                 frame={MOBILE_FRAMES[index % MOBILE_FRAMES.length]}
-                no={index + 1}
                 lang={lang}
                 t={t}
                 onLeave={leave}
@@ -351,7 +345,7 @@ const FEED_STOPS = MOBILE_ORDER.length + 1;
 
 const FEED_HANDLE = 'hendriksenechal';
 
-function MobilePost({ tile, frame, no, lang, t, onLeave }) {
+function MobilePost({ tile, frame, lang, t, onLeave }) {
   const to = `/${lang}${tile.to}`;
   return (
     <Link to={to} onClick={(e) => onLeave(e, to)} data-print="" data-feed-stop="" className="group block snap-center snap-always">
@@ -368,22 +362,21 @@ function MobilePost({ tile, frame, no, lang, t, onLeave }) {
             className="h-7 w-7 rounded-full border border-gold-300/50 object-cover object-top"
           />
           <span className="text-xs font-semibold text-white/90">{FEED_HANDLE}</span>
-          <span aria-hidden="true" className="ml-auto font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
-            Nº 0{no}
-          </span>
         </div>
 
         {/* The print itself, inset in the mount */}
         <div className="px-2.5">
           <div className="relative aspect-4/5 overflow-hidden rounded-[1px] bg-neutral-950">
-            <TileMedia tile={tile} t={t} />
+            {/* Fading, like the desktop tiles (the about portrait crossfades
+                to its second shot on hover) */}
+            <TileMedia tile={tile} t={t} className="transition-opacity duration-1000 ease-out" />
           </div>
         </div>
 
         {/* Caption: the title as the "username" line, then the description */}
         <div className="px-3 pt-3.5 pb-4">
           <h2 className="flex items-center gap-2.5 text-base font-extrabold uppercase leading-none tracking-tight text-white/90">
-            <span aria-hidden="true" className="block h-0.5 w-4 shrink-0 rounded-full gold-bg" />
+            <FocusMark />
             {t(tile.titleKey)}
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-white/55">{t(tile.descKey)}</p>
@@ -522,11 +515,11 @@ function ContactNote({ t, className = '' }) {
 /**
  * Caption
  * Written on the frame's bottom strip, under the photo, like a note on a
- * polaroid: the title with the typed "Nº" label beside it, then the
+ * polaroid: the title, then the
  * description and CTA - which on desktop only open up on hover (`revealed`),
  * and on the mobile reel are always shown.
  */
-function Caption({ tile, t, no = tile.no, revealed, large = false, nudge = false, finalWidth }) {
+function Caption({ tile, t, revealed, large = false, nudge = false, finalWidth }) {
   // The text's width once the tile has finished growing: the tile's final
   // width minus everything around the text (frame padding etc.). Kept after
   // the hover ends, so the text doesn't re-wrap on the way out either.
@@ -549,23 +542,14 @@ function Caption({ tile, t, no = tile.no, revealed, large = false, nudge = false
             large ? 'text-lg' : 'text-sm lg:text-base xl:text-lg'
           }`}
         >
-          {/* Small gold accent bar - stretches out when the tile is active. */}
-          <span
-            aria-hidden="true"
-            className={`block h-0.5 shrink-0 rounded-full gold-bg transition-all duration-700 ease-out ${
-              revealed ? 'w-8' : 'w-4'
-            }`}
-          />
+          <FocusMark />
           {t(tile.titleKey)}
         </h2>
-        <span aria-hidden="true" className="shrink-0 font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
-          Nº 0{no}
-        </span>
       </div>
 
       <div
         className={`grid transition-all duration-1000 ease-out ${
-          revealed ? (large ? 'mt-2.5' : 'mt-3') + ' grid-rows-[1fr] opacity-100' : 'mt-0 grid-rows-[0fr] opacity-0'
+          revealed ? 'mt-1.5 grid-rows-[1fr] opacity-100' : 'mt-0 grid-rows-[0fr] opacity-0'
         }`}
       >
         {/* Pinned to the bottom of the opening space, so the text rises up

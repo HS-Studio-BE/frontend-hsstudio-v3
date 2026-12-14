@@ -124,9 +124,8 @@ export default function AboutBts() {
                       className="aspect-3/2 w-full object-cover transition-transform duration-1400 ease-out group-hover:scale-105"
                     />
                   </div>
-                  <figcaption className="flex items-center justify-between gap-4 px-2 py-4 font-mono text-[10px] uppercase tracking-[0.2em] text-black/50">
-                    <span>{photo.caption || t('aboutPage.btsEyebrow')}</span>
-                    <span>Nº {String(photo.n).padStart(2, '0')}</span>
+                  <figcaption className="px-2 py-4 font-mono text-[10px] uppercase tracking-[0.2em] text-black/50">
+                    {photo.caption || t('aboutPage.btsEyebrow')}
                   </figcaption>
                 </figure>
               </div>

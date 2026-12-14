@@ -5,7 +5,7 @@ import { cascadeStyle } from '../../lib/use-cascade.js';
 const STATS = [
   { value: '350k', key: 'photos', fallback: 'Photos' },
   { value: '400', key: 'events', fallback: 'Events' },
-  { value: '6', key: 'years', fallback: 'Years of experience' },
+  { value: '6', key: 'years', fallback: 'Years' },
   { value: '55', key: 'clients', fallback: 'Happy clients' },
 ];
 

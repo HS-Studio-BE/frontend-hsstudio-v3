@@ -37,7 +37,7 @@ export default function VideoHero() {
   return (
     <div
       data-nav-hero
-      className="relative flex h-screen min-h-160 w-full flex-col justify-end overflow-hidden bg-black pb-24 sm:pb-28 md:pb-36"
+      className="relative flex h-svh min-h-130 w-full md:min-h-160 flex-col justify-end overflow-hidden bg-black pb-24 sm:pb-28 md:pb-36"
     >
       <FillVideo portrait ref={videoRef} src={REEL} autoPlay muted loop playsInline />
       <div className="absolute inset-0 bg-linear-to-t from-black via-black/25 to-black/30" />

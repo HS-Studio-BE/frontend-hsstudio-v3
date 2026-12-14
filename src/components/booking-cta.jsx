@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import FrameMark from './general/frame-mark.jsx';
 
 // Photo and video shoots are booked through Mircophoto's contact form, in
 // the visitor's language (the site has /nl and /en).
@@ -65,8 +66,9 @@ function Option({ eyebrow, title, text, cta, href, to, state, external = false, 
   return (
     <div className={`flex flex-col items-start ${className}`} data-aos="fade-up">
       <p className="inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-        <span className="h-px w-10 gold-bg" />
+        <FrameMark />
         <span className="gold-text">{eyebrow}</span>
+        <FrameMark side="right" />
       </p>
       <h2 className="mt-4 text-3xl font-black uppercase leading-tight tracking-tight md:text-4xl">{title}</h2>
       <p className="mt-4 max-w-md text-sm leading-relaxed text-white/60 md:text-base">{text}</p>

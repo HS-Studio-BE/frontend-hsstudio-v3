@@ -183,14 +183,15 @@
   .hero-char { animation: none; }
 }
 
-/* A gold rule drawing in from the left. */
+/* The focus point before the portfolio hero's eyebrow, popping in. */
 @keyframes hero-rule {
-  from { transform: scaleX(0); }
-  to { transform: scaleX(1); }
+  from { transform: scale(0.4); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
 }
 
 .hero-rule {
-  transform-origin: left;
+  transform-origin: center;
+  transform-box: fill-box;
   animation: hero-rule 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 

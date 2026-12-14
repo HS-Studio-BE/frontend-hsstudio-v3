@@ -9,6 +9,7 @@ import henokdPost from '../../assets/prtf-night/philosophy/henokd-post.jpg';
 import henokdProfilePic from '../../assets/prtf-night/philosophy/henokd-profile-pic.jpg';
 import Section from '../general/section.jsx';
 import ContactLink from '../general/contact-link.jsx';
+import FrameMark from '../general/frame-mark.jsx';
 
 const INSTAGRAM_HANDLE = 'hendriksenechal';
 const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM_HANDLE}/`;
@@ -70,17 +71,16 @@ export default function Philosophy() {
 
   const handleAndCta = (
     <>
-      <div className="mt-8 flex items-center justify-center gap-3 lg:justify-start">
-        <span className="h-px w-12 gold-bg opacity-60" />
+      <div className="mt-8 flex items-center justify-center lg:justify-start">
         <a
           href={INSTAGRAM_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="font-mono text-[11px] uppercase tracking-[0.3em] text-white/55 hover:text-white/70 transition-colors"
+          className="font-mono text-[13px] uppercase tracking-[0.3em] text-white/55 hover:text-white/70 transition-colors"
         >
-          @{INSTAGRAM_HANDLE}
+          <span className="gold-text">@</span>
+          {INSTAGRAM_HANDLE}
         </a>
-        <span className="h-px w-12 gold-bg opacity-60 lg:hidden" />
       </div>
 
       <ContactLink className="mt-8">
@@ -101,11 +101,11 @@ export default function Philosophy() {
         >
           <div className="inline-flex items-center gap-2 font-mono text-xs tracking-[0.4em] uppercase gold-text">
             <div className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.45em]">
-              <span className="h-px w-8 gold-bg opacity-50" />
+              <FrameMark />
               <p className="gold-text">
                 {t('portfolio.philosophy.eyebrow', 'On social media')}
               </p>
-              <span className="h-px w-8 gold-bg opacity-50" />
+              <FrameMark side="right" trail="0.45em" />
             </div>
           </div>
 
@@ -114,7 +114,6 @@ export default function Philosophy() {
               'portfolio.philosophy.quote',
               'Posted by the biggest names',
             )}
-            <span className="gold-text">*</span>
           </p>
 
           {/* Handle + CTA sit here on desktop; below lg they move under the posts */}
@@ -184,13 +183,8 @@ export default function Philosophy() {
             ))}
           </div>
 
-          {/* Footnote + (mobile) handle and CTA fade in together */}
+          {/* (Mobile) handle and CTA fade in */}
           <div data-aos="fade-up" data-aos-duration="500">
-            {/* Fine print for the asterisk on the title */}
-            <p className="mt-10 text-center text-xs text-white/55 lg:text-left">
-              * {t('portfolio.philosophy.footnote', 'Photos taken as a subcontractor for Mirco Photo.')}
-            </p>
-
             {/* Mobile/tablet: handle + CTA under the posts, centered */}
             <div className="mt-12 text-center lg:hidden">
               {handleAndCta}

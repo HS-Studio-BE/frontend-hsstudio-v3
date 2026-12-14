@@ -62,7 +62,7 @@
     "btsCaption3": "Student Street Soccer",
     "btsCaption4": "Stadsschouwburg Gent",
     "btsCaption5": "Selfie time",
-    "btsCaption6": "Stadsschouwburg Gent"
+    "btsCaption6": "Groepsfoto"
   },
   "home": {
     "about": {
@@ -97,7 +97,7 @@
     "introStats": {
       "photos": "Foto's",
       "events": "Events",
-      "years": "Jaren ervaring",
+      "years": "Jaren",
       "clients": "Tevreden klanten"
     },
     "nightlifeIntro": {
@@ -139,7 +139,6 @@
       "eyebrow": "Op social media",
       "quote": "Gepost door de grootste namen",
       "likes": "likes",
-      "footnote": "Deze posts bevatten foto's die ik in onderaanneming voor Mirco Photo maakte.",
       "p1Copy": "Setting the tone for the new uni year in Gent & Leuven 🥵📚🕺💕",
       "p2Copy": "Het weer kon de pret op @tdbtomorrow niet bederven! 😛🔥",
       "p3Copy": "Oktober 2026!🤪"
@@ -157,6 +156,16 @@
         "s3Copy": "Foto's en korte video's voor sociale media en marketing.",
         "s4Title": "Photobooth",
         "s4Copy": "Een photobooth op je event activeert gasten om samen het ijs te breken, plezier te maken en hun foto's te delen."
+      },
+      "video": {
+        "title": "Wat film ik?",
+        "cta": "Vraag een offerte",
+        "s1Title": "Short-form content",
+        "s1Copy": "Verticale clips voor reels, TikTok en stories: kort, strak gemonteerd en klaar om te posten.",
+        "s2Title": "Multicam",
+        "s2Copy": "Meerdere camera's tegelijk op je podium, show of talk, zodat geen enkel moment of hoek ontbreekt.",
+        "s3Title": "Aftermovies",
+        "s3Copy": "Een korte montage van je event die de sfeer vasthoudt en goesting geeft in de volgende editie."
       }
     },
     "process": {
@@ -468,8 +477,6 @@
       "story": "Lees het verhaal",
       "photo": "Bekijk het album"
     },
-    "readMin_one": "{{count}} min lezen",
-    "readMin_other": "{{count}} min lezen",
     "photoCount_one": "{{count}} foto",
     "photoCount_other": "{{count}} foto’s",
     "empty": "Hier staat nog niets.",

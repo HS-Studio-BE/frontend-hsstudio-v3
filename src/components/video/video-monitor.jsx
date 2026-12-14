@@ -4,6 +4,8 @@ import { useTranslation } from 'react-i18next';
 import { ClipStill, FullscreenButton, SoundButton, VideoViewer } from './video-controls.jsx';
 import { clipItems, clipSrc, useClipPlayer } from './clips.js';
 import useInViewSound from '../../lib/use-in-view-sound.js';
+import FocusMark from '../general/focus-mark.jsx';
+import FrameMark from '../general/frame-mark.jsx';
 
 /**
  * VideoMonitor
@@ -73,9 +75,8 @@ export default function VideoMonitor() {
               {!clip ? (
                 <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-black/60 text-center backdrop-blur-[2px]">
                   <span className="flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.35em] text-white/50 sm:text-xs">
-                    <span aria-hidden="true" className="h-px w-6 gold-bg" />
+                    <FocusMark />
                     {t('portfolio.videoPage.players.monitor.soonLabel')}
-                    <span aria-hidden="true" className="h-px w-6 gold-bg" />
                   </span>
                   <span className="mt-3 text-3xl font-black uppercase tracking-tight gold-text sm:text-5xl">
                     {t('portfolio.videoPage.players.monitor.soon')}
@@ -143,8 +144,9 @@ export default function VideoMonitor() {
         {/* Beside it: the section and the playing clip */}
         <div className="min-w-0 lg:col-span-4" data-aos="fade-left">
           <p className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-            <span className="h-px w-10 gold-bg" />
+            <FrameMark />
             <span className="gold-text">{t('portfolio.videoPage.players.monitor.eyebrow')}</span>
+            <FrameMark side="right" />
           </p>
           <h2 className="text-4xl font-black uppercase leading-tight tracking-tight md:text-5xl">{t('portfolio.videoPage.players.monitor.title')}</h2>
 
@@ -154,8 +156,9 @@ export default function VideoMonitor() {
                 {clip.label} / {String(items.length).padStart(2, '0')} · 16:9
               </span>
               <h3 className="mt-3 flex items-center gap-3 text-3xl font-black uppercase leading-none tracking-tight md:text-4xl">
-                <span aria-hidden="true" className="block h-0.5 w-6 shrink-0 rounded-full gold-bg" />
+                <FrameMark />
                 <span className="gold-text">{clip.title}</span>
+                <FrameMark side="right" trail="0em" />
               </h3>
               <p className="mt-4 leading-relaxed text-white/60">{t(`portfolio.videoPage.services.${clip.service}Copy`)}</p>
             </div>

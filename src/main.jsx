@@ -132,7 +132,7 @@ document.querySelectorAll('[data-seo="static"]').forEach((el) => el.remove());
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <SimpleBar style={{ maxHeight: '100vh' }}>
+    <SimpleBar style={{ maxHeight: '100dvh' }}>
       <RouterProvider router={router} />
     </SimpleBar>
   </StrictMode>,

@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { ClipStill, FullscreenButton, SoundButton, VideoViewer } from './video-controls.jsx';
 import { clipItems, clipSrc, useClipPlayer } from './clips.js';
 import useInViewSound from '../../lib/use-in-view-sound.js';
+import FrameMark from '../general/frame-mark.jsx';
 
 /**
  * VideoPhone
@@ -75,8 +76,9 @@ export default function VideoPhone() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:flex lg:justify-center lg:gap-24">
         <div className="text-center lg:max-w-md lg:text-left" data-aos="fade-up">
           <p className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-            <span className="h-px w-10 gold-bg" />
+            <FrameMark />
             <span className="gold-text">{t('portfolio.videoPage.players.reels.eyebrow')}</span>
+            <FrameMark side="right" />
           </p>
           <h2 className="text-4xl font-black uppercase leading-tight tracking-tight md:text-5xl">{t('portfolio.videoPage.players.reels.title')}</h2>
           <p className="mx-auto mt-5 max-w-md leading-relaxed text-white/60 lg:mx-0">{t('portfolio.videoPage.players.reels.body')}</p>

@@ -8,6 +8,7 @@ import ContactLink from '../general/contact-link.jsx';
 import IntroPhotoPair from './intro-photo-pair.jsx';
 import crowdPhoto from '../../assets/prtf-night/prtf-night-28.jpg';
 import stagePhoto from '../../assets/prtf-night/prtf-night-6.jpg';
+import FrameMark from '../general/frame-mark.jsx';
 
 /**
  * NightlifeIntro
@@ -44,13 +45,13 @@ export default function NightlifeIntro() {
           <div className="lg:col-span-6 text-center lg:text-left">
             <div ref={copyRef} data-aos="fade-up" data-aos-duration="600">
               <div className="mb-6 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-                <span className="h-px w-10 gold-bg" />
+                <FrameMark />
                 <p className="gold-text">
                   {/* Shorter label on mobile */}
                   <span className="lg:hidden">{t('portfolio.nightlifeIntro.eyebrowShort', 'Clubs, parties & festivals')}</span>
                   <span className="hidden lg:inline">{t('portfolio.nightlifeIntro.eyebrow', 'For clubs, parties & festivals')}</span>
                 </p>
-                <span className="h-px w-10 gold-bg lg:hidden" />
+                <FrameMark side="right" />
               </div>
               <h2 className="text-3xl md:text-4xl lg:text-[2.75rem] font-black uppercase leading-[1.05] tracking-tight">
                 {t('portfolio.nightlifeIntro.title', 'Photos of your night')}
@@ -86,11 +87,11 @@ export default function NightlifeIntro() {
             dark background as-is */}
         <div className="mt-20" data-aos="fade-up">
           <div className="mb-4 flex items-center justify-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-            <span className="h-px w-10 gold-bg" />
+            <FrameMark />
             <p ref={clientsTitleRef} className="gold-text text-center">
               {t('portfolio.nightlifeIntro.clientsTitle', 'Our clients')}
             </p>
-            <span className="h-px w-10 gold-bg" />
+            <FrameMark side="right" />
           </div>
           <LogoCarousel logos={nightlifeLogos} />
 

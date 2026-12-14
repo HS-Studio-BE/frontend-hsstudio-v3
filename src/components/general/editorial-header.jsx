@@ -1,3 +1,5 @@
+import FrameMark from './frame-mark.jsx';
+
 /**
  * EditorialHeader
  * Left-aligned section header in the corporate page's style: a gold rule
@@ -7,8 +9,9 @@ export default function EditorialHeader({ eyebrow, title, as: Heading = 'h2', cl
   return (
     <div className={className} data-aos="fade-up">
       <div className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-        <span className="h-px w-10 gold-bg" />
+        <FrameMark />
         <p className="gold-text">{eyebrow}</p>
+        <FrameMark side="right" />
       </div>
       <Heading className="text-4xl md:text-5xl font-black uppercase leading-tight tracking-tight text-neutral-900">
         {title}

@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { Camera, Handshake, Images } from 'lucide-react';
 import ContactLink from './general/contact-link.jsx';
+import FrameMark from './general/frame-mark.jsx';
 
 /**
  * AboutValuesSection
@@ -23,8 +24,9 @@ export default function AboutValuesSection() {
           {/* Header + lead + CTA */}
           <div className="lg:col-span-5" data-aos="fade-up">
             <div className="mb-6 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-              <span className="h-px w-10 gold-bg" />
+              <FrameMark />
               <p className="gold-text">{t('aboutPage.valuesEyebrow')}</p>
+              <FrameMark side="right" />
             </div>
             <h2 className="text-3xl md:text-4xl lg:text-[2.75rem] font-black uppercase leading-[1.05] tracking-tight">
               {t('aboutPage.valuesTitle')}

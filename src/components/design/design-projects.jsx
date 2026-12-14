@@ -11,6 +11,8 @@ import snapCommissions from '../../assets/design/snap-commissies-desktop.jpg';
 import snapRequests from '../../assets/design/snap-aanvragen-desktop.jpg';
 import snapMobileDashboard from '../../assets/design/snap-dashboard-mobile.jpg';
 import snapMobileCalendar from '../../assets/design/snap-commissies-kalender-mobile.jpg';
+import FocusMark from '../general/focus-mark.jsx';
+import FrameMark from '../general/frame-mark.jsx';
 
 // Snap's public address (its login page).
 const SNAP_URL = 'https://snap.mircophoto.com';
@@ -94,8 +96,9 @@ function SectionHeader({ eyebrow, title }) {
   return (
     <div className="mb-10 lg:mb-14" data-aos="fade-up">
       <p className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-        <span className="h-px w-10 gold-bg" />
+        <FrameMark />
         <span className="gold-text">{eyebrow}</span>
+        <FrameMark side="right" />
       </p>
       <h2 className="text-4xl font-black uppercase leading-tight tracking-tight md:text-5xl">{title}</h2>
     </div>
@@ -120,7 +123,7 @@ function LiveProject({ href, src, url, no, title, tags, copy, external = false, 
       <span className="mt-4 block px-1 font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">Nº 0{no}</span>
       <div className="flex items-baseline justify-between gap-4 px-1 pt-2">
         <h3 className="flex items-center gap-2.5 text-xl font-black uppercase tracking-tight">
-          <span aria-hidden="true" className="block h-0.5 w-4 shrink-0 rounded-full gold-bg transition-all duration-500 group-hover:w-8" />
+          <FocusMark />
           {title}
           <ArrowUpRight className="h-4 w-4 text-gold-300 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
         </h3>
@@ -164,7 +167,7 @@ function CurrentWork() {
           </span>
         </div>
         <h3 className="mt-3 flex items-center gap-2.5 text-xl font-black uppercase tracking-tight">
-          <span aria-hidden="true" className="block h-0.5 w-4 shrink-0 rounded-full gold-bg" />
+          <FocusMark />
           {p('p3Title')}
         </h3>
         <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.2em] text-gold-200/50">
@@ -293,7 +296,7 @@ function SnapProject() {
         <div className="mt-3 flex items-baseline justify-between gap-4">
           <h3 className="text-xl font-black uppercase tracking-tight">
             <a href={SNAP_URL} target="_blank" rel="noopener noreferrer" className="group/link flex items-center gap-2.5">
-              <span aria-hidden="true" className="block h-0.5 w-4 shrink-0 rounded-full gold-bg transition-all duration-500 group-hover:w-8" />
+              <FocusMark />
               {t('portfolio.designPage.projects.p2Title')}
               <ArrowUpRight className="h-4 w-4 text-gold-300 transition-transform duration-300 group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5" aria-hidden="true" />
             </a>

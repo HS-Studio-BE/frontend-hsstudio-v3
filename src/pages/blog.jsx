@@ -4,11 +4,12 @@ import { useTranslation } from 'react-i18next';
 
 import { POST_TYPES, getPosts } from '../api/blog.js';
 import WashiTape from '../components/general/washi-tape.jsx';
-import { MONO, no, photoAlt, useColumns, useDate } from '../components/blog/blog-ui.js';
-import More from '../components/blog/more.jsx';
+import { MONO, photoAlt, useColumns, useDate } from '../components/blog/blog-ui.js';
 import BookingCta from '../components/booking-cta.jsx';
 import Seo from '../components/general/seo.jsx';
 import { layPrint } from '../components/home/use-collage.js';
+import FocusMark from '../components/general/focus-mark.jsx';
+import FrameMark from '../components/general/frame-mark.jsx';
 
 /**
  * Blog
@@ -70,8 +71,9 @@ export default function Blog() {
       <header className="mx-auto max-w-7xl px-5 pt-32 md:px-10 md:pt-44">
         <div data-aos="fade-up">
           <p className="inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.45em] gold-text">
-            <span className="h-px w-8 gold-bg opacity-50" />
+            <FrameMark />
             {t('blog.eyebrow')}
+            <FrameMark side="right" trail="0.45em" />
           </p>
           <h1 className="mt-4 text-5xl font-black uppercase leading-none tracking-tight md:text-7xl">{t('blog.title')}</h1>
           <p className="mt-6 max-w-xl text-sm leading-relaxed text-white/60 md:text-base">{t('blog.intro')}</p>
@@ -90,10 +92,15 @@ export default function Blog() {
                   active ? 'text-white' : 'text-white/55 hover:text-white/80'
                 }`}
               >
+                {/* The focus point marks the chosen type; it slides in faintly on hover */}
                 <span
                   aria-hidden="true"
-                  className={`block h-0.5 shrink-0 rounded-full gold-bg transition-all duration-500 ease-out ${active ? 'w-5' : 'w-0 group-hover:w-2'}`}
-                />
+                  className={`flex shrink-0 overflow-hidden transition-[width,opacity] duration-500 ease-out ${
+                    active ? 'w-[0.8em] opacity-100' : 'w-0 opacity-0 group-hover:w-[0.8em] group-hover:opacity-40'
+                  }`}
+                >
+                  <FocusMark />
+                </span>
                 {t(`blog.types.${kind ?? 'all'}`)}
                 <span className={`${MONO} ${active ? 'text-white/50' : 'text-white/55'}`}>{count(kind)}</span>
               </button>
@@ -132,21 +139,16 @@ export default function Blog() {
 }
 
 // A journal entry: a page of paper with the writing on it.
-function JournalCard({ post, to, tilt, tape, date, t }) {
+function JournalCard({ post, to, tilt, tape, date }) {
   return (
     <Link to={to} className={`group ${CARD} ${tilt}`}>
       <WashiTape className={tape} />
       <article className="paper rounded-[2px] p-6 text-neutral-900 shadow-xl shadow-black/50 ring-1 ring-black/10 md:p-8">
-        <div className={`flex items-center justify-between gap-4 text-black/60 ${MONO}`}>
-          <span>{t('blog.types.journal')} · {no(post.no)}</span>
-          <time dateTime={post.date}>{date(post.date)}</time>
-        </div>
-        <h2 className="mt-5 text-2xl font-black uppercase leading-[0.95] tracking-tight md:text-3xl">{post.title}</h2>
+        <h2 className="text-2xl font-black uppercase leading-[0.95] tracking-tight md:text-3xl">{post.title}</h2>
         <span aria-hidden="true" className="mt-5 block h-0.5 w-10 rounded-full gold-bg" />
         <p className="mt-5 text-[15px] leading-relaxed text-black/70">{post.excerpt}</p>
-        <div className={`mt-7 flex items-center justify-between gap-4 border-t border-black/10 pt-4 text-black/60 ${MONO}`}>
-          <span>{t('blog.readMin', { count: post.readMin })}</span>
-          <More label={t('blog.cta.journal')} dark />
+        <div className={`mt-7 border-t border-black/10 pt-4 text-black/60 ${MONO}`}>
+          <time dateTime={post.date}>{date(post.date)}</time>
         </div>
       </article>
     </Link>
@@ -172,21 +174,17 @@ function StoryCard({ post, to, tilt, tape, date, t }) {
             </span>
           ) : null}
         </div>
-        <div className="px-1 pt-4 pb-2">
-          <div className={`flex items-center justify-between gap-4 text-white/55 ${MONO}`}>
-            <span>{t('blog.types.story')} · {no(post.no)}</span>
-            <time dateTime={post.date}>{date(post.date)}</time>
-          </div>
-          <h2 className="mt-3 flex items-center gap-2.5 text-xl font-extrabold uppercase leading-none tracking-tight text-white/90">
-            <span aria-hidden="true" className="block h-0.5 w-4 shrink-0 rounded-full gold-bg transition-all duration-700 ease-out group-hover:w-7" />
+        <div className="px-1 pt-5 pb-3">
+          <h2 className="flex items-center gap-2.5 text-xl font-extrabold uppercase leading-none tracking-tight text-white/90">
+            <FocusMark />
             {post.title}
           </h2>
-          {post.place ? <p className="mt-1.5 text-xs font-semibold text-white/55">{post.place.name} · {post.place.city}</p> : null}
-          <p className="mt-3 text-sm leading-relaxed text-white/60">{post.excerpt}</p>
-          <div className={`mt-5 flex items-center justify-between gap-4 border-t border-white/10 pt-3.5 text-white/55 ${MONO}`}>
-            <span>{t('blog.readMin', { count: post.readMin })}</span>
-            <More label={t('blog.cta.story')} />
+          {/* The venue on the left, the date on the right of the same line */}
+          <div className="mt-2.5 flex items-baseline justify-between gap-4 text-white/55">
+            {post.place ? <p className="text-xs font-semibold">{post.place.name} · {post.place.city}</p> : null}
+            <time dateTime={post.date} className="ml-auto shrink-0 text-xs font-semibold">{date(post.date)}</time>
           </div>
+          <p className="mt-4 text-sm leading-relaxed text-white/60">{post.excerpt}</p>
         </div>
       </article>
     </Link>
@@ -223,18 +221,13 @@ function PhotoCard({ post, to, tilt, date, t }) {
           </div>
           <div className="px-1 pt-4 pb-4 text-neutral-900">
             <div className={`flex items-center justify-between gap-4 text-black/60 ${MONO}`}>
-              <span>{no(post.no)} · {t('blog.photoCount', { count: post.photos.length })}</span>
+              <span>{t('blog.photoCount', { count: post.photos.length })}</span>
               <time dateTime={post.date}>{date(post.date)}</time>
             </div>
             <h2 className="mt-2.5 text-xl font-black uppercase leading-none tracking-tight">{post.title}</h2>
-            <div className="mt-2 flex items-end justify-between gap-4">
-              <p className="text-sm text-black/60">
-                {post.excerpt} {post.place ? <span className="text-black/60">· {post.place.city}</span> : null}
-              </p>
-              <span className="shrink-0">
-                <More label={t('blog.cta.photo')} dark />
-              </span>
-            </div>
+            <p className="mt-2 text-sm text-black/60">
+              {post.excerpt} {post.place ? <span className="text-black/60">· {post.place.city}</span> : null}
+            </p>
           </div>
         </article>
       </div>

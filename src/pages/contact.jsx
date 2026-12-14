@@ -4,6 +4,7 @@ import { useLocation } from 'react-router-dom';
 import Seo from '../components/general/seo.jsx';
 import ContactForm from '../components/contact-form.jsx';
 import BookingCta from '../components/booking-cta.jsx';
+import useFooterSnap from '../lib/use-footer-snap.js';
 
 // Share of the spare vertical space that goes above the form; the rest goes below.
 const TOP_SHARE = 0.4;
@@ -16,7 +17,20 @@ const TOP_SHARE = 0.4;
  */
 function Contact() {
   const { state } = useLocation();
-  return state?.form ? <FormView /> : <Choice />;
+  // Desktop: snaps between the screen and the footer, as on the landing (the
+  // footer's wrapper in layout.jsx is the second snap point).
+  const pullRef = useFooterSnap();
+  return (
+    // The first snap point, standing still (its dark showing through the gap
+    // the pull opens at the bottom); inside it the screen the pull moves.
+    // The form can grow past the screen (its toggles), so the snap point's
+    // bottom is a snap position too: scrolling up from the footer lands on
+    // the end of the form, not back at its top.
+    <div className="bg-neutral-950 md:snap-start">
+      <div ref={pullRef}>{state?.form ? <FormView /> : <Choice />}</div>
+      <div aria-hidden="true" className="md:snap-end" />
+    </div>
+  );
 }
 
 const BACKDROP = 'relative overflow-hidden bg-linear-to-b from-neutral-900 to-neutral-950';

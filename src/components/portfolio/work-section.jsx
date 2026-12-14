@@ -1,4 +1,6 @@
 import Gallery from './gallery.jsx';
+import FocusMark from '../general/focus-mark.jsx';
+import FrameMark from '../general/frame-mark.jsx';
 
 /**
  * WorkSection
@@ -22,10 +24,6 @@ export default function WorkSection({
   bgClassName = '',
   dark = true,
 }) {
-  // When eyebrowClassName sets a color, the accent lines pick it up too via
-  // currentColor instead of staying gold-bg — same mechanism as SectionHeader.
-  const accentLineClassName = eyebrowClassName ? 'h-px w-8 bg-current opacity-50' : 'h-px w-8 gold-bg opacity-50';
-
   return (
     <div className={`px-4 pt-20 pb-20 md:pt-28 md:pb-28 ${bgClassName || (dark ? 'bg-black' : 'bg-transparent')}`}>
       {/* Eyebrow and heading slide in together from the left, as one block */}
@@ -33,9 +31,10 @@ export default function WorkSection({
         <div
           className={`inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.45em] ${eyebrowClassName || 'gold-text'}`}
         >
-          <span className={accentLineClassName} />
+          {/* A gold eyebrow is framed by brackets; one in its own color gets the focus point */}
+          {eyebrowClassName ? <FocusMark /> : <FrameMark />}
           <p>{eyebrow}</p>
-          <span className={accentLineClassName} />
+          {eyebrowClassName ? null : <FrameMark side="right" trail="0.45em" />}
         </div>
         <h2
           className={

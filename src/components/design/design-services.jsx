@@ -3,6 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { Play } from 'lucide-react';
 
 import { BlueprintGrid, BrowserFrame, WireframePage } from './blueprint.jsx';
+import FocusMark from '../general/focus-mark.jsx';
+import FrameMark from '../general/frame-mark.jsx';
 
 const SERVICES = [
   { key: 's1', mockup: 'web', spec: '1920 × 1080' },
@@ -26,8 +28,9 @@ export default function DesignServices() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mb-10 lg:mb-14" data-aos="fade-up">
           <p className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-            <span className="h-px w-10 gold-bg" />
+            <FrameMark />
             <span className="gold-text">{t('portfolio.designPage.services.eyebrow')}</span>
+            <FrameMark side="right" />
           </p>
           <h2 className="text-4xl font-black uppercase leading-tight tracking-tight md:text-5xl">
             {t('portfolio.designPage.services.title')}
@@ -48,7 +51,7 @@ export default function DesignServices() {
                 Spec 0{i + 1}
               </span>
               <h3 className="mt-1.5 flex items-start gap-2.5 px-1 text-lg font-black uppercase leading-tight tracking-tight">
-                <span aria-hidden="true" className="mt-[0.55em] block h-0.5 w-4 shrink-0 rounded-full gold-bg" />
+                <FocusMark className="mt-[0.22em]" />
                 {t(`portfolio.designPage.services.${s.key}Title`)}
               </h3>
               <p className="mt-2 px-1 text-sm leading-relaxed text-white/60">

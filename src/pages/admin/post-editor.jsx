@@ -257,7 +257,7 @@ export default function PostEditor() {
             <div className="space-y-4">
               <LocalizedInput label="Title" required value={form.title} onChange={(title) => set({ title })} />
               <LocalizedInput label="Excerpt (on the card)" required multiline rows={2} value={form.excerpt} onChange={(excerpt) => set({ excerpt })} />
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="grid gap-4 sm:grid-cols-3">
                 <Field label="Kind">
                   <select className={INPUT} value={form.type} onChange={(e) => set({ type: e.target.value })}>
                     <option value="story">Story</option>
@@ -273,9 +273,6 @@ export default function PostEditor() {
                 </Field>
                 <Field label="Date">
                   <input type="date" className={INPUT} value={form.date} onChange={(e) => set({ date: e.target.value })} />
-                </Field>
-                <Field label="Reading time (min)">
-                  <input type="number" min="1" max="120" className={INPUT} value={form.readMin} onChange={(e) => set({ readMin: e.target.value })} />
                 </Field>
               </div>
               <div className="grid gap-4 sm:grid-cols-2">

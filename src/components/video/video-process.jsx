@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import FrameMark from '../general/frame-mark.jsx';
 
 const STEPS = ['s1', 's2', 's3', 's4'];
 
@@ -16,8 +17,9 @@ export default function VideoProcess() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mb-12" data-aos="fade-up">
           <p className="mb-4 inline-flex items-center gap-3 text-xs font-black uppercase tracking-[0.35em]">
-            <span className="h-px w-10 gold-bg" />
+            <FrameMark />
             <span className="gold-text">{t('portfolio.videoPage.process.eyebrow')}</span>
+            <FrameMark side="right" />
           </p>
           <h2 className="text-4xl font-black uppercase leading-tight tracking-tight md:text-5xl">
             {t('portfolio.videoPage.process.title')}

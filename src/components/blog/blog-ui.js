@@ -4,11 +4,8 @@ import { NAME, STUDIO } from '../general/glitch.js';
 // Small pieces shared by the blog overview (pages/blog.jsx) and a post's
 // own page (pages/blog-post.jsx).
 
-/** The typed label style: frame numbers, dates, read times. */
+/** The typed label style: dates, captions, counters. */
 export const MONO = 'font-mono text-[10px] uppercase tracking-[0.2em]';
-
-/** A post's number as on a roll of film: "Nº 07". */
-export const no = (n) => `Nº ${String(n).padStart(2, '0')}`;
 
 /** A date formatter for `lang`: "12 sep 2025" / "12 Sept 2025". */
 export function useDate(lang) {

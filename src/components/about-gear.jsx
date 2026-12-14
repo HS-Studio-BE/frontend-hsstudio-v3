@@ -15,7 +15,7 @@ import LensHoodCap from './general/lens-hood.jsx';
  *
  * Hover: an exploded view. The pieces of each drawing come a little apart
  * along their real joints (a lens's hood, rings and grips lift off the
- * mount; the camera's lens turns like a focus ring and its shutter button
+ * mount, its grip rings turning as they go; the camera's lens turns like a focus ring and its shutter button
  * presses), and spring back together, with a small overshoot, when the
  * pointer leaves. The camera takes a photo (its shutter closes and opens)
  * and the flash unit fires its bulb. Around that, the drawing rises
@@ -104,7 +104,7 @@ function CameraBodyMock() {
 function FlashMock() {
   return (
     <div className="mx-auto w-20 sm:w-24">
-      <div className="relative mx-auto h-14 w-14 rounded-full border-4 border-zinc-800 bg-zinc-900 sm:h-16 sm:w-16">
+      <div className="relative z-10 mx-auto h-14 w-14 rounded-full border-4 border-zinc-800 bg-zinc-900 sm:h-16 sm:w-16">
         <span className="absolute inset-2 rounded-full bg-white/90" />
         <span
           aria-hidden="true"
@@ -112,10 +112,12 @@ function FlashMock() {
           style={{ background: 'radial-gradient(circle, #fff 0%, rgba(255,255,255,0.9) 16%, rgba(255,244,214,0.4) 38%, transparent 66%)' }}
         />
       </div>
-      <div className="mx-auto h-2 w-5 bg-zinc-800" />
+      {/* The neck reaches up behind the round head, so its corners meet the
+          curve instead of leaving a gap either side */}
+      <div className="mx-auto -mt-2 h-4 w-5 bg-zinc-800" />
       <div className="rounded-md border-4 border-zinc-800 bg-zinc-900 p-2">
         <div className="rounded-xs bg-black px-1.5 py-1.5">
-          <span className="block text-center font-mono text-[6px]" style={{ color: GOLD }}>
+          <span className="block text-center font-mono text-[6px] gold-text">
             TTL 1/1
           </span>
         </div>
@@ -125,14 +127,38 @@ function FlashMock() {
   );
 }
 
-// A grip ring: ribbed, recessed.
-const GRIP = 'repeating-linear-gradient(90deg, #52525b 0px, #52525b 3.8px, #27272a 3.8px, #27272a 7.6px)';
+// A grip ring: ribbed, recessed. Whole-pixel ribs (4px light, 4px dark,
+// twelve to the 96px ring), so every gap renders the same width.
+const GRIP = 'repeating-linear-gradient(90deg, #52525b 0px, #52525b 4px, #27272a 4px, #27272a 8px)';
+
+/**
+ * A ribbed grip ring. On hover it turns, like a focus or zoom ring being
+ * twisted: its ribs slide three ribs' width (24px) sideways (`reverse`: the
+ * other way) and spring back when the pointer leaves. The ribs are one strip,
+ * wider than the ring, that moves as a whole (translate, not
+ * background-position), so they keep their width while it moves. It runs
+ * 48px past each side, twice the slide, so the spring's overshoot never
+ * bares the ring's dark edge.
+ */
+function GripRing({ reverse = false }) {
+  return (
+    <div className="relative h-5.5 w-24 overflow-hidden rounded-xs bg-zinc-900">
+      <div
+        className={`absolute inset-y-0 -inset-x-12 will-change-transform transition-[translate] duration-700 ease-[cubic-bezier(0.34,1.56,0.64,1)] ${
+          reverse ? 'motion-safe:group-hover/gear:-translate-x-6' : 'motion-safe:group-hover/gear:translate-x-6'
+        }`}
+        style={{ backgroundImage: GRIP }}
+      />
+    </div>
+  );
+}
 
 /**
  * A lens as a stacked barrel in the camera's and flash's style: a hood, the
  * accent ring, plain bordered bands, ribbed grip rings and the tapering
  * mount. `big` adds a second band and grip ring (the long zoom). On hover
- * each piece lifts off the one below (see Lift), the mount staying put.
+ * each piece lifts off the one below (see Lift), the mount staying put, and
+ * the grip rings turn (see GripRing; the zoom's two the opposite way).
  */
 function LensMock({ accent, big = false }) {
   const top = big ? 6 : 4; // the hood's lift
@@ -150,9 +176,7 @@ function LensMock({ accent, big = false }) {
       {big ? (
         <>
           <Lift n={3}>
-            <div className="relative flex h-5.5 w-24 items-stretch overflow-hidden rounded-xs bg-zinc-900">
-              <div className="h-full flex-1" style={{ background: GRIP }} />
-            </div>
+            <GripRing reverse />
           </Lift>
           <Lift n={2}>
             <div className="relative h-5.5 w-24 rounded-xs border-4 border-zinc-800 bg-zinc-900" />
@@ -160,9 +184,7 @@ function LensMock({ accent, big = false }) {
         </>
       ) : null}
       <Lift n={1}>
-        <div className="relative flex h-5.5 w-24 items-stretch overflow-hidden rounded-xs bg-zinc-900">
-          <div className="h-full flex-1" style={{ background: GRIP }} />
-        </div>
+        <GripRing />
       </Lift>
       <LensBarrel width={96} topHeight={18} trapezoidHeight={18} bottomHeight={12} strokeWidth={4} />
     </div>
@@ -214,7 +236,8 @@ export default function AboutGear() {
                 </div>
               </div>
               <span className="mt-6 font-mono text-[10px] uppercase tracking-[0.3em] gold-text">{t(`aboutPage.gear.${key}.eyebrow`)}</span>
-              <h3 className="mt-1.5 text-sm font-black uppercase tracking-tight text-white transition-colors duration-300 group-hover/gear:text-gold-200">{title}</h3>
+              {/* Hover: the white fades out to the gold gradient laid under it */}
+              <h3 className="mt-1.5 bg-gold-gradient-text bg-clip-text text-sm font-black uppercase tracking-tight text-white transition-colors duration-300 group-hover/gear:text-transparent">{title}</h3>
               <p className="mt-1.5 max-w-40 text-xs leading-relaxed text-white/50">{t(`aboutPage.gear.${key}.copy`)}</p>
             </div>
           ))}

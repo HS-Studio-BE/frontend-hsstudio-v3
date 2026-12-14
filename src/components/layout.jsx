@@ -57,6 +57,8 @@ export default function Layout() {
   // on desktop, where the reel doesn't apply and home still needs its footer.
   const { pathname } = useLocation();
   const isHomeRoute = /^\/[a-zA-Z]{2}\/?$/.test(pathname);
+  // The contact page snaps to the footer on desktop too (see contact.jsx).
+  const isContactRoute = /^\/[a-zA-Z]{2}\/contact\/?$/.test(pathname);
 
   // Between pages with different backgrounds, the new one fades in out of
   // the old one's colour.
@@ -87,8 +89,9 @@ export default function Layout() {
         </Suspense>
       </div>
       {/* On the home route the footer is the desktop landing's second snap
-          point (see landing.jsx); on mobile the feed renders its own. */}
-      <div className={isHomeRoute ? 'hidden md:block md:snap-end' : ''}>
+          point (see landing.jsx); on mobile the feed renders its own. On the
+          contact page it's the second snap point too (see contact.jsx). */}
+      <div className={isHomeRoute ? 'hidden md:block md:snap-end' : isContactRoute ? 'md:snap-end' : ''}>
         <Footer />
       </div>
     </>

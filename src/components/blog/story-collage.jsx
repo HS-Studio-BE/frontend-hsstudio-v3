@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 
-import { MONO, no, photoAlt } from './blog-ui.js';
+import { MONO, photoAlt } from './blog-ui.js';
 import { layPrint } from '../home/use-collage.js';
 import WashiTape from '../general/washi-tape.jsx';
 
@@ -484,7 +484,7 @@ function Page({ item, k, tilt, height, post }) {
     <Tilted tilt={tilt}>
       <WashiTape className={k % 2 ? 'right-10 rotate-3' : 'left-10 -rotate-6'} />
       <div className="paper rounded-[2px] px-7 py-8 text-neutral-900 shadow-2xl shadow-black/60 ring-1 ring-black/10 md:px-8 md:py-9" style={{ minHeight: height }}>
-        <p className={`text-black/60 ${MONO}`}>{post.place?.name ?? ''} · {no(k + 1)}</p>
+        {post.place?.name ? <p className={`text-black/60 ${MONO}`}>{post.place.name}</p> : null}
         {item.heading ? (
           <h2 className="mt-4 text-xl font-black uppercase leading-none tracking-tight md:text-2xl">{item.heading}</h2>
         ) : null}
@@ -515,8 +515,7 @@ function Print({ item, tilt, post, white, compact = false, onOpen, t }) {
         <span className="relative block overflow-hidden rounded-[1px] bg-neutral-950" style={{ aspectRatio: `1 / ${SHAPES[item.shape] ?? item.ratio}` }}>
           <img src={photo.src} alt={photoAlt(post, t)} loading="lazy" className="absolute inset-0 size-full object-cover transition-transform duration-1400 ease-out group-hover:scale-105" />
         </span>
-        <span className={`${compact ? 'hidden' : 'flex'} items-center justify-between px-1 pt-3 pb-0.5 ${white ? 'text-black/60' : 'text-white/55'} ${MONO}`}>
-          <span>{no(item.i + 1)}</span>
+        <span className={`${compact ? 'hidden' : 'flex'} items-center justify-end px-1 pt-3 pb-0.5 ${white ? 'text-black/60' : 'text-white/55'} ${MONO}`}>
           <span>{white ? post.place?.city : post.place?.name}</span>
         </span>
       </button>

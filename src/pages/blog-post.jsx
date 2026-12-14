@@ -6,7 +6,7 @@ import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, X } from 'lucide-reac
 
 import { getPost } from '../api/blog.js';
 import { getToken, previewPost } from '../api/admin.js';
-import { MONO, no, photoAlt, useDate } from '../components/blog/blog-ui.js';
+import { MONO, photoAlt, useDate } from '../components/blog/blog-ui.js';
 import More from '../components/blog/more.jsx';
 import { layPrint } from '../components/home/use-collage.js';
 import StoryCollage from '../components/blog/story-collage.jsx';
@@ -14,6 +14,7 @@ import { NAME } from '../components/general/glitch.js';
 import WashiTape from '../components/general/washi-tape.jsx';
 import BookingCta from '../components/booking-cta.jsx';
 import { buildPostHead } from '../seo/head.js';
+import FocusMark from '../components/general/focus-mark.jsx';
 
 /**
  * BlogPost
@@ -107,12 +108,11 @@ function JournalPost({ post, lang, t }) {
         <WashiTape className="right-12 rotate-3" />
         <div className="paper rounded-[2px] px-6 py-10 text-neutral-900 shadow-2xl shadow-black/60 ring-1 ring-black/10 sm:px-12 md:px-16 md:py-16">
           <div className={`flex items-center justify-between gap-4 text-black/60 ${MONO}`}>
-            <span>{t('blog.types.journal')} · {no(post.no)}</span>
+            <span>{t('blog.types.journal')}</span>
             <time dateTime={post.date}>{date(post.date)}</time>
           </div>
           <h1 className="mt-6 text-4xl font-black uppercase leading-[0.92] tracking-tight md:text-6xl">{post.title}</h1>
           <span aria-hidden="true" className="mt-7 block h-0.5 w-12 rounded-full gold-bg" />
-          <p className={`mt-4 text-black/60 ${MONO}`}>{t('blog.readMin', { count: post.readMin })}</p>
           <div className="mt-10 space-y-6">
             <Blocks post={post} light />
           </div>
@@ -147,19 +147,18 @@ function StoryPost({ post, lang, t, onOpen }) {
             <Back lang={lang} t={t} />
             <h1 className="mt-5 text-4xl font-black uppercase leading-[0.92] tracking-tight md:text-6xl">{post.title}</h1>
             <p className="mt-4 flex items-center justify-center gap-2 text-sm font-semibold text-white/60 md:justify-start md:gap-2.5">
-              <span aria-hidden="true" className="block h-0.5 w-3 shrink-0 rounded-full gold-bg md:w-5" />
+              <FocusMark />
               <span>
                 {t('blog.types.story')} · <time dateTime={post.date}>{date(post.date)}</time>
                 {post.place ? ` · ${post.place.name} · ${post.place.city}` : null}
               </span>
               {/* A second mark on a phone, so the centred line stays balanced */}
-              <span aria-hidden="true" className="block h-0.5 w-3 shrink-0 rounded-full gold-bg md:hidden" />
+              <FocusMark className="md:hidden" />
             </p>
             {/* Justified, the last line centred on a phone */}
             <p className="mx-auto mt-6 max-w-xl text-justify text-base leading-relaxed text-white/70 hyphens-auto [text-align-last:center] md:mx-0 md:text-lg md:[text-align-last:auto]">
               {post.excerpt}
             </p>
-            <p className={`mt-6 text-white/55 ${MONO}`}>{t('blog.readMin', { count: post.readMin })}</p>
           </div>
           {/* The cover, kept to a modest size */}
           <div
@@ -220,17 +219,16 @@ function PhotoPost({ post, lang, t, onOpen }) {
     <article className="pb-24 md:pb-32">
       <header className="mx-auto max-w-7xl px-5 pt-28 md:px-10 md:pt-36" data-aos="fade-up">
         <Back lang={lang} t={t} />
-        <p className={`mt-10 text-white/55 ${MONO}`}>
-          {t('blog.types.photo')} · {no(post.no)} · {t('blog.photoCount', { count: post.photos.length })} · <time dateTime={post.date}>{date(post.date)}</time>
-        </p>
         <h1 className="mt-5 text-4xl font-black uppercase leading-[0.92] tracking-tight md:text-7xl">{post.title}</h1>
-        {/* The venue is optional */}
-        {post.place ? (
-          <p className="mt-4 flex items-center gap-2.5 text-sm font-semibold text-white/60">
-            <span aria-hidden="true" className="block h-0.5 w-5 rounded-full gold-bg" />
-            {post.place.name} · {post.place.city}
-          </p>
-        ) : null}
+        {/* One line under the title, as on a story: kind, date and the
+            (optional) venue */}
+        <p className="mt-4 flex items-center gap-2.5 text-sm font-semibold text-white/60">
+          <FocusMark />
+          <span>
+            {t('blog.types.photo')} · <time dateTime={post.date}>{date(post.date)}</time>
+            {post.place ? ` · ${post.place.name} · ${post.place.city}` : null}
+          </span>
+        </p>
         <div className="mt-6 max-w-xl space-y-4">
           <Blocks post={post} t={t} onOpen={onOpen} />
         </div>
@@ -270,7 +268,7 @@ function Blocks({ post, light = false, onOpen, t }) {
     if (block.kind === 'heading') {
       return (
         <h2 key={k} className={`flex items-center gap-3 pt-6 text-xl font-extrabold uppercase leading-none tracking-tight md:text-2xl ${light ? 'text-neutral-900' : 'mx-auto max-w-2xl text-white/90'}`}>
-          <span aria-hidden="true" className="block h-0.5 w-5 shrink-0 rounded-full gold-bg" />
+          <FocusMark />
           {block.text}
         </h2>
       );
@@ -327,23 +325,22 @@ function Print({ photo, n, caption, alt = '', tilt, tape, onOpen, t, wide = fals
     // The tilt inside the fade-in wrapper, so AOS's transition doesn't make
     // the straightening on hover snap.
     <div data-aos={aos ? 'fade-up' : undefined}>
-    <div className={`relative transition-[rotate,translate] duration-700 ease-out hover:-translate-y-1 hover:rotate-0 ${tilt}`}>
-      <WashiTape className={tape} />
-      <button
-        type="button"
-        onClick={onOpen}
-        aria-label={t('blog.post.enlarge', { n })}
-        className="group block w-full cursor-zoom-in rounded-[2px] border border-white/10 bg-[#141416] p-2.5 shadow-xl shadow-black/50 focus-visible:outline-2 focus-visible:outline-gold-300 lg:p-3"
-      >
-        <span className={`relative block overflow-hidden rounded-[1px] bg-neutral-950 ${ratio ? '' : wide ? 'aspect-3/2' : 'aspect-4/5'}`} style={ratio ? { aspectRatio: `1 / ${ratio}` } : undefined}>
-          <img src={photo.src} alt={alt} loading="lazy" className="absolute inset-0 size-full object-cover transition-transform duration-1400 ease-out group-hover:scale-105" />
-        </span>
-        <span className={`flex items-center justify-between px-1 pt-3 pb-0.5 text-white/55 ${MONO}`}>
-          <span>{no(n)}</span>
-          <span>{caption}</span>
-        </span>
-      </button>
-    </div>
+      <div className={`relative transition-[rotate,translate] duration-700 ease-out hover:-translate-y-1 hover:rotate-0 ${tilt}`}>
+        <WashiTape className={tape} />
+        <button
+          type="button"
+          onClick={onOpen}
+          aria-label={t('blog.post.enlarge', { n })}
+          className="group block w-full cursor-zoom-in rounded-[2px] border border-white/10 bg-[#141416] p-2.5 shadow-xl shadow-black/50 focus-visible:outline-2 focus-visible:outline-gold-300 lg:p-3"
+        >
+          <span className={`relative block overflow-hidden rounded-[1px] bg-neutral-950 ${ratio ? '' : wide ? 'aspect-3/2' : 'aspect-4/5'}`} style={ratio ? { aspectRatio: `1 / ${ratio}` } : undefined}>
+            <img src={photo.src} alt={alt} loading="lazy" className="absolute inset-0 size-full object-cover transition-transform duration-1400 ease-out group-hover:scale-105" />
+          </span>
+          <span className={`flex items-center justify-end px-1 pt-3 pb-0.5 text-white/55 ${MONO}`}>
+            <span>{caption}</span>
+          </span>
+        </button>
+      </div>
     </div>
   );
 }
@@ -443,8 +440,7 @@ function Lightbox({ photos, alt, at, onMove, onClose, t }) {
     <div role="dialog" aria-modal="true" className="fixed inset-0 z-[60] flex items-center justify-center bg-black/95 p-4 md:p-10" onClick={onClose}>
       <figure className="relative bg-[#f4f2ee] p-2 pb-0 shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <img src={photos[at].large ?? photos[at].src} alt={alt} className="block max-h-[78vh] w-auto max-w-[88vw] object-contain" />
-        <figcaption className={`flex justify-between px-1 py-2.5 text-black/60 ${MONO}`}>
-          <span>{no(at + 1)}</span>
+        <figcaption className={`flex justify-end px-1 py-2.5 text-black/60 ${MONO}`}>
           <span>{at + 1} / {count}</span>
         </figcaption>
       </figure>

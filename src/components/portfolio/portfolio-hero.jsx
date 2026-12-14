@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 
+import FocusMark from '../general/focus-mark.jsx';
 import WashiTape from '../general/washi-tape.jsx';
 import { NAME, STUDIO, glitch } from '../general/glitch.js';
 import PrintPile from './print-pile.jsx';
@@ -19,7 +20,7 @@ import PrintPile from './print-pile.jsx';
  *
  * With `pile` the background is a pile of that portfolio's prints (after
  * the Mi media login page) and the hero photo lies on top as the featured,
- * taped print, carrying the typed "Nº · label · mm" strip on its margin.
+ * taped print, carrying the typed "label · mm" strip on its margin.
  */
 
 // ScrollBadge's position, in plain pixel coordinates measured from the
@@ -193,7 +194,7 @@ export default function PortfolioHero({
   // as part of the H1 but not shown - the visible slogan stays as designed.
   seoHeading,
   // Optional print details: the hero photo is the enlarged version of a
-  // landing tile, so it carries that tile's "Nº" and focal length on a
+  // landing tile, so it carries that tile's label and focal length on a
   // typed strip, inside a faint frame edge (see landing.jsx).
   printNo,
   mm,
@@ -258,7 +259,7 @@ export default function PortfolioHero({
         className="pointer-events-none absolute inset-0 opacity-0"
         style={{ background: 'linear-gradient(to bottom, transparent 25%, rgba(0,0,0,0.35) 65%, rgba(0,0,0,0.75) 82%, rgba(0,0,0,1) 100%)' }}
       />
-      <FeaturedPrint imageSrc={imageSrc} printNo={printNo} label={badgeLabel} mm={mm} white={pile === 'event'} />
+      <FeaturedPrint imageSrc={imageSrc} label={badgeLabel} mm={mm} white={pile === 'event'} />
     </>
   ) : (
     <div className="absolute inset-0 bg-linear-to-t from-black via-black/20 to-transparent" />
@@ -271,19 +272,6 @@ export default function PortfolioHero({
       {!pile && (
         <div aria-hidden="true" className="pointer-events-none absolute inset-2 z-10 rounded-lg border border-white/25 sm:inset-3" />
       )}
-
-      {/* Typed strip along the bottom, as on the landing tiles */}
-      <div
-        aria-hidden="true"
-        // With a pile, the featured print carries this on large screens.
-        className={`hero-reveal pointer-events-none absolute inset-x-0 bottom-6 z-10 sm:bottom-7 ${pile ? 'bottom-3! sm:bottom-4! lg:hidden' : ''}`}
-        style={{ animationDelay: '300ms' }}
-      >
-        <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 pl-4 pr-6 font-mono text-[10px] uppercase tracking-[0.2em] text-white/55 md:pl-6 md:pr-10">
-          <span>Nº 0{printNo} · {badgeLabel}</span>
-          {mm && <span>{mm}mm</span>}
-        </div>
-      </div>
     </>
   );
 
@@ -345,14 +333,10 @@ export default function PortfolioHero({
       <span className="sr-only">
         {eyebrowPrefix} {eyebrowAccent} {eyebrowSuffix} {NAME}
       </span>
-      {/* In the site's gold-rule eyebrow style (as on the About page): a
-          short gold rule that draws in first, then the text types in. */}
+      {/* The site's focus point (as before card titles) pops in first, then
+          the text types in. */}
       <span aria-hidden="true" className="inline-flex items-center gap-2.5">
-        <span
-          data-own-timing
-          className="hero-rule block h-0.5 w-6 shrink-0 rounded-full gold-bg"
-          style={{ animationDelay: `${eyebrowStart}ms` }}
-        />
+        <FocusMark data-own-timing className="hero-rule" style={{ animationDelay: `${eyebrowStart}ms` }} />
         {/* Phones: just the portfolio ("nightlife-fotoportfolio"). */}
         <span>
           <span className="hidden sm:inline">
@@ -420,7 +404,7 @@ export default function PortfolioHero({
         data-hold-reveal={pileDone ? undefined : ''}
         // Fades in as the page loads (see index.css): the whole polaroid, or
         // with holdColor only its paper, the photo area keeping that colour.
-        className={`relative isolate flex h-screen min-h-160 w-full flex-col p-2 sm:p-3 ${
+        className={`relative isolate flex h-svh min-h-130 w-full md:min-h-160 flex-col p-2 sm:p-3 ${
           holdColor ? '' : `polaroid-in ${darkMount ? 'bg-[#141416]' : 'paper'}`
         }`}
       >
@@ -449,7 +433,7 @@ export default function PortfolioHero({
       // The navbar keeps its white logo while this dark hero is behind it.
       ref={hero}
       data-nav-hero
-      className="relative flex h-screen min-h-160 w-full flex-col justify-end overflow-hidden bg-cover bg-center pb-24 sm:pb-28 md:pb-36"
+      className="relative flex h-svh min-h-130 w-full md:min-h-160 flex-col justify-end overflow-hidden bg-cover bg-center pb-24 sm:pb-28 md:pb-36"
       style={{ backgroundImage: `url(${imageSrc})` }}
     >
       {background}
@@ -540,12 +524,12 @@ function ScrollBadge({ label, repeats: repeatsOverride, top, right, topMd, right
  * FeaturedPrint
  * The hero photo as the print on top of the pile (large screens only): a
  * dark film-mount frame, taped down and turned a little, with the typed
- * "Nº · label" and focal length on its bottom margin like a polaroid's
+ * its label and focal length on its bottom margin like a polaroid's
  * caption. It sits in the top-right corner, clear of the type.
  */
 // `white`: on white paper, like the pile's prints, instead of the landing's
 // dark film mount (the event & corporate page).
-function FeaturedPrint({ imageSrc, printNo, label, mm, white = false }) {
+function FeaturedPrint({ imageSrc, label, mm, white = false }) {
   return (
     <div
       aria-hidden="true"
@@ -569,7 +553,7 @@ function FeaturedPrint({ imageSrc, printNo, label, mm, white = false }) {
           />
         </div>
         <div className={`flex items-center justify-between gap-4 px-1 py-2.5 font-mono text-[10px] uppercase tracking-[0.2em] ${white ? 'text-black/60' : 'text-white/55'}`}>
-          <span>{printNo != null ? `Nº 0${printNo} · ` : ''}{label}</span>
+          <span>{label}</span>
           {mm && <span>{mm}mm</span>}
         </div>
       </div>
